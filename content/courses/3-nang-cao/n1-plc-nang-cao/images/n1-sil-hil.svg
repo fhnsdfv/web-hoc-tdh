@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" font-family="sans-serif" font-size="13">
+  <rect width="640" height="270" fill="#fff"/>
+  <text x="345" y="26" text-anchor="middle" font-weight="bold">Máy</text>
+  <text x="250" y="48" text-anchor="middle">Thật</text><text x="470" y="48" text-anchor="middle">Ảo (mô hình)</text>
+  <text x="40" y="150" font-weight="bold" transform="rotate(-90 40 150)" text-anchor="middle">Bộ điều khiển</text>
+  <text x="100" y="105" text-anchor="middle">Thật</text><text x="100" y="200" text-anchor="middle">Mô phỏng</text>
+  <rect x="150" y="60" width="200" height="90" fill="#f4f4f4" stroke="#333"/>
+  <text x="250" y="96" text-anchor="middle" font-weight="bold">Máy thật</text><text x="250" y="118" text-anchor="middle" font-size="12">cách truyền thống</text>
+  <rect x="370" y="60" width="200" height="90" fill="#eef3fb" stroke="#1f62d0" stroke-width="2"/>
+  <text x="470" y="96" text-anchor="middle" font-weight="bold" fill="#1f62d0">HiL</text><text x="470" y="118" text-anchor="middle" font-size="12">PLC thật + máy ảo</text><text x="470" y="136" text-anchor="middle" font-size="12">(chạy thử lai)</text>
+  <rect x="150" y="160" width="200" height="90" fill="#fff" stroke="#333"/>
+  <text x="250" y="196" text-anchor="middle" font-weight="bold">RiL</text><text x="250" y="218" text-anchor="middle" font-size="12">bộ điều khiển ảo + máy thật</text>
+  <rect x="370" y="160" width="200" height="90" fill="#eef3fb" stroke="#1f62d0" stroke-width="2"/>
+  <text x="470" y="196" text-anchor="middle" font-weight="bold" fill="#1f62d0">SiL</text><text x="470" y="218" text-anchor="middle" font-size="12">tất cả trên máy tính</text>
+  <text x="580" y="160" font-size="12" fill="#1f62d0" transform="rotate(90 590 160)" text-anchor="middle">chạy thử ảo</text>
+</svg>

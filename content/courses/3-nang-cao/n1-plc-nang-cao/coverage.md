@@ -16,6 +16,8 @@ Nguồn dùng cho khóa (id trong `content/sources.json`), chia theo loại:
   - **S11** `beckhoff-te1111`
   - **S12** `omron-w589-version-control`
   - **S13** `beckhoff-tc3-sourcecontrol`
+  - **S20** `beckhoff-tc3-plc-intro`, **S21** `beckhoff-tc3-super`, **S22** `beckhoff-tc3-method`, **S23** `beckhoff-tc3-abstract` (thêm khi viết chương 1)
+  - **S24** `codesys-libraries` (thêm khi viết chương 2)
 - **Sách:** **S14** `pro-git`
 - **Bài viết, bài báo:**
   - **S15** `wiki-isa88`
@@ -28,14 +30,14 @@ Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi l
 
 | Chủ đề | Nguồn | Bài trong đề cương |
 |---|---|---|
-| Bản 3 của IEC 61131-3: lớp, method, interface, kế thừa, namespace; so sánh với C++, Java, C# | S1, S6, S9, S19 | `01-lap-trinh-huong-doi-tuong/01-tu-khoi-chuc-nang-den-doi-tuong` |
+| Bản 3 của IEC 61131-3: lớp, method, interface, kế thừa, namespace; so sánh với C++, Java, C# | S1, S6, S9, S19, S20 | `01-lap-trinh-huong-doi-tuong/01-tu-khoi-chuc-nang-den-doi-tuong` |
 | Method, property, phạm vi truy cập, con trỏ THIS | S1, S6 | `01-lap-trinh-huong-doi-tuong/02-method-property-va-pham-vi-truy-cap` |
 | Interface, biến kiểu interface, liên kết động, đa hình | S1, S6 | `01-lap-trinh-huong-doi-tuong/03-interface-va-da-hinh` |
-| Kế thừa (EXTENDS, SUPER, ghi đè), kết hợp, SOLID, chi phí khi chạy | S1, S2, S6 | `01-lap-trinh-huong-doi-tuong/04-ke-thua-ket-hop-va-solid` |
+| Kế thừa (EXTENDS, SUPER, ghi đè), kết hợp, SOLID, chi phí khi chạy | S1, S2, S6, S21, S22, S23 | `01-lap-trinh-huong-doi-tuong/04-ke-thua-ket-hop-va-solid` |
 | Mô hình vật lý ISA-88 (unit, equipment module, control module); module và lệnh theo PLCopen | S1, S3, S15 | `02-thiet-ke-thu-vien-fb/01-chia-may-thanh-module` |
 | FB kích hoạt theo sườn: Execute, Done, Busy, Error, Abort; bắt tay chuẩn và bắt tay nhanh | S2 | `02-thiet-ke-thu-vien-fb/02-fb-kich-hoat-theo-suon-execute` |
-| FB điều khiển theo mức: Enable; hành vi liên tục; giới hạn thời gian; miền lỗi và mã lỗi | S2, S6 | `02-thiet-ke-thu-vien-fb/03-fb-dieu-khien-theo-muc-va-ma-loi` |
-| Quy tắc viết code PLCopen; đóng gói, đặt phiên bản và phát hành thư viện | S3, S6, S9 | `02-thiet-ke-thu-vien-fb/04-quy-tac-viet-code-va-phat-hanh-thu-vien` |
+| FB điều khiển theo mức: Enable; hành vi liên tục; giới hạn thời gian; miền lỗi và mã lỗi | S2, S3, S24 | `02-thiet-ke-thu-vien-fb/03-fb-dieu-khien-theo-muc-va-ma-loi` |
+| Quy tắc viết code PLCopen; đóng gói, đặt phiên bản và phát hành thư viện | S3, S2, S24, S9 | `02-thiet-ke-thu-vien-fb/04-quy-tac-viet-code-va-phat-hanh-thu-vien` |
 | Nguồn gốc PackML; 17 trạng thái; lệnh; trạng thái hành động và trạng thái chờ | S4, S5, S7, S8, S16 | `03-chuan-packml/01-mo-hinh-trang-thai-packml` |
 | Chế độ vận hành (Production, Maintenance, Manual, chế độ người dùng); điều kiện đổi chế độ | S4, S5, S7, S8 | `03-chuan-packml/02-che-do-van-hanh` |
 | PackTags: Command, Status, Admin; tốc độ chuẩn hóa; dữ liệu cho OEE | S4, S5, S16 | `03-chuan-packml/03-packtags` |
@@ -44,7 +46,7 @@ Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi l
 | Bốn cách kiểm chứng chương trình (thật, HiL, RiL, SiL); mô hình hình học, động học, logic | S17, S18, S10, S11 | `04-chay-thu-ao/02-sil-hil-va-mo-hinh-thiet-bi` |
 | Quy trình 5 bước; ánh xạ I/O; kịch bản thử; giới hạn của mô phỏng | S18, S10, S17 | `04-chay-thu-ao/03-quy-trinh-va-kich-ban-thu` |
 | Khái niệm quản lý phiên bản; Git: commit, nhánh, gộp; cách lưu dự án PLC thành file | S14, S12, S13 | `05-quan-ly-phien-ban/01-git-cho-du-an-plc` |
-| Làm việc nhóm: kho chung, xung đột, giới hạn khi gộp dự án PLC; phát hành và gắn nhãn phiên bản | S14, S12, S13, S3 | `05-quan-ly-phien-ban/02-lam-viec-nhom-va-phat-hanh` |
+| Làm việc nhóm: kho chung, xung đột, giới hạn khi gộp dự án PLC; phát hành và gắn nhãn phiên bản | S14, S12, S13 | `05-quan-ly-phien-ban/02-lam-viec-nhom-va-phat-hanh` |
 
 ## Ghi chú
 - **ISA-TR88.00.02 (S4):** bản gốc phải mua. Em chỉ đọc được mục lục trong bản xem trước công khai. Định nghĩa trạng thái, lệnh và chế độ lấy từ OPC 30050 (S5) và manual thư viện PackML của Siemens (S7), Beckhoff (S8); các tài liệu này đều trích TR88.00.02.
