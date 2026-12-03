@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="sans-serif" font-size="13">
+  <rect width="640" height="330" fill="#fff"/>
+  <text x="145" y="26" text-anchor="middle" font-weight="bold">Mô hình vật lý ISA-88</text>
+  <g stroke="#333"><line x1="145" y1="70" x2="145" y2="268"/></g>
+  <rect x="20" y="40" width="250" height="30" fill="#f4f4f4" stroke="#333"/>
+  <text x="145" y="60" text-anchor="middle">Enterprise (doanh nghiệp)</text>
+  <rect x="20" y="78" width="250" height="30" fill="#f4f4f4" stroke="#333"/>
+  <text x="145" y="98" text-anchor="middle">Site (nhà máy)</text>
+  <rect x="20" y="116" width="250" height="30" fill="#f4f4f4" stroke="#333"/>
+  <text x="145" y="136" text-anchor="middle">Area (khu vực)</text>
+  <rect x="20" y="154" width="250" height="30" fill="#f4f4f4" stroke="#333"/>
+  <text x="145" y="174" text-anchor="middle">Process cell (cụm sản xuất)</text>
+  <rect x="20" y="192" width="250" height="30" fill="#eef3fb" stroke="#1f62d0" stroke-width="2"/>
+  <text x="145" y="212" text-anchor="middle" fill="#1f62d0" font-weight="bold">Unit (bắt buộc)</text>
+  <rect x="20" y="230" width="250" height="30" fill="#fff" stroke="#333"/>
+  <text x="145" y="250" text-anchor="middle">Equipment module (module thiết bị)</text>
+  <rect x="20" y="268" width="250" height="30" fill="#fff" stroke="#333"/>
+  <text x="145" y="288" text-anchor="middle">Control module (module điều khiển)</text>
+  <text x="455" y="176" text-anchor="middle" font-weight="bold">Ví dụ: máy đóng gói</text>
+  <g stroke="#999" stroke-dasharray="4 3"><line x1="270" y1="207" x2="300" y2="207"/><line x1="270" y1="245" x2="300" y2="245"/><line x1="270" y1="283" x2="300" y2="283"/></g>
+  <g stroke="#333"><line x1="455" y1="222" x2="375" y2="230"/><line x1="455" y1="222" x2="535" y2="230"/><line x1="375" y1="260" x2="336" y2="268"/><line x1="375" y1="260" x2="414" y2="268"/><line x1="535" y1="260" x2="496" y2="268"/><line x1="535" y1="260" x2="574" y2="268"/></g>
+  <rect x="300" y="192" width="310" height="30" fill="#eef3fb" stroke="#1f62d0"/>
+  <text x="455" y="212" text-anchor="middle">Máy đóng gói (PRG_Machine)</text>
+  <rect x="300" y="230" width="150" height="30" fill="#fff" stroke="#333"/>
+  <text x="375" y="250" text-anchor="middle">Trạm cấp phôi</text>
+  <rect x="460" y="230" width="150" height="30" fill="#fff" stroke="#333"/>
+  <text x="535" y="250" text-anchor="middle">Trạm dán nhãn</text>
+  <g font-size="12">
+    <rect x="300" y="268" width="72" height="30" fill="#f4f4f4" stroke="#333"/><text x="336" y="288" text-anchor="middle">Xi lanh</text>
+    <rect x="378" y="268" width="72" height="30" fill="#f4f4f4" stroke="#333"/><text x="414" y="288" text-anchor="middle">Băng tải</text>
+    <rect x="460" y="268" width="72" height="30" fill="#f4f4f4" stroke="#333"/><text x="496" y="288" text-anchor="middle">Motor</text>
+    <rect x="538" y="268" width="72" height="30" fill="#f4f4f4" stroke="#333"/><text x="574" y="288" text-anchor="middle">Cảm biến</text>
+  </g>
+  <text x="20" y="320" fill="#666">Mỗi cấp chứa cấp bên dưới. Có thể bỏ bớt cấp, nhưng không bỏ được Unit.</text>
+</svg>

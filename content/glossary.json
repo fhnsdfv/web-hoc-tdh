@@ -122,5 +122,18 @@
   { "id": "inheritance", "vi": "Kế thừa", "en": "Inheritance", "zh": "继承", "pinyin": "jìchéng" },
   { "id": "composition", "vi": "Kết hợp (composition)", "en": "Composition", "zh": "组合", "pinyin": "zǔhé" },
   { "id": "namespace", "vi": "Không gian tên (namespace)", "en": "Namespace", "zh": "命名空间", "pinyin": "mìngmíng kōngjiān" },
-  { "id": "method-override", "vi": "Ghi đè method", "en": "Method override", "zh": "方法重写", "pinyin": "fāngfǎ chóngxiě" }
+  { "id": "method-override", "vi": "Ghi đè method", "en": "Method override", "zh": "方法重写", "pinyin": "fāngfǎ chóngxiě" },
+  { "id": "module", "vi": "Module", "en": "Module", "zh": "模块", "pinyin": "mókuài" },
+  { "id": "equipment-module", "vi": "Module thiết bị", "en": "Equipment module", "zh": "设备模块", "pinyin": "shèbèi mókuài" },
+  { "id": "control-module", "vi": "Module điều khiển", "en": "Control module", "zh": "控制模块", "pinyin": "kòngzhì mókuài" },
+  { "id": "global-variable", "vi": "Biến toàn cục", "en": "Global variable", "zh": "全局变量", "pinyin": "quánjú biànliàng" },
+  { "id": "local-variable", "vi": "Biến cục bộ", "en": "Local variable", "zh": "局部变量", "pinyin": "júbù biànliàng" },
+  { "id": "state-machine", "vi": "Máy trạng thái", "en": "State machine", "zh": "状态机", "pinyin": "zhuàngtàijī" },
+  { "id": "rising-edge", "vi": "Sườn lên", "en": "Rising edge", "zh": "上升沿", "pinyin": "shàngshēngyán" },
+  { "id": "falling-edge", "vi": "Sườn xuống", "en": "Falling edge", "zh": "下降沿", "pinyin": "xiàjiàngyán" },
+  { "id": "handshake", "vi": "Bắt tay (tín hiệu)", "en": "Handshake", "zh": "握手", "pinyin": "wòshǒu" },
+  { "id": "error-code", "vi": "Mã lỗi", "en": "Error code", "zh": "错误代码", "pinyin": "cuòwù dàimǎ" },
+  { "id": "timeout", "vi": "Quá thời gian", "en": "Timeout", "zh": "超时", "pinyin": "chāoshí" },
+  { "id": "library", "vi": "Thư viện", "en": "Library", "zh": "库", "pinyin": "kù" },
+  { "id": "naming-convention", "vi": "Quy tắc đặt tên", "en": "Naming convention", "zh": "命名规则", "pinyin": "mìngmíng guīzé" }
 ]
