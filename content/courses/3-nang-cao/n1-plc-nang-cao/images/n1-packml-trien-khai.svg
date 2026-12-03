@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <rect width="640" height="290" fill="#fff"/>
+  <rect x="20" y="60" width="120" height="70" fill="#f4f4f4" stroke="#333"/>
+  <text x="80" y="90" text-anchor="middle">HMI,</text>
+  <text x="80" y="108" text-anchor="middle">dây chuyền</text>
+  <rect x="210" y="40" width="200" height="110" fill="#eef3fb" stroke="#1f62d0"/>
+  <text x="310" y="62" text-anchor="middle" font-weight="bold">Bộ quản lý chế độ</text>
+  <text x="310" y="80" text-anchor="middle" font-weight="bold">và trạng thái</text>
+  <text x="310" y="102" text-anchor="middle" font-size="12">bảng chuyển chuẩn</text>
+  <text x="310" y="120" text-anchor="middle" font-size="12">ưu tiên Abort &gt; Stop &gt; …</text>
+  <text x="310" y="138" text-anchor="middle" font-size="11" fill="#1f62d0">thư viện hãng hoặc tự viết một lần</text>
+  <path d="M142,84 L208,84" stroke="#333" marker-end="url(#a)"/>
+  <text x="175" y="76" text-anchor="middle" font-size="11">CntrlCmd</text>
+  <text x="175" y="102" text-anchor="middle" font-size="11">+ xác nhận</text>
+  <path d="M208,124 L142,124" stroke="#333" marker-end="url(#a)"/>
+  <text x="175" y="140" text-anchor="middle" font-size="11">StateCurrent</text>
+  <rect x="470" y="30" width="150" height="230" fill="#fff" stroke="#333"/>
+  <text x="545" y="52" text-anchor="middle" font-weight="bold">Phần việc</text>
+  <text x="545" y="70" text-anchor="middle" font-weight="bold">từng trạng thái</text>
+  <g font-size="12"><text x="482" y="96">CASE StateCurrent OF</text><text x="492" y="118">RESETTING: về gốc</text><text x="492" y="138">STARTING: chạy vào</text><text x="492" y="158">EXECUTE: sản xuất</text><text x="492" y="178">HOLDING: dừng cuối</text><text x="492" y="198">STOPPING: dừng</text><text x="492" y="218">ABORTING: dừng nhanh</text><text x="482" y="242">xong việc → SC</text></g>
+  <path d="M412,70 L468,70" stroke="#333" marker-end="url(#a)"/>
+  <text x="440" y="62" text-anchor="middle" font-size="11">trạng thái</text>
+  <path d="M468,236 L330,236 L330,152" fill="none" stroke="#c4532d" marker-end="url(#a)"/>
+  <text x="400" y="230" text-anchor="middle" font-size="12" fill="#c4532d">SC (sườn lên)</text>
+  <text x="20" y="276">Người lập trình máy chỉ viết khung bên phải; bảng chuyển trạng thái nằm ở khung giữa.</text>
+</svg>

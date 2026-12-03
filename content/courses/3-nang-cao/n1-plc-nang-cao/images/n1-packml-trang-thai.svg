@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <rect width="640" height="410" fill="#fff"/>
+  <path d="M88,165 L103,165" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M176,165 L191,165" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M264,165 L279,165" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M352,165 L367,165" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M440,165 L455,165" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M528,165 L543,165" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <text x="96.0" y="143" font-size="11" fill="#1f62d0" text-anchor="middle">Reset</text>
+  <text x="272.0" y="143" font-size="11" fill="#1f62d0" text-anchor="middle">Start</text>
+  <path d="M414.0,150 L492.0,91" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <text x="498.0" y="124" font-size="11" fill="#1f62d0" text-anchor="start">Hold</text>
+  <path d="M456,75 L441,75" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M368,75 L353,75" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M316.0,90 L394.0,149" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <text x="404.0" y="52" font-size="11" fill="#1f62d0" text-anchor="middle">Unhold</text>
+  <path d="M414.0,180 L492.0,239" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <text x="498.0" y="206" font-size="11" fill="#1f62d0" text-anchor="start">Suspend</text>
+  <path d="M456,255 L441,255" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M368,255 L353,255" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M316.0,240 L394.0,181" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <text x="404.0" y="286" font-size="11" fill="#1f62d0" text-anchor="middle">Unsuspend</text>
+  <path d="M580.0,180 V212 H140.0 V181" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <text x="576.0" y="226" font-size="11" fill="#1f62d0" text-anchor="end">Reset</text>
+  <path d="M52.0,90 V149" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M104,335 L89,335" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M52.0,320 V271" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <text x="58.0" y="300" font-size="11" fill="#1f62d0" text-anchor="start">Clear</text>
+  <path d="M52.0,240 V181" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <rect x="16" y="60" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="1"/><text x="52.0" y="80" text-anchor="middle">Stopping</text>
+  <rect x="16" y="150" width="72" height="30" rx="6" fill="#eef3fb" stroke="#1f62d0" stroke-width="1"/><text x="52.0" y="170" text-anchor="middle">Stopped</text>
+  <rect x="16" y="240" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="1"/><text x="52.0" y="260" text-anchor="middle">Clearing</text>
+  <rect x="16" y="320" width="72" height="30" rx="6" fill="#eef3fb" stroke="#1f62d0" stroke-width="1"/><text x="52.0" y="340" text-anchor="middle">Aborted</text>
+  <rect x="104" y="320" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="1"/><text x="140.0" y="340" text-anchor="middle">Aborting</text>
+  <rect x="104" y="150" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="1"/><text x="140.0" y="170" text-anchor="middle">Resetting</text>
+  <rect x="192" y="150" width="72" height="30" rx="6" fill="#eef3fb" stroke="#1f62d0" stroke-width="1"/><text x="228.0" y="170" text-anchor="middle">Idle</text>
+  <rect x="280" y="150" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="1"/><text x="316.0" y="170" text-anchor="middle">Starting</text>
+  <rect x="368" y="150" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="2.5"/><text x="404.0" y="170" text-anchor="middle">Execute</text>
+  <rect x="456" y="150" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="1"/><text x="492.0" y="170" text-anchor="middle" font-size="11">Completing</text>
+  <rect x="544" y="150" width="72" height="30" rx="6" fill="#eef3fb" stroke="#1f62d0" stroke-width="1"/><text x="580.0" y="170" text-anchor="middle">Complete</text>
+  <rect x="280" y="60" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="1"/><text x="316.0" y="80" text-anchor="middle">Unholding</text>
+  <rect x="368" y="60" width="72" height="30" rx="6" fill="#eef3fb" stroke="#1f62d0" stroke-width="1"/><text x="404.0" y="80" text-anchor="middle">Held</text>
+  <rect x="456" y="60" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="1"/><text x="492.0" y="80" text-anchor="middle">Holding</text>
+  <rect x="280" y="240" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="1"/><text x="316.0" y="260" text-anchor="middle" font-size="11">Unsuspending</text>
+  <rect x="368" y="240" width="72" height="30" rx="6" fill="#eef3fb" stroke="#1f62d0" stroke-width="1"/><text x="404.0" y="260" text-anchor="middle">Suspended</text>
+  <rect x="456" y="240" width="72" height="30" rx="6" fill="#fff" stroke="#333" stroke-width="1"/><text x="492.0" y="260" text-anchor="middle" font-size="11">Suspending</text>
+  <text x="100" y="80" font-size="12">← Stop (từ hầu hết trạng thái)</text>
+  <text x="190" y="340" font-size="12">← Abort (từ mọi trạng thái)</text>
+  <rect x="16" y="368" width="16" height="12" fill="#eef3fb" stroke="#1f62d0"/><text x="38" y="379" font-size="12">Trạng thái chờ: đứng yên tới khi có lệnh</text>
+  <rect x="330" y="368" width="16" height="12" fill="#fff" stroke="#333"/><text x="352" y="379" font-size="12">Trạng thái hành động: xong việc (SC) thì tự chuyển</text>
+  <text x="16" y="400" font-size="12" fill="#666">Mũi tên có chữ xanh: cần lệnh. Mũi tên không chữ: chuyển tự động khi xong việc.</text>
+</svg>

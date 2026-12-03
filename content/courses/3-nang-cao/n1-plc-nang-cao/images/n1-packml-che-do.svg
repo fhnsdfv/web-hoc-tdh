@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="sans-serif" font-size="13">
+  <rect width="640" height="330" fill="#fff"/>
+  <text x="20" y="26" font-weight="bold">Trạng thái chờ có trong từng chế độ</text>
+  <text x="200.0" y="64" text-anchor="middle" font-weight="bold">Production</text>
+  <text x="300.0" y="64" text-anchor="middle" font-weight="bold">Maintenance</text>
+  <text x="400.0" y="64" text-anchor="middle" font-weight="bold">Manual (ví dụ)</text>
+  <rect x="20" y="76" width="430" height="32" fill="#fff" stroke="#ddd"/>
+  <text x="30" y="97">Stopped</text>
+  <text x="200.0" y="98" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <text x="300.0" y="98" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <text x="400.0" y="98" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <rect x="20" y="108" width="430" height="32" fill="#f4f4f4" stroke="#ddd"/>
+  <text x="30" y="129">Idle</text>
+  <text x="200.0" y="130" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <text x="300.0" y="130" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <text x="400.0" y="130" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <rect x="20" y="140" width="430" height="32" fill="#fff" stroke="#ddd"/>
+  <text x="30" y="161">Suspended</text>
+  <text x="200.0" y="162" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <text x="300.0" y="162" text-anchor="middle" font-size="16" fill="#c4532d">–</text>
+  <text x="400.0" y="162" text-anchor="middle" font-size="16" fill="#c4532d">–</text>
+  <rect x="20" y="172" width="430" height="32" fill="#f4f4f4" stroke="#ddd"/>
+  <text x="30" y="193">Aborted</text>
+  <text x="200.0" y="194" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <text x="300.0" y="194" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <text x="400.0" y="194" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <rect x="20" y="204" width="430" height="32" fill="#fff" stroke="#ddd"/>
+  <text x="30" y="225">Held</text>
+  <text x="200.0" y="226" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <text x="300.0" y="226" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <text x="400.0" y="226" text-anchor="middle" font-size="16" fill="#c4532d">–</text>
+  <rect x="20" y="236" width="430" height="32" fill="#f4f4f4" stroke="#ddd"/>
+  <text x="30" y="257">Complete</text>
+  <text x="200.0" y="258" text-anchor="middle" font-size="16" fill="#1f62d0">✓</text>
+  <text x="300.0" y="258" text-anchor="middle" font-size="16" fill="#c4532d">–</text>
+  <text x="400.0" y="258" text-anchor="middle" font-size="16" fill="#c4532d">–</text>
+  <text x="466" y="100" font-size="12" fill="#1f62d0">Production → Manual</text>
+  <text x="466" y="117" font-size="12">ở Stopped: được</text>
+  <text x="466" y="164" font-size="12" fill="#c4532d">Production → Maintenance</text>
+  <text x="466" y="181" font-size="12">ở Suspended: không được</text>
+  <text x="20" y="294" font-size="12">Maintenance không có Suspended, Complete (OPC 30050). Cột Manual là ví dụ của bài:</text>
+  <text x="20" y="314" font-size="12">chế độ nào dùng trạng thái nào là do người thiết kế quy định.</text>
+</svg>
