@@ -2,7 +2,7 @@
   "code": "n3",
   "title": "Robot nâng cao",
   "level": 3,
-  "status": "chua-lam",
+  "status": "de-cuong",
   "overview": "Toán học và kỹ thuật đằng sau chuyển động của robot.",
   "objectives": [
     "Ma trận biến đổi, tham số DH",
@@ -19,5 +19,47 @@
   ],
   "prerequisites": [
     "t4"
+  ],
+  "hours": 20,
+  "sources": [
+    "lynch-park-modern-robotics",
+    "craig-intro-robotics",
+    "modern-robotics-coursera",
+    "ur-what-is-singularity",
+    "beckhoff-tf5240-singularities",
+    "robodk-getting-started",
+    "robodk-robot-calibration",
+    "iso-9283",
+    "csdn-dh-zh"
+  ],
+  "chapters": [
+    {
+      "dir": "01-bieu-dien-vi-tri-va-huong",
+      "title": "Biểu diễn vị trí và hướng"
+    },
+    {
+      "dir": "02-dong-hoc-thuan",
+      "title": "Động học thuận"
+    },
+    {
+      "dir": "03-dong-hoc-nghich",
+      "title": "Động học nghịch"
+    },
+    {
+      "dir": "04-jacobian-va-diem-ky-di",
+      "title": "Jacobian và điểm kỳ dị"
+    },
+    {
+      "dir": "05-quy-hoach-quy-dao",
+      "title": "Quy hoạch quỹ đạo"
+    },
+    {
+      "dir": "06-lap-trinh-offline",
+      "title": "Lập trình offline và mô phỏng"
+    },
+    {
+      "dir": "07-hieu-chuan-robot",
+      "title": "Hiệu chuẩn robot"
+    }
   ]
 }
