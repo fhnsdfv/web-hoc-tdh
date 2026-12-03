@@ -33,7 +33,7 @@ Web tự học **lý thuyết** tự động hóa theo dạng **khóa học**, t
 | T6 | Điều khiển quá trình và PID | Trung cấp | Chưa làm |
 | N1 | PLC nâng cao | Nâng cao | Chưa làm |
 | N2 | Chuyển động nâng cao | Nâng cao | Chưa làm |
-| N3 | Robot nâng cao | Nâng cao | Đề cương |
+| N3 | Robot nâng cao | Nâng cao | Chờ duyệt |
 | N4 | Xử lý ảnh nâng cao | Nâng cao | Chưa làm |
 | N5 | Hệ thống và an toàn máy | Nâng cao | Chưa làm |
 

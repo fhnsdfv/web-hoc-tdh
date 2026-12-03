@@ -16,7 +16,7 @@ Ghi lại theo thứ tự anh chỉ định, ví dụ: `Phần 2 – Đề cươ
 
 | Phần | Khóa / bài | Trạng thái |
 |---|---|---|
-| 2 | N3 Robot nâng cao: đề cương (7 chương, 25 bài, `coverage.md`) | Chờ anh duyệt |
+| 2 | N3 Robot nâng cao: đề cương (7 chương, 25 bài, `coverage.md`), viết đủ 25 bài, tóm tắt 7 chương, tổng kết khóa | Chờ anh duyệt |
 
 ## Quy trình mỗi phần
 1. Tạo nhánh `phan-<số>/<mô-tả>` từ `main` mới nhất.
