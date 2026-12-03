@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <rect width="520" height="300" fill="#fff"/>
+  <line x1="20" y1="270" x2="500" y2="270" stroke="#999"/>
+  <rect x="50" y="246" width="70" height="24" fill="#ccd6e0" stroke="#333"/>
+  <path d="M85,246 L85,200 L170,110 L300,130" fill="none" stroke="#555" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="300" y1="130" x2="300" y2="215" stroke="#333" stroke-width="5"/>
+  <circle cx="300" cy="130" r="9" fill="#f6d5c8" stroke="#c4532d" stroke-width="2"/>
+  <circle cx="300" cy="215" r="5" fill="#d33"/>
+  <line x1="318" y1="130" x2="318" y2="213" stroke="#1f62d0" marker-end="url(#a)"/>
+  <text x="324" y="178" fill="#1f62d0">d (dọc trục z dụng cụ)</text>
+  <text x="250" y="102" fill="#c4532d">tâm cổ tay p_c</text>
+  <text x="312" y="234" fill="#d33">TCP: tư thế cần tới (R, p)</text>
+  <text x="20" y="30">Trục 4, 5, 6 cắt nhau tại tâm cổ tay, nên:</text>
+  <text x="20" y="50" fill="#c4532d">1) p_c = p − d·R·(0, 0, 1)  →  giải θ1, θ2, θ3 theo vị trí</text>
+  <text x="20" y="70" fill="#1f62d0">2) R của 3 khớp cổ tay = (R_03)ᵀ·R  →  giải θ4, θ5, θ6 theo hướng</text>
+</svg>

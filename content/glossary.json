@@ -68,5 +68,12 @@
   { "id": "standard-dh", "vi": "DH chuẩn (cổ điển)", "en": "Standard (classic) DH", "zh": "标准DH", "pinyin": "biāozhǔn DH" },
   { "id": "modified-dh", "vi": "DH cải tiến (Craig)", "en": "Modified DH", "zh": "改进DH", "pinyin": "gǎijìn DH" },
   { "id": "screw-axis", "vi": "Trục vít (screw axis)", "en": "Screw axis", "zh": "螺旋轴", "pinyin": "luóxuánzhóu" },
-  { "id": "home-position", "vi": "Vị trí không (mọi khớp bằng 0)", "en": "Home (zero) configuration", "zh": "零位", "pinyin": "língwèi" }
+  { "id": "home-position", "vi": "Vị trí không (mọi khớp bằng 0)", "en": "Home (zero) configuration", "zh": "零位", "pinyin": "língwèi" },
+  { "id": "wrist-center", "vi": "Tâm cổ tay", "en": "Wrist center", "zh": "腕部中心点", "pinyin": "wànbù zhōngxīndiǎn" },
+  { "id": "closed-form-solution", "vi": "Nghiệm giải tích (dạng đóng)", "en": "Closed-form solution", "zh": "解析解", "pinyin": "jiěxījiě" },
+  { "id": "numerical-solution", "vi": "Nghiệm số (lặp)", "en": "Numerical solution", "zh": "数值解", "pinyin": "shùzhíjiě" },
+  { "id": "newton-raphson", "vi": "Phương pháp Newton–Raphson", "en": "Newton–Raphson method", "zh": "牛顿-拉夫逊法", "pinyin": "niúdùn-lāfūxùn fǎ" },
+  { "id": "law-of-cosines", "vi": "Định lý cos", "en": "Law of cosines", "zh": "余弦定理", "pinyin": "yúxián dìnglǐ" },
+  { "id": "initial-guess", "vi": "Giá trị khởi đầu (điểm xuất phát)", "en": "Initial guess", "zh": "初值", "pinyin": "chūzhí" },
+  { "id": "pseudo-inverse", "vi": "Ma trận giả nghịch đảo", "en": "Pseudo-inverse", "zh": "伪逆", "pinyin": "wěinì" }
 ]
