@@ -1,0 +1,22 @@
+[
+  { "id": "automation", "vi": "Tự động hóa", "en": "Automation", "zh": "自动化", "pinyin": "zìdònghuà" },
+  { "id": "plc", "vi": "Bộ điều khiển logic khả trình (PLC)", "en": "Programmable logic controller", "zh": "可编程逻辑控制器", "pinyin": "kěbiānchéng luójí kòngzhìqì" },
+  { "id": "ladder-diagram", "vi": "Sơ đồ ladder", "en": "Ladder diagram", "zh": "梯形图", "pinyin": "tīxíngtú" },
+  { "id": "scan-cycle", "vi": "Chu kỳ quét", "en": "Scan cycle", "zh": "扫描周期", "pinyin": "sǎomiáo zhōuqī" },
+  { "id": "normally-open-contact", "vi": "Tiếp điểm thường mở", "en": "Normally open contact", "zh": "常开触点", "pinyin": "chángkāi chùdiǎn" },
+  { "id": "normally-closed-contact", "vi": "Tiếp điểm thường đóng", "en": "Normally closed contact", "zh": "常闭触点", "pinyin": "chángbì chùdiǎn" },
+  { "id": "coil", "vi": "Cuộn dây", "en": "Coil", "zh": "线圈", "pinyin": "xiànquān" },
+  { "id": "timer", "vi": "Bộ định thời", "en": "Timer", "zh": "定时器", "pinyin": "dìngshíqì" },
+  { "id": "counter", "vi": "Bộ đếm", "en": "Counter", "zh": "计数器", "pinyin": "jìshùqì" },
+  { "id": "relay", "vi": "Rơ-le", "en": "Relay", "zh": "继电器", "pinyin": "jìdiànqì" },
+  { "id": "sensor", "vi": "Cảm biến", "en": "Sensor", "zh": "传感器", "pinyin": "chuángǎnqì" },
+  { "id": "pneumatic-cylinder", "vi": "Xi lanh khí nén", "en": "Pneumatic cylinder", "zh": "气缸", "pinyin": "qìgāng" },
+  { "id": "solenoid-valve", "vi": "Van điện từ", "en": "Solenoid valve", "zh": "电磁阀", "pinyin": "diàncífá" },
+  { "id": "servo-motor", "vi": "Động cơ servo", "en": "Servo motor", "zh": "伺服电机", "pinyin": "sìfú diànjī" },
+  { "id": "frequency-inverter", "vi": "Biến tần", "en": "Frequency inverter (VFD)", "zh": "变频器", "pinyin": "biànpínqì" },
+  { "id": "hmi", "vi": "Giao diện người–máy (HMI)", "en": "Human–machine interface", "zh": "人机界面", "pinyin": "rénjī jièmiàn" },
+  { "id": "industrial-robot", "vi": "Robot công nghiệp", "en": "Industrial robot", "zh": "工业机器人", "pinyin": "gōngyè jīqìrén" },
+  { "id": "teach-pendant", "vi": "Bộ dạy robot (teach pendant)", "en": "Teach pendant", "zh": "示教器", "pinyin": "shìjiàoqì" },
+  { "id": "machine-vision", "vi": "Thị giác máy", "en": "Machine vision", "zh": "机器视觉", "pinyin": "jīqì shìjué" },
+  { "id": "emergency-stop", "vi": "Dừng khẩn cấp", "en": "Emergency stop", "zh": "急停", "pinyin": "jítíng" }
+]

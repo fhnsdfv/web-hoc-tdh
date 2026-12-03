@@ -1,0 +1,157 @@
+[
+  {
+    "id": "kuphaldt-lia",
+    "title": "Lessons in Industrial Automation",
+    "author": "Tony R. Kuphaldt",
+    "url": "https://control.com/textbook/",
+    "type": "sach",
+    "lang": "en",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "kuphaldt-lii",
+    "title": "Lessons In Industrial Instrumentation",
+    "author": "Tony R. Kuphaldt",
+    "url": "https://www.ibiblio.org/kuphaldt/socratic/sinst/",
+    "type": "sach",
+    "lang": "en",
+    "license": "CC BY (bản cũ 3.0, bản mới 4.0)"
+  },
+  {
+    "id": "plcacademy",
+    "title": "PLCAcademy",
+    "url": "https://www.plcacademy.com/",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "greatlearning-plc",
+    "title": "PLC Programming for Industrial Automation",
+    "author": "Great Learning",
+    "url": "https://www.mygreatlearning.com/academy/learn-for-free/courses/plc-programming-for-industrial-automation",
+    "type": "khoa-hoc",
+    "lang": "en"
+  },
+  {
+    "id": "realpars",
+    "title": "RealPars",
+    "url": "https://www.realpars.com",
+    "type": "khoa-hoc",
+    "lang": "en",
+    "note": "Trả phí theo tháng"
+  },
+  {
+    "id": "siemens-sce",
+    "title": "Siemens SCE – tài liệu đào tạo",
+    "author": "Siemens",
+    "url": "https://www.siemens.com/vi-vn/content/sce-china/learning-training-documents/",
+    "type": "manual",
+    "note": "Cần tài khoản Siemens"
+  },
+  {
+    "id": "hust-fx5u",
+    "title": "Bài giảng đào tạo PLC FX5U",
+    "author": "Đại học Bách khoa Hà Nội",
+    "url": "https://seee.hust.edu.vn/uploads/seee/news/2020/05/bai-giang-dao-tao-plc-fx5u.153895.7884.pdf",
+    "type": "bai-giang",
+    "lang": "vi"
+  },
+  {
+    "id": "hnue-plc",
+    "title": "Giáo trình Lập trình PLC",
+    "author": "Đại học Sư phạm Hà Nội",
+    "url": "https://staff.hnue.edu.vn/Portals/0/TeachingSubject/tungpk/fc024d4d-54a6-431b-aa39-11e5b06dc1c1GT-Lap-trinh-PLC.pdf",
+    "type": "bai-giang",
+    "lang": "vi"
+  },
+  {
+    "id": "qut-robot-academy",
+    "title": "QUT Robot Academy",
+    "author": "Peter Corke, QUT",
+    "url": "https://robotacademy.net.au",
+    "type": "khoa-hoc",
+    "lang": "en",
+    "note": "Chưa mở trực tiếp trang, cần kiểm khi dùng"
+  },
+  {
+    "id": "siemens-basics-robotics",
+    "title": "Basics of Robotics (Coursera)",
+    "author": "Siemens Digital Industries Software",
+    "url": "https://www.coursera.org/learn/siemens-robotics-course",
+    "type": "khoa-hoc",
+    "lang": "en"
+  },
+  {
+    "id": "qut-making-robots-move",
+    "title": "Making Robots Move (FutureLearn)",
+    "author": "QUT",
+    "url": "https://www.futurelearn.com/courses/making-robots-move",
+    "type": "khoa-hoc",
+    "lang": "en"
+  },
+  {
+    "id": "modern-robotics-coursera",
+    "title": "Modern Robotics (Coursera)",
+    "author": "Northwestern University",
+    "url": "https://www.coursera.org/learn/modernrobotics-course1",
+    "type": "khoa-hoc",
+    "lang": "en"
+  },
+  {
+    "id": "ur-academy",
+    "title": "Universal Robots Academy",
+    "author": "Universal Robots",
+    "url": "https://academy.universal-robots.com",
+    "type": "khoa-hoc",
+    "lang": "en",
+    "note": "Miễn phí, cần tài khoản; có bản tiếng Trung"
+  },
+  {
+    "id": "teledyne-mv101",
+    "title": "Machine Vision 101",
+    "author": "Teledyne Vision Solutions",
+    "url": "https://www.teledynevisionsolutions.com/learn/learning-center/machine-vision/machine-vision-101/",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "edmund-imaging-guide",
+    "title": "Imaging Resource Guide",
+    "author": "Edmund Optics",
+    "url": "https://www.edmundoptics.com/knowledge-center/industry-expertise/imaging-optics/imaging-resource-guide/",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "ni-mv-lighting",
+    "title": "A Practical Guide to Machine Vision Lighting",
+    "author": "NI (Daryl Martin, Advanced Illumination)",
+    "url": "https://www.ni.com/en/shop/choosing-the-right-hardware-for-your-vision-applications/a-practical-guide-to-machine-vision-lighting.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "keyence-what-is-mv",
+    "title": "What is Machine Vision?",
+    "author": "Keyence",
+    "url": "https://www.keyence.com/ss/products/vision/visionbasics/",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "bilibili-plc-lo-trinh",
+    "title": "PLC自动化学习路径:从零基础到就业的完整指南",
+    "author": "Bilibili",
+    "url": "https://www.bilibili.com/opus/1145350379264802818",
+    "type": "bai-viet",
+    "lang": "zh"
+  },
+  {
+    "id": "csdn-dien-cong-den-plc",
+    "title": "工业自动化培训学什么?从电工到PLC的进阶路线",
+    "author": "CSDN",
+    "url": "https://damodev.csdn.net/6ae0506d49ed150a32da2e0f.html",
+    "type": "bai-viet",
+    "lang": "zh"
+  }
+]
