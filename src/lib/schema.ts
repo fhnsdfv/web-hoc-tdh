@@ -80,3 +80,20 @@ export const IMAGE_FILE = /^[a-z0-9]+(?:-[a-z0-9]+)*\.(?:svg|png|jpe?g|webp)$/;
 export function stripComments(markdown: string): string {
   return markdown.replace(/<!--[\s\S]*?-->/g, '');
 }
+
+export const STATUS_LABELS: Record<CourseStatus, string> = {
+  'chua-lam': 'Chưa làm',
+  'de-cuong': 'Đề cương',
+  'dang-viet': 'Đang viết',
+  'cho-duyet': 'Chờ duyệt',
+  'da-duyet': 'Đã duyệt',
+};
+
+export const SOURCE_TYPE_LABELS: Record<SourceType, string> = {
+  sach: 'Sách',
+  'bai-giang': 'Bài giảng',
+  'khoa-hoc': 'Khóa học',
+  manual: 'Tài liệu hãng',
+  'tieu-chuan': 'Tiêu chuẩn',
+  'bai-viet': 'Bài viết',
+};
