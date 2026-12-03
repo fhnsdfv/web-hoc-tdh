@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 260" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <rect width="660" height="260" fill="#fff"/>
+  <g fill="#f4f7fc" stroke="#1f62d0" stroke-width="1.5">
+    <rect x="10" y="50" width="150" height="52" rx="6"/><rect x="175" y="50" width="150" height="52" rx="6"/>
+    <rect x="340" y="50" width="150" height="52" rx="6"/><rect x="505" y="50" width="150" height="52" rx="6"/>
+    <rect x="505" y="180" width="150" height="52" rx="6"/><rect x="340" y="180" width="150" height="52" rx="6"/>
+    <rect x="175" y="180" width="150" height="52" rx="6"/>
+  </g>
+  <rect x="10" y="180" width="150" height="52" rx="6" fill="#fff" stroke="#2a2" stroke-dasharray="5 3"/>
+  <g text-anchor="middle">
+    <text x="85" y="72" font-weight="bold">1. Dựng cell ảo</text><text x="85" y="91" font-size="12">robot, dụng cụ, phôi</text>
+    <text x="250" y="72" font-weight="bold">2. Tạo điểm</text><text x="250" y="91" font-size="12">Descartes hoặc khớp</text>
+    <text x="415" y="72" font-weight="bold">3. Tạo chương trình</text><text x="415" y="91" font-size="12">lệnh dạng chung</text>
+    <text x="580" y="72" font-weight="bold">4. Mô phỏng</text><text x="580" y="91" font-size="12">với tới, va chạm, thời gian</text>
+    <text x="580" y="202" font-weight="bold">5. Post-processor</text><text x="580" y="221" font-size="12">sinh code theo hãng</text>
+    <text x="415" y="202" font-weight="bold">6. Nạp xuống robot</text><text x="415" y="221" font-size="12">mạng (FTP) hoặc USB</text>
+    <text x="250" y="202" font-weight="bold">7. Chạy thử</text><text x="250" y="221" font-size="12">hiệu chỉnh trên cell thật</text>
+    <text x="85" y="202" font-size="12" fill="#2a2">Đo lại hệ tọa độ phôi:</text><text x="85" y="219" font-size="12" fill="#2a2">mọi điểm dời theo</text>
+  </g>
+  <g stroke="#333" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M160,76 L173,76"/><path d="M325,76 L338,76"/><path d="M490,76 L503,76"/>
+    <path d="M580,102 L580,178"/><path d="M505,206 L492,206"/><path d="M340,206 L327,206"/>
+  </g>
+  <path d="M175,206 L162,206" stroke="#2a2" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+  <path d="M600,50 L600,22 L250,22 L250,48" fill="none" stroke="#c4532d" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="425" y="16" text-anchor="middle" fill="#c4532d" font-size="12">có lỗi: sửa điểm, cấu hình hoặc bố trí cell rồi kiểm tra lại</text>
+</svg>

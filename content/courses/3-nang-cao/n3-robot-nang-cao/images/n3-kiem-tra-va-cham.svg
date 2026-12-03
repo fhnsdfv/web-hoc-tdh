@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <rect width="560" height="270" fill="#fff"/>
+  <circle cx="60" cy="215" r="24" fill="#ddd" stroke="#333"/><text x="60" y="219" text-anchor="middle" font-size="12">Robot</text>
+  <rect x="235" y="95" width="110" height="100" fill="#c4532d" fill-opacity="0.08" stroke="#c4532d" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polygon points="252,118 300,108 330,130 322,178 262,172" fill="#bbb" stroke="#666"/>
+  <text x="292" y="166" text-anchor="middle" font-size="12">đồ gá</text>
+  <path d="M110,80 L470,200" fill="none" stroke="#c4532d" stroke-width="2" stroke-dasharray="2 0"/>
+  <path d="M110,80 L380,50 L470,200" fill="none" stroke="#2a2" stroke-width="2.5"/>
+  <g fill="#333"><circle cx="110" cy="80" r="4"/><circle cx="470" cy="200" r="4"/><circle cx="380" cy="50" r="4" fill="#2a2"/></g>
+  <text x="92" y="72">A</text><text x="478" y="214">B</text><text x="388" y="44" fill="#2a2">V</text>
+  <g stroke="#c4532d" stroke-width="3"><path d="M228,112 L242,126 M242,112 L228,126"/></g>
+  <text x="400" y="252" text-anchor="middle" fill="#c4532d" font-size="12">A→B đi thẳng cắt khối bao: báo va chạm</text>
+  <text x="440" y="110" fill="#2a2" font-size="12">thêm điểm V:</text>
+  <text x="440" y="126" fill="#2a2" font-size="12">vòng qua phía trên</text>
+  <text x="228" y="182" text-anchor="end" fill="#c4532d" font-size="12">khối bao đơn giản,</text>
+  <text x="228" y="198" text-anchor="end" fill="#c4532d" font-size="12">lớn hơn vật thật</text>
+</svg>

@@ -283,5 +283,55 @@
     "type": "bai-viet",
     "lang": "en",
     "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "robodk-robot-programs",
+    "title": "RoboDK Documentation – Robot Programs",
+    "author": "RoboDK",
+    "url": "https://robodk.com/doc/en/Robot-Programs.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "robodk-post-processors",
+    "title": "RoboDK Documentation – Post Processors",
+    "author": "RoboDK",
+    "url": "https://robodk.com/doc/en/Post-Processors.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "robodk-collision-avoidance",
+    "title": "RoboDK Documentation – Collision Avoidance",
+    "author": "RoboDK",
+    "url": "https://robodk.com/doc/en/Collision-Avoidance.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "robodk-tips",
+    "title": "RoboDK Documentation – Tips and Tricks",
+    "author": "RoboDK",
+    "url": "https://robodk.com/doc/en/Tips-and-Tricks.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "ur-offline-simulator",
+    "title": "Offline Simulator – UR Series & e-Series – URSim for Linux 5.26.0",
+    "author": "Universal Robots",
+    "url": "https://www.universal-robots.com/download/software-ur-series/simulator-linux/offline-simulator-ur-series-e-series-ur-sim-for-linux-5260/",
+    "type": "manual",
+    "lang": "en",
+    "note": "Trang tải phần mềm, có mục giới hạn của bản mô phỏng"
+  },
+  {
+    "id": "wiki-offline-programming",
+    "title": "Off-line programming (robotics)",
+    "author": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Off-line_programming_(robotics)",
+    "type": "bai-viet",
+    "lang": "en",
+    "license": "CC BY-SA 4.0"
   }
 ]

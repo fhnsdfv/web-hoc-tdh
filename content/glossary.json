@@ -91,5 +91,12 @@
   { "id": "linear-interpolation", "vi": "Nội suy đường thẳng", "en": "Linear interpolation", "zh": "直线插补", "pinyin": "zhíxiàn chābǔ" },
   { "id": "circular-interpolation", "vi": "Nội suy cung tròn", "en": "Circular interpolation", "zh": "圆弧插补", "pinyin": "yuánhú chābǔ" },
   { "id": "blending", "vi": "Vùng bo (blending)", "en": "Blending (corner zone)", "zh": "平滑过渡", "pinyin": "pínghuá guòdù" },
-  { "id": "stop-point", "vi": "Điểm dừng chính xác (fine point)", "en": "Stop point (fine point)", "zh": "停止点", "pinyin": "tíngzhǐdiǎn" }
+  { "id": "stop-point", "vi": "Điểm dừng chính xác (fine point)", "en": "Stop point (fine point)", "zh": "停止点", "pinyin": "tíngzhǐdiǎn" },
+  { "id": "online-programming", "vi": "Lập trình online (dạy điểm trên robot)", "en": "Online programming", "zh": "在线编程", "pinyin": "zàixiàn biānchéng" },
+  { "id": "robot-target", "vi": "Điểm đích của robot (target)", "en": "Robot target", "zh": "目标点", "pinyin": "mùbiāodiǎn" },
+  { "id": "collision-detection", "vi": "Phát hiện va chạm", "en": "Collision detection", "zh": "碰撞检测", "pinyin": "pèngzhuàng jiǎncè" },
+  { "id": "reachability", "vi": "Khả năng với tới", "en": "Reachability", "zh": "可达性", "pinyin": "kědáxìng" },
+  { "id": "joint-limit", "vi": "Giới hạn khớp", "en": "Joint limit", "zh": "关节限位", "pinyin": "guānjié xiànwèi" },
+  { "id": "cycle-time", "vi": "Thời gian chu kỳ", "en": "Cycle time", "zh": "循环时间", "pinyin": "xúnhuán shíjiān" },
+  { "id": "robot-driver", "vi": "Driver robot (điều khiển trực tiếp từ máy tính)", "en": "Robot driver", "zh": "机器人驱动程序", "pinyin": "jīqìrén qūdòng chéngxù" }
 ]
