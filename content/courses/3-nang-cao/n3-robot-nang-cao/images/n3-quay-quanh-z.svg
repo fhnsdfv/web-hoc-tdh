@@ -17,6 +17,6 @@
   <text x="176" y="200">θ</text>
   <text x="334" y="214">x_s</text><text x="108" y="16">y_s</text>
   <text x="256" y="132" fill="#d33">x_b</text><text x="22" y="76" fill="#2a2">y_b</text>
-  <text x="228" y="228">cos θ</text><text x="76" y="139">sin θ</text>
-  <text x="140" y="252">Cột 1 của Rot(z, θ) = (cos θ, sin θ, 0): trục x_b nhìn từ {s}</text>
+  <text x="236" y="226">cos θ</text><text x="76" y="139">sin θ</text>
+  <text x="10" y="236" font-size="12">Cột 1 của Rot(z, θ) = (cos θ, sin θ, 0):</text><text x="10" y="252" font-size="12">chính là trục x_b viết theo {s}</text>
 </svg>

@@ -265,5 +265,23 @@
     "type": "bai-giang",
     "lang": "en",
     "note": "Slide bài giảng: động học thuận, DH, động học nghịch, Jacobian, quỹ đạo"
+  },
+  {
+    "id": "ur-dh-parameters",
+    "title": "DH Parameters for calculations of kinematics and dynamics",
+    "author": "Universal Robots",
+    "url": "https://www.universal-robots.com/articles/ur/application-installation/dh-parameters-for-calculations-of-kinematics-and-dynamics/",
+    "type": "manual",
+    "lang": "en",
+    "note": "Bảng DH chuẩn của các robot UR"
+  },
+  {
+    "id": "wiki-dh-parameters",
+    "title": "Denavit–Hartenberg parameters",
+    "author": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters",
+    "type": "bai-viet",
+    "lang": "en",
+    "license": "CC BY-SA 4.0"
   }
 ]

@@ -55,5 +55,18 @@
   { "id": "flange", "vi": "Mặt bích cổ tay robot", "en": "Flange", "zh": "法兰", "pinyin": "fǎlán" },
   { "id": "roll-pitch-yaw", "vi": "Góc roll–pitch–yaw (RPY)", "en": "Roll–pitch–yaw angles", "zh": "横滚-俯仰-偏航角", "pinyin": "hénggǔn-fǔyǎng-piānháng jiǎo" },
   { "id": "axis-angle", "vi": "Biểu diễn trục–góc (vector quay)", "en": "Axis–angle (rotation vector)", "zh": "轴角", "pinyin": "zhóujiǎo" },
-  { "id": "gimbal-lock", "vi": "Khóa gimbal (kỳ dị của góc Euler)", "en": "Gimbal lock", "zh": "万向节死锁", "pinyin": "wànxiàngjié sǐsuǒ" }
+  { "id": "gimbal-lock", "vi": "Khóa gimbal (kỳ dị của góc Euler)", "en": "Gimbal lock", "zh": "万向节死锁", "pinyin": "wànxiàngjié sǐsuǒ" },
+  { "id": "revolute-joint", "vi": "Khớp quay", "en": "Revolute joint", "zh": "转动关节", "pinyin": "zhuàndòng guānjié" },
+  { "id": "prismatic-joint", "vi": "Khớp tịnh tiến", "en": "Prismatic joint", "zh": "移动关节", "pinyin": "yídòng guānjié" },
+  { "id": "redundancy", "vi": "Thừa bậc tự do", "en": "Kinematic redundancy", "zh": "冗余自由度", "pinyin": "rǒngyú zìyóudù" },
+  { "id": "reach", "vi": "Tầm với", "en": "Reach", "zh": "工作半径", "pinyin": "gōngzuò bànjìng" },
+  { "id": "common-normal", "vi": "Đường vuông góc chung", "en": "Common normal", "zh": "公垂线", "pinyin": "gōngchuíxiàn" },
+  { "id": "link-length", "vi": "Chiều dài khâu (a)", "en": "Link length", "zh": "连杆长度", "pinyin": "liángǎn chángdù" },
+  { "id": "link-twist", "vi": "Góc xoắn khâu (α)", "en": "Link twist", "zh": "连杆扭角", "pinyin": "liángǎn niǔjiǎo" },
+  { "id": "link-offset", "vi": "Độ lệch khâu (d)", "en": "Link offset", "zh": "连杆偏距", "pinyin": "liángǎn piānjù" },
+  { "id": "joint-angle", "vi": "Góc khớp (θ)", "en": "Joint angle", "zh": "关节角", "pinyin": "guānjiéjiǎo" },
+  { "id": "standard-dh", "vi": "DH chuẩn (cổ điển)", "en": "Standard (classic) DH", "zh": "标准DH", "pinyin": "biāozhǔn DH" },
+  { "id": "modified-dh", "vi": "DH cải tiến (Craig)", "en": "Modified DH", "zh": "改进DH", "pinyin": "gǎijìn DH" },
+  { "id": "screw-axis", "vi": "Trục vít (screw axis)", "en": "Screw axis", "zh": "螺旋轴", "pinyin": "luóxuánzhóu" },
+  { "id": "home-position", "vi": "Vị trí không (mọi khớp bằng 0)", "en": "Home (zero) configuration", "zh": "零位", "pinyin": "língwèi" }
 ]

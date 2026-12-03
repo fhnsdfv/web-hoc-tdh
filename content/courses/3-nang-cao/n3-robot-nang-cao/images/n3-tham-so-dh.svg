@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <rect width="540" height="320" fill="#fff"/>
+  <g stroke-width="2" fill="none">
+    <line x1="120" y1="300" x2="120" y2="30" stroke="#36c" marker-end="url(#a)"/>
+    <line x1="340" y1="260" x2="425" y2="40" stroke="#36c" marker-end="url(#a)"/>
+    <line x1="120" y1="250" x2="200" y2="285" stroke="#d33" marker-end="url(#a)"/>
+    <line x1="120" y1="150" x2="380" y2="150" stroke="#d33" marker-end="url(#a)"/>
+  </g>
+  <g stroke="#777" stroke-dasharray="4 4" fill="none">
+    <line x1="120" y1="150" x2="200" y2="185"/>
+    <line x1="380" y1="150" x2="380" y2="50"/>
+  </g>
+  <g stroke="#1f62d0" fill="none" stroke-width="1.5">
+    <line x1="100" y1="250" x2="100" y2="150"/><line x1="94" y1="250" x2="106" y2="250"/><line x1="94" y1="150" x2="106" y2="150"/>
+    <line x1="120" y1="172" x2="365" y2="172"/><line x1="120" y1="166" x2="120" y2="178"/><line x1="365" y1="166" x2="365" y2="178"/>
+    <path d="M165,170 A50,50 0 0 0 170,150"/>
+    <path d="M380,95 A55,55 0 0 1 401,99"/>
+  </g>
+  <g fill="#1f62d0" font-weight="bold">
+    <text x="78" y="205">d_i</text><text x="240" y="190">a_i</text><text x="176" y="168">θ_i</text><text x="388" y="88">α_i</text>
+  </g>
+  <text x="130" y="36" fill="#36c">z_i−1 (trục khớp i)</text>
+  <text x="400" y="34" fill="#36c">z_i (trục khớp i+1)</text>
+  <text x="206" y="298" fill="#d33">x_i−1</text>
+  <text x="186" y="142" fill="#d33">x_i (đường vuông góc chung)</text>
+  <text x="20" y="316" font-size="12">DH chuẩn: d_i, θ_i đo dọc và quanh z_i−1; a_i, α_i đo dọc và quanh x_i</text>
+</svg>

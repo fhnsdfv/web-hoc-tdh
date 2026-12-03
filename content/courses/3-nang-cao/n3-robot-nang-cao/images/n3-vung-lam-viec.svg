@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <rect width="520" height="300" fill="#fff"/>
+  <circle cx="160" cy="150" r="130" fill="#e3e8ee" stroke="#777"/>
+  <circle cx="160" cy="150" r="110" fill="#cfe0f7" stroke="#1f62d0"/>
+  <circle cx="160" cy="150" r="30" fill="#f6d5c8" stroke="#c4532d"/>
+  <circle cx="160" cy="150" r="16" fill="#999" stroke="#333"/>
+  <line x1="160" y1="150" x2="270" y2="150" stroke="#1f62d0" marker-end="url(#a)"/>
+  <line x1="160" y1="150" x2="252" y2="241" stroke="#555" marker-end="url(#a)"/>
+  <g font-size="12">
+    <text x="300" y="60" fill="#555">Vùng xám: tới được vị trí,</text>
+    <text x="300" y="76" fill="#555">nhưng hướng dụng cụ bị hạn chế</text>
+    <text x="300" y="116" fill="#1f62d0">Vùng xanh: tầm với khuyến nghị,</text>
+    <text x="300" y="132" fill="#1f62d0">đạt gần như mọi hướng</text>
+    <text x="300" y="176" fill="#c4532d">Cột quanh trục đế: nên tránh,</text>
+    <text x="300" y="192" fill="#c4532d">trục 1 phải quay rất nhanh</text>
+    <text x="300" y="236">Nhìn từ trên xuống, robot ở tâm</text>
+  </g>
+</svg>
