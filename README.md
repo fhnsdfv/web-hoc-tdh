@@ -31,7 +31,7 @@ Web tự học **lý thuyết** tự động hóa theo dạng **khóa học**, t
 | T4 | Lập trình robot công nghiệp | Trung cấp | Chưa làm |
 | T5 | Xử lý ảnh ứng dụng | Trung cấp | Chưa làm |
 | T6 | Điều khiển quá trình và PID | Trung cấp | Chưa làm |
-| N1 | PLC nâng cao | Nâng cao | Chưa làm |
+| N1 | PLC nâng cao | Nâng cao | Chờ duyệt |
 | N2 | Chuyển động nâng cao | Nâng cao | Chưa làm |
 | N3 | Robot nâng cao | Nâng cao | Chờ duyệt |
 | N4 | Xử lý ảnh nâng cao | Nâng cao | Chưa làm |
