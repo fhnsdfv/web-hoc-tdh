@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <rect width="600" height="250" fill="#fff"/>
+  <g stroke="#999"><line x1="10" y1="200" x2="190" y2="200"/><line x1="210" y1="200" x2="390" y2="200"/><line x1="410" y1="200" x2="590" y2="200"/></g>
+  <g fill="#ccd6e0" stroke="#333"><rect x="30" y="185" width="40" height="15"/><rect x="230" y="185" width="40" height="15"/><rect x="470" y="185" width="40" height="15"/></g>
+  <path d="M50,185 L50,160 L95,110 L160,110" fill="none" stroke="#555" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="160" y1="110" x2="185" y2="110" stroke="#333" stroke-width="4"/>
+  <line x1="95" y1="110" x2="190" y2="110" stroke="#c4532d" stroke-dasharray="5 4"/>
+  <text x="20" y="40" font-weight="bold">Kỳ dị cổ tay</text>
+  <text x="20" y="60" font-size="12">θ5 = 0: trục 4 và trục 6</text>
+  <text x="20" y="76" font-size="12">thẳng hàng (đường đỏ)</text>
+  <path d="M250,185 L250,160 L310,100 L370,40" fill="none" stroke="#555" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="250" y1="160" x2="385" y2="25" stroke="#c4532d" stroke-dasharray="5 4"/>
+  <text x="220" y="230" font-weight="bold">Kỳ dị khuỷu</text>
+  <text x="300" y="140" font-size="12">Tay duỗi thẳng:</text>
+  <text x="300" y="156" font-size="12">tâm cổ tay nằm trên</text>
+  <text x="300" y="172" font-size="12">đường qua trục vai, khuỷu</text>
+  <path d="M490,185 L490,160 L440,110 L490,60" fill="none" stroke="#555" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="490" y1="200" x2="490" y2="20" stroke="#c4532d" stroke-dasharray="5 4"/>
+  <circle cx="490" cy="60" r="6" fill="#f6d5c8" stroke="#c4532d" stroke-width="2"/>
+  <text x="420" y="230" font-weight="bold">Kỳ dị vai</text>
+  <text x="500" y="60" font-size="12">Tâm cổ tay</text>
+  <text x="500" y="76" font-size="12">nằm trên trục 1</text>
+</svg>

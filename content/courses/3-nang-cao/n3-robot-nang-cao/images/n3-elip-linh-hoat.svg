@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 260" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <rect width="540" height="260" fill="#fff"/>
+  <line x1="20" y1="220" x2="250" y2="220" stroke="#999"/>
+  <line x1="40" y1="220" x2="160" y2="150" stroke="#555" stroke-width="7" stroke-linecap="round"/>
+  <line x1="160" y1="150" x2="160" y2="60" stroke="#555" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="160" cy="60" rx="46" ry="22" transform="rotate(-20 160 60)" fill="#cfe0f7" fill-opacity="0.7" stroke="#1f62d0"/>
+  <g fill="#fff" stroke="#333" stroke-width="2"><circle cx="40" cy="220" r="6"/><circle cx="160" cy="150" r="6"/></g>
+  <text x="30" y="248">Tư thế thường: đi được mọi hướng</text>
+  <line x1="290" y1="220" x2="520" y2="220" stroke="#999"/>
+  <line x1="300" y1="200" x2="420" y2="130" stroke="#555" stroke-width="7" stroke-linecap="round"/>
+  <line x1="420" y1="130" x2="498" y2="85" stroke="#555" stroke-width="7" stroke-linecap="round"/>
+  <line x1="476" y1="47" x2="520" y2="123" stroke="#1f62d0" stroke-width="3"/>
+  <g fill="#fff" stroke="#333" stroke-width="2"><circle cx="300" cy="200" r="6"/><circle cx="420" cy="130" r="6"/></g>
+  <text x="290" y="240">Duỗi thẳng (θ2 = 0): elip dẹt</text><text x="290" y="256">thành một đoạn thẳng</text>
+  <text x="20" y="22" fill="#1f62d0">Vùng xanh: các vận tốc đầu tay có được khi ‖θ̇‖ = 1</text>
+</svg>

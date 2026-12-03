@@ -75,5 +75,11 @@
   { "id": "newton-raphson", "vi": "Phương pháp Newton–Raphson", "en": "Newton–Raphson method", "zh": "牛顿-拉夫逊法", "pinyin": "niúdùn-lāfūxùn fǎ" },
   { "id": "law-of-cosines", "vi": "Định lý cos", "en": "Law of cosines", "zh": "余弦定理", "pinyin": "yúxián dìnglǐ" },
   { "id": "initial-guess", "vi": "Giá trị khởi đầu (điểm xuất phát)", "en": "Initial guess", "zh": "初值", "pinyin": "chūzhí" },
-  { "id": "pseudo-inverse", "vi": "Ma trận giả nghịch đảo", "en": "Pseudo-inverse", "zh": "伪逆", "pinyin": "wěinì" }
+  { "id": "pseudo-inverse", "vi": "Ma trận giả nghịch đảo", "en": "Pseudo-inverse", "zh": "伪逆", "pinyin": "wěinì" },
+  { "id": "joint-velocity", "vi": "Vận tốc khớp", "en": "Joint velocity", "zh": "关节速度", "pinyin": "guānjié sùdù" },
+  { "id": "joint-torque", "vi": "Mô-men khớp", "en": "Joint torque", "zh": "关节力矩", "pinyin": "guānjié lìjǔ" },
+  { "id": "manipulability", "vi": "Độ linh hoạt (manipulability)", "en": "Manipulability", "zh": "可操作度", "pinyin": "kěcāozuòdù" },
+  { "id": "wrist-singularity", "vi": "Kỳ dị cổ tay", "en": "Wrist singularity", "zh": "腕部奇异点", "pinyin": "wànbù qíyìdiǎn" },
+  { "id": "elbow-singularity", "vi": "Kỳ dị khuỷu", "en": "Elbow singularity", "zh": "肘部奇异点", "pinyin": "zhǒubù qíyìdiǎn" },
+  { "id": "shoulder-singularity", "vi": "Kỳ dị vai", "en": "Shoulder singularity", "zh": "肩部奇异点", "pinyin": "jiānbù qíyìdiǎn" }
 ]
