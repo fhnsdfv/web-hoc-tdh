@@ -5,7 +5,7 @@
 - 
 
 ## Checklist
-- [ ] `npm run validate` và `npm run typecheck` không lỗi; CI xanh
+- [ ] `npm run validate`, `npm run typecheck`, `npm test` không lỗi; sửa giao diện thì `npm run test:e2e` cũng qua; CI xanh
 - [ ] Nội dung: mỗi bài ≥ 2 nguồn; mỗi khóa ≥ 5 nguồn thuộc ≥ 3 loại; có `coverage.md`
 - [ ] Thông số, tên lệnh của hãng đã đối chiếu manual chính hãng
 - [ ] Bài mới để `verified: false`

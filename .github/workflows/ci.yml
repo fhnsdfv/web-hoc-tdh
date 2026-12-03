@@ -21,6 +21,10 @@ jobs:
       - name: Kiểm tra kiểu TypeScript
         run: npm run typecheck
       - name: Unit test
-        run: npm run test --if-present
+        run: npm test
       - name: Build
-        run: npm run build --if-present
+        run: npm run build
+      - name: Cài Chromium cho test e2e
+        run: npx playwright install --with-deps chromium
+      - name: Test e2e (khổ điện thoại)
+        run: npm run test:e2e
