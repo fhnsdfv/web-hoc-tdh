@@ -10,11 +10,11 @@ Web tự học **lý thuyết** tự động hóa theo dạng **khóa học**, t
 | Thư mục | Chứa gì |
 |---|---|
 | `content/` | Toàn bộ nội dung: khóa học, bài học, nguồn, từ vựng (không có code) |
-| `src/` | Code giao diện (từ Phần 1) |
+| `src/` | Code giao diện (React + TypeScript): `pages/`, `components/`, `lib/`, `styles/` |
 | `docs/` | Thiết kế, lộ trình, quy trình soạn nội dung, quy ước |
 | `templates/` | Mẫu để copy khi thêm khóa hoặc bài mới |
 | `scripts/` | Script kiểm tra nội dung |
-| `tests/` | Test (từ Phần 1) |
+| `tests/` | Test: `unit/` (Vitest), `e2e/` (Playwright), `fixtures/` (khóa mẫu để test) |
 | `.github/` | CI, mẫu PR, mẫu issue |
 
 ## Tiến độ khóa học
@@ -40,20 +40,22 @@ Web tự học **lý thuyết** tự động hóa theo dạng **khóa học**, t
 Trạng thái đi theo thứ tự: Chưa làm → Đề cương → Đang viết → Chờ duyệt → Đã duyệt. Tiến độ các phần xem ở [docs/lo-trinh.md](docs/lo-trinh.md).
 
 ## Lệnh
+Cài thư viện (một lần):
 ```bash
 npm install
 ```
+Chạy web trên máy, rồi mở địa chỉ hiện ra trong terminal (thường là http://localhost:5173):
 ```bash
-npm run validate
+npm run dev
 ```
-```bash
-npm run typecheck
-```
-- `npm install`: cài thư viện.
-- `npm run validate`: kiểm tra nội dung trong `content/`.
-- `npm run typecheck`: kiểm tra kiểu TypeScript.
 
-Lệnh chạy app sẽ có từ Phần 1.
+| Lệnh | Làm gì |
+|---|---|
+| `npm run validate` | Kiểm tra nội dung trong `content/` |
+| `npm run typecheck` | Kiểm tra kiểu TypeScript |
+| `npm test` | Unit test (Vitest) |
+| `npm run build` | Build ra `dist/`, chạy được trên mọi host tĩnh |
+| `npm run test:e2e` | Test giao diện khổ điện thoại (Playwright) bằng khóa mẫu; lần đầu cần `npx playwright install chromium` |
 
 ## Thêm hoặc sửa nội dung
 - Thêm khóa, thêm bài: làm theo [docs/quy-trinh-noi-dung.md](docs/quy-trinh-noi-dung.md) và copy mẫu trong `templates/`.

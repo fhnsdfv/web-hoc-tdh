@@ -15,5 +15,5 @@ Repo web học lý thuyết tự động hóa dạng khóa học. Đọc trướ
 - **Bản quyền:** viết lại bằng lời mình, không chép nguyên văn. Riêng nguồn CC BY được chuyển thể, nhưng vẫn phải ghi nguồn.
 - **Duyệt:** bài mới luôn `verified: false`; chỉ đổi thành `true` khi anh đã duyệt.
 - **Từ vựng:** dùng chung trong `content/glossary.json`; pinyin viết bằng dấu thanh, không dùng số.
-- **Kiểm tra:** chạy `npm run validate` và `npm run typecheck` trước khi commit.
+- **Kiểm tra:** chạy `npm run validate`, `npm run typecheck` và `npm test` trước khi commit; sửa giao diện thì chạy thêm `npm run test:e2e`.
 - **Artifact:** hỏi anh trước khi publish.
