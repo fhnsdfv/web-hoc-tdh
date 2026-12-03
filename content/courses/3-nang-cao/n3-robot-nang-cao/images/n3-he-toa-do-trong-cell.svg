@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" font-family="sans-serif" font-size="13">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker>
+  </defs>
+  <rect width="540" height="300" fill="#fff"/>
+  <line x1="20" y1="262" x2="520" y2="262" stroke="#999"/>
+  <rect x="80" y="236" width="70" height="26" fill="#ccd6e0" stroke="#333"/>
+  <path d="M115,236 L160,140 L300,112 L300,150" fill="none" stroke="#555" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="300" y1="150" x2="300" y2="190" stroke="#333" stroke-width="5"/>
+  <rect x="340" y="232" width="150" height="30" fill="#f3e3c3" stroke="#333"/>
+  <g stroke-width="2">
+    <line x1="115" y1="250" x2="150" y2="250" stroke="#d33" marker-end="url(#a)"/>
+    <line x1="115" y1="250" x2="115" y2="215" stroke="#36c" marker-end="url(#a)"/>
+    <line x1="300" y1="150" x2="330" y2="150" stroke="#d33" marker-end="url(#a)"/>
+    <line x1="300" y1="190" x2="330" y2="190" stroke="#d33" marker-end="url(#a)"/>
+    <line x1="300" y1="190" x2="300" y2="222" stroke="#36c" marker-end="url(#a)"/>
+    <line x1="355" y1="232" x2="390" y2="232" stroke="#d33" marker-end="url(#a)"/>
+    <line x1="355" y1="232" x2="355" y2="198" stroke="#36c" marker-end="url(#a)"/>
+  </g>
+  <g stroke="#1f62d0" stroke-width="1.5" stroke-dasharray="5 4" fill="none">
+    <path d="M120,210 Q190,60 292,140" marker-end="url(#a)"/>
+    <path d="M118,212 Q230,170 350,200" marker-end="url(#a)"/>
+  </g>
+  <text x="60" y="282">{B} đế</text>
+  <text x="250" y="100">{F} mặt bích</text>
+  <text x="200" y="196">{T} dụng cụ (TCP)</text>
+  <text x="400" y="222">{W} phôi</text>
+  <text x="150" y="70" fill="#1f62d0">T_BF: động học thuận</text>
+  <text x="306" y="172" fill="#1f62d0">T_FT</text>
+  <text x="190" y="226" fill="#1f62d0">T_BW</text>
+  <text x="20" y="20" fill="#d33">x</text><text x="32" y="20">,</text><text x="42" y="20" fill="#36c">z</text><text x="56" y="20">: hai trục của mỗi hệ (trục y vuông góc mặt giấy)</text>
+</svg>

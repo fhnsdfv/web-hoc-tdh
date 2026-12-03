@@ -47,5 +47,13 @@
   { "id": "tool-center-point", "vi": "Điểm tâm dụng cụ (TCP)", "en": "Tool center point (TCP)", "zh": "工具中心点", "pinyin": "gōngjù zhōngxīndiǎn" },
   { "id": "robot-calibration", "vi": "Hiệu chuẩn robot", "en": "Robot calibration", "zh": "机器人标定", "pinyin": "jīqìrén biāodìng" },
   { "id": "laser-tracker", "vi": "Laser tracker (thiết bị đo bằng laser)", "en": "Laser tracker", "zh": "激光跟踪仪", "pinyin": "jīguāng gēnzōngyí" },
-  { "id": "mastering", "vi": "Hiệu chuẩn điểm không (mastering)", "en": "Mastering (zero calibration)", "zh": "零点标定", "pinyin": "língdiǎn biāodìng" }
+  { "id": "mastering", "vi": "Hiệu chuẩn điểm không (mastering)", "en": "Mastering (zero calibration)", "zh": "零点标定", "pinyin": "língdiǎn biāodìng" },
+  { "id": "coordinate-frame", "vi": "Hệ tọa độ", "en": "Coordinate frame", "zh": "坐标系", "pinyin": "zuòbiāoxì" },
+  { "id": "base-frame", "vi": "Hệ tọa độ đế (base)", "en": "Base frame", "zh": "基坐标系", "pinyin": "jī zuòbiāoxì" },
+  { "id": "tool-frame", "vi": "Hệ tọa độ dụng cụ", "en": "Tool frame", "zh": "工具坐标系", "pinyin": "gōngjù zuòbiāoxì" },
+  { "id": "work-object-frame", "vi": "Hệ tọa độ phôi (user frame, work object)", "en": "Work object frame (user frame)", "zh": "工件坐标系", "pinyin": "gōngjiàn zuòbiāoxì" },
+  { "id": "flange", "vi": "Mặt bích cổ tay robot", "en": "Flange", "zh": "法兰", "pinyin": "fǎlán" },
+  { "id": "roll-pitch-yaw", "vi": "Góc roll–pitch–yaw (RPY)", "en": "Roll–pitch–yaw angles", "zh": "横滚-俯仰-偏航角", "pinyin": "hénggǔn-fǔyǎng-piānháng jiǎo" },
+  { "id": "axis-angle", "vi": "Biểu diễn trục–góc (vector quay)", "en": "Axis–angle (rotation vector)", "zh": "轴角", "pinyin": "zhóujiǎo" },
+  { "id": "gimbal-lock", "vi": "Khóa gimbal (kỳ dị của góc Euler)", "en": "Gimbal lock", "zh": "万向节死锁", "pinyin": "wànxiàngjié sǐsuǒ" }
 ]

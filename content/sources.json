@@ -223,5 +223,47 @@
     "type": "bai-viet",
     "lang": "zh",
     "note": "Đối chiếu thuật ngữ tiếng Trung"
+  },
+  {
+    "id": "abb-rapid-reference",
+    "title": "Technical reference manual – RAPID Instructions, Functions and Data types (RobotWare 6)",
+    "author": "ABB",
+    "url": "https://library.e.abb.com/public/b227fcd260204c4dbeb8a58f8002fe64/Rapid_instructions.pdf",
+    "type": "manual",
+    "lang": "en",
+    "note": "Tài liệu 3HAC050917-001, bản F (2017)"
+  },
+  {
+    "id": "ur-script-manual",
+    "title": "Script Directory – PolyScope 5 (bản 5.26)",
+    "author": "Universal Robots",
+    "url": "https://www.universal-robots.com/manuals/EN/PDF/SW5_26/scriptmanualG5/script_directory_Poly5.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "robodk-general",
+    "title": "RoboDK Documentation – General (định nghĩa TCP, hệ tọa độ, thời gian chu kỳ)",
+    "author": "RoboDK",
+    "url": "https://robodk.com/doc/en/General.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "robodk-robomath",
+    "title": "RoboDK API – robomath (đổi tư thế sang định dạng của từng hãng)",
+    "author": "RoboDK",
+    "url": "https://robodk.com/doc/en/PythonAPI/robodk.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "uhh-intro-robotics",
+    "title": "Introduction to Robotics (bài giảng học kỳ hè 2021)",
+    "author": "Nhóm TAMS, Đại học Hamburg",
+    "url": "https://tams-www.informatik.uni-hamburg.de/lehre/2021ss/vorlesung/itr/",
+    "type": "bai-giang",
+    "lang": "en",
+    "note": "Slide bài giảng: động học thuận, DH, động học nghịch, Jacobian, quỹ đạo"
   }
 ]
