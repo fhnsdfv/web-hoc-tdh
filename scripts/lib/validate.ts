@@ -61,7 +61,8 @@ interface LessonState {
 }
 
 /** Kiểm tra toàn bộ thư mục nội dung: nguồn, từ vựng, khóa, chương, bài. */
-export function validateContent(contentDir: string, displayRoot = process.cwd()): ValidationReport {
+export function validateContent(dir: string, displayRoot = process.cwd()): ValidationReport {
+  const contentDir = resolve(dir);
   const errors: string[] = [];
   const warnings: string[] = [];
   const stats: ValidationStats = { sources: 0, terms: 0, courses: 0, lessons: 0, written: 0 };
