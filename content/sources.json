@@ -193,7 +193,7 @@
     "id": "robodk-robot-calibration",
     "title": "Robot Calibration (Laser Tracker) – RoboDK Documentation",
     "author": "RoboDK",
-    "url": "https://robodk.com/doc/en/Robot-Calibration-LaserTracker-Introduction.html",
+    "url": "https://robodk.com/doc/en/Robot-Calibration-LaserTracker.html",
     "type": "manual",
     "lang": "en"
   },
@@ -333,5 +333,58 @@
     "type": "bai-viet",
     "lang": "en",
     "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "wiki-robot-calibration",
+    "title": "Robot calibration",
+    "author": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Robot_calibration",
+    "type": "bai-viet",
+    "lang": "en",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "kuric-pose-repeatability",
+    "title": "Measurement of industrial robot pose repeatability",
+    "author": "I. Kuric, V. Tlach, Z. Ságová, M. Císar, I. Gritsuk",
+    "url": "https://doi.org/10.1051/matecconf/201824401015",
+    "type": "bai-viet",
+    "lang": "en",
+    "license": "CC BY 4.0",
+    "note": "MATEC Web of Conferences 244, 01015 (2018)"
+  },
+  {
+    "id": "bonev-repeatability",
+    "title": "Measuring position repeatability of industrial robots",
+    "author": "Ilian Bonev (Robohub)",
+    "url": "https://robohub.org/measuring-position-repeatability-of-industrial-robots/",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "kim-armada-2025",
+    "title": "A low-cost and lightweight 6 DoF bimanual arm for dynamic and contact-rich manipulation",
+    "author": "J. Kim, J. Kim, Y. Jang, D. Lee, B. Kim",
+    "url": "https://arxiv.org/abs/2502.16908",
+    "type": "bai-viet",
+    "lang": "en",
+    "note": "Mục thí nghiệm độ lặp lại theo ISO 9283"
+  },
+  {
+    "id": "controlcom-rev-counters",
+    "title": "The Importance of Rev Counters When Troubleshooting a Robot",
+    "author": "Damond Goodwin (control.com)",
+    "url": "https://control.com/technical-articles/the-importance-of-rev-counters-when-troubleshooting-a-robot/",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "abb-irb120-product-manual",
+    "title": "Product manual – IRB 120",
+    "author": "ABB",
+    "url": "https://library.e.abb.com/public/35c8d30aebad4d13b945a1943e354ac5/3HAC035728%20PM%20IRB%20120-en.pdf",
+    "type": "manual",
+    "lang": "en",
+    "note": "Tài liệu 3HAC035728-001, bản W; chương 5 Calibration"
   }
 ]

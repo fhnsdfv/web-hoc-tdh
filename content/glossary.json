@@ -98,5 +98,14 @@
   { "id": "reachability", "vi": "Khả năng với tới", "en": "Reachability", "zh": "可达性", "pinyin": "kědáxìng" },
   { "id": "joint-limit", "vi": "Giới hạn khớp", "en": "Joint limit", "zh": "关节限位", "pinyin": "guānjié xiànwèi" },
   { "id": "cycle-time", "vi": "Thời gian chu kỳ", "en": "Cycle time", "zh": "循环时间", "pinyin": "xúnhuán shíjiān" },
-  { "id": "robot-driver", "vi": "Driver robot (điều khiển trực tiếp từ máy tính)", "en": "Robot driver", "zh": "机器人驱动程序", "pinyin": "jīqìrén qūdòng chéngxù" }
+  { "id": "robot-driver", "vi": "Driver robot (điều khiển trực tiếp từ máy tính)", "en": "Robot driver", "zh": "机器人驱动程序", "pinyin": "jīqìrén qūdòng chéngxù" },
+  { "id": "barycenter", "vi": "Tâm các điểm đo (barycenter)", "en": "Barycenter", "zh": "重心", "pinyin": "zhòngxīn" },
+  { "id": "kinematic-calibration", "vi": "Hiệu chuẩn động học", "en": "Kinematic calibration", "zh": "运动学标定", "pinyin": "yùndòngxué biāodìng" },
+  { "id": "tcp-calibration", "vi": "Hiệu chuẩn TCP", "en": "TCP calibration", "zh": "工具中心点标定", "pinyin": "gōngjù zhōngxīndiǎn biāodìng" },
+  { "id": "three-point-method", "vi": "Phương pháp 3 điểm", "en": "Three-point method", "zh": "三点法", "pinyin": "sāndiǎnfǎ" },
+  { "id": "least-squares", "vi": "Bình phương tối thiểu", "en": "Least squares", "zh": "最小二乘法", "pinyin": "zuìxiǎo èrchéngfǎ" },
+  { "id": "backlash", "vi": "Độ rơ (khe hở hộp số)", "en": "Backlash", "zh": "背隙", "pinyin": "bèixì" },
+  { "id": "stiffness", "vi": "Độ cứng vững", "en": "Stiffness", "zh": "刚度", "pinyin": "gāngdù" },
+  { "id": "encoder", "vi": "Bộ mã hóa vòng quay (encoder)", "en": "Encoder", "zh": "编码器", "pinyin": "biānmǎqì" },
+  { "id": "revolution-counter", "vi": "Bộ đếm vòng quay động cơ", "en": "Revolution counter", "zh": "转数计数器", "pinyin": "zhuànshù jìshùqì" }
 ]
