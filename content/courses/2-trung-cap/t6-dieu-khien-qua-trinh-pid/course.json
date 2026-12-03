@@ -1,0 +1,21 @@
+{
+  "code": "t6",
+  "title": "Điều khiển quá trình và PID",
+  "level": 2,
+  "status": "chua-lam",
+  "overview": "Điều khiển các đại lượng liên tục như nhiệt độ, áp suất, lưu lượng.",
+  "objectives": [
+    "Điều khiển vòng hở và vòng kín",
+    "Đo áp suất, mức, nhiệt độ (PT100, cặp nhiệt), lưu lượng",
+    "Thuật toán PID",
+    "Các phương pháp chỉnh PID"
+  ],
+  "outcomes": [
+    "Giải thích được tác dụng của P, I, D",
+    "Đọc được đồ thị đáp ứng, nhận ra quá điều chỉnh và dao động",
+    "Nắm cách chỉnh PID theo các phương pháp cơ bản"
+  ],
+  "prerequisites": [
+    "c2"
+  ]
+}

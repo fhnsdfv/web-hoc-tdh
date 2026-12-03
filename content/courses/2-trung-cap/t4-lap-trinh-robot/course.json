@@ -1,0 +1,25 @@
+{
+  "code": "t4",
+  "title": "Lập trình robot công nghiệp",
+  "level": 2,
+  "status": "chua-lam",
+  "overview": "Cách robot được dạy điểm và lập trình để làm việc trong một cell sản xuất.",
+  "objectives": [
+    "Bậc tự do",
+    "Hệ tọa độ base, tool, user; TCP",
+    "Chuyển động PTP, thẳng, tròn",
+    "Độ chính xác và độ lặp lại",
+    "Teach pendant",
+    "I/O và giao tiếp robot–PLC",
+    "Vùng an toàn"
+  ],
+  "outcomes": [
+    "Nắm nguyên lý thiết lập hệ tọa độ dụng cụ và hệ tọa độ phôi",
+    "Chọn được kiểu chuyển động phù hợp",
+    "Thiết kế được bảng tín hiệu bắt tay robot–PLC",
+    "Đọc hiểu được chương trình robot gắp–đặt"
+  ],
+  "prerequisites": [
+    "c4"
+  ]
+}

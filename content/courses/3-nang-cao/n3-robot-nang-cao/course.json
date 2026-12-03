@@ -1,0 +1,23 @@
+{
+  "code": "n3",
+  "title": "Robot nâng cao",
+  "level": 3,
+  "status": "chua-lam",
+  "overview": "Toán học và kỹ thuật đằng sau chuyển động của robot.",
+  "objectives": [
+    "Ma trận biến đổi, tham số DH",
+    "Động học thuận và động học nghịch",
+    "Quy hoạch quỹ đạo",
+    "Điểm kỳ dị",
+    "Lập trình offline và mô phỏng",
+    "Hiệu chuẩn robot"
+  ],
+  "outcomes": [
+    "Tính được động học thuận cho tay máy đơn giản",
+    "Giải thích được nghiệm động học nghịch và điểm kỳ dị",
+    "Hiểu quy trình lập trình offline và hiệu chuẩn robot"
+  ],
+  "prerequisites": [
+    "t4"
+  ]
+}

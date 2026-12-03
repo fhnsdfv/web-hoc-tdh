@@ -1,0 +1,18 @@
+{
+  "code": "c5",
+  "title": "Nhập môn xử lý ảnh",
+  "level": 1,
+  "status": "chua-lam",
+  "overview": "Máy “nhìn” như thế nào; các thành phần của hệ vision và ứng dụng trong sản xuất.",
+  "objectives": [
+    "Các thành phần: chiếu sáng, ống kính, cảm biến ảnh, bộ xử lý",
+    "Ảnh số, pixel, độ phân giải",
+    "Các ứng dụng: kiểm tra, đo, định vị, đọc mã"
+  ],
+  "outcomes": [
+    "Giải thích được vai trò của từng thành phần",
+    "Nhận biết được bài toán nào giải được bằng vision",
+    "Mô tả được luồng xử lý của một hệ vision"
+  ],
+  "prerequisites": []
+}

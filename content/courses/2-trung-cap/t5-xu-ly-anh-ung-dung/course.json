@@ -1,0 +1,22 @@
+{
+  "code": "t5",
+  "title": "Xử lý ảnh ứng dụng",
+  "level": 2,
+  "status": "chua-lam",
+  "overview": "Thiết kế một hệ vision chạy ổn định trên dây chuyền.",
+  "objectives": [
+    "Chọn camera (độ phân giải, tốc độ, màn trập) và ống kính (tiêu cự, FOV, độ sâu trường)",
+    "Kỹ thuật chiếu sáng: backlight, coaxial, dome, chiếu góc thấp",
+    "Thuật toán: threshold, blob, edge, pattern matching",
+    "Đo kích thước; đọc mã và OCR",
+    "Hiệu chuẩn pixel → mm"
+  ],
+  "outcomes": [
+    "Tính được độ phân giải và tiêu cự cần cho bài toán",
+    "Chọn được kiểu chiếu sáng theo bề mặt vật",
+    "Chọn được thuật toán cho kiểm tra, đo và định vị"
+  ],
+  "prerequisites": [
+    "c5"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "code": "t2",
+  "title": "Điều khiển chuyển động",
+  "level": 2,
+  "status": "chua-lam",
+  "overview": "Điều khiển vị trí và tốc độ bằng step/servo, phần cốt lõi của máy chính xác.",
+  "objectives": [
+    "So sánh động cơ step và servo",
+    "Encoder",
+    "Điều khiển bằng xung và qua EtherCAT",
+    "Homing, JOG, định vị tuyệt đối và tương đối",
+    "Tỉ số bánh răng điện tử, giới hạn hành trình"
+  ],
+  "outcomes": [
+    "Chọn được step hay servo cho ứng dụng",
+    "Tính được số xung/vòng và tỉ số truyền",
+    "Giải thích được trình tự homing và định vị",
+    "Đọc hiểu được chương trình điều khiển trục"
+  ],
+  "prerequisites": [
+    "t1"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "code": "n4",
+  "title": "Xử lý ảnh nâng cao",
+  "level": 3,
+  "status": "chua-lam",
+  "overview": "Vision dẫn đường cho robot và các bài toán kiểm tra khó.",
+  "objectives": [
+    "Hiệu chuẩn tay–mắt và vision dẫn robot",
+    "3D vision: ánh sáng cấu trúc, tam giác laser, stereo",
+    "Ống kính telecentric",
+    "Camera line-scan",
+    "Deep learning kiểm lỗi"
+  ],
+  "outcomes": [
+    "Giải thích được quy trình hiệu chuẩn tay–mắt",
+    "Chọn được công nghệ 3D phù hợp",
+    "Đánh giá được khi nào nên dùng deep learning thay cho thuật toán truyền thống"
+  ],
+  "prerequisites": [
+    "t4",
+    "t5"
+  ]
+}

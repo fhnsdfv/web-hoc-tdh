@@ -1,0 +1,24 @@
+{
+  "code": "n5",
+  "title": "Hệ thống và an toàn máy",
+  "level": 3,
+  "status": "chua-lam",
+  "overview": "Kết nối máy với hệ thống của nhà máy và bảo đảm an toàn theo tiêu chuẩn.",
+  "objectives": [
+    "OPC UA",
+    "MES và IIoT",
+    "An ninh mạng công nghiệp",
+    "Đánh giá rủi ro",
+    "ISO 13849 (mức PL)",
+    "Safety relay và safety PLC",
+    "ISO 10218 và ISO/TS 15066"
+  ],
+  "outcomes": [
+    "Thiết kế được luồng dữ liệu từ máy lên MES",
+    "Làm được đánh giá rủi ro cơ bản và xác định mức PL yêu cầu",
+    "Giải thích được các yêu cầu an toàn cho cell robot và cobot"
+  ],
+  "prerequisites": [
+    "t3"
+  ]
+}

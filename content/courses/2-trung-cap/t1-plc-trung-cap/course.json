@@ -1,0 +1,25 @@
+{
+  "code": "t1",
+  "title": "Lập trình PLC trung cấp",
+  "level": 2,
+  "status": "chua-lam",
+  "overview": "Chuyển từ viết ladder rời rạc sang lập trình máy có cấu trúc, dễ bảo trì.",
+  "objectives": [
+    "Các ngôn ngữ IEC 61131-3: LD, FBD, ST, SFC",
+    "Lập trình tuần tự và máy trạng thái",
+    "Khối hàm (FB)",
+    "Xử lý tín hiệu analog và scaling",
+    "Alarm",
+    "Quy trình làm máy 5 bước"
+  ],
+  "outcomes": [
+    "Chọn được ngôn ngữ phù hợp cho từng phần chương trình",
+    "Thiết kế được trình tự máy bằng máy trạng thái hoặc SFC",
+    "Viết được FB dùng lại cho xi lanh, motor",
+    "Dựng được cấu trúc chương trình chuẩn cho một máy"
+  ],
+  "prerequisites": [
+    "c2",
+    "c3"
+  ]
+}

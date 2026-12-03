@@ -1,0 +1,20 @@
+{
+  "code": "c1",
+  "title": "Điện công nghiệp cơ bản",
+  "level": 1,
+  "status": "chua-lam",
+  "overview": "Nền tảng điện của mọi máy tự động: nguồn điện, khí cụ điện và mạch điều khiển bằng rơ-le.",
+  "objectives": [
+    "Điện DC/AC, định luật Ohm, công suất",
+    "Khí cụ điện: CB, contactor, relay, rơ-le nhiệt",
+    "Mạch điều khiển bằng rơ-le",
+    "Ký hiệu bản vẽ điện theo IEC",
+    "An toàn điện"
+  ],
+  "outcomes": [
+    "Đọc được bản vẽ điện cơ bản",
+    "Giải thích được mạch khởi động–dừng có tự giữ",
+    "Chọn được CB, contactor theo dòng tải"
+  ],
+  "prerequisites": []
+}

@@ -1,0 +1,23 @@
+{
+  "code": "n1",
+  "title": "PLC nâng cao",
+  "level": 3,
+  "status": "chua-lam",
+  "overview": "Kỹ thuật lập trình PLC cho dự án lớn, nhiều máy, nhiều người cùng làm.",
+  "objectives": [
+    "Lập trình hướng đối tượng (IEC 61131-3 bản 3)",
+    "Thiết kế thư viện FB",
+    "Chuẩn PackML",
+    "Chạy thử ảo (virtual commissioning)",
+    "Quản lý phiên bản"
+  ],
+  "outcomes": [
+    "Thiết kế được chương trình theo module",
+    "Xây dựng được thư viện FB dùng chung",
+    "Áp dụng được mô hình trạng thái PackML",
+    "Hiểu quy trình chạy thử ảo trước khi lên máy thật"
+  ],
+  "prerequisites": [
+    "t1"
+  ]
+}

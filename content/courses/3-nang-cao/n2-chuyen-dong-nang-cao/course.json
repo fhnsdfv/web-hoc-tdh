@@ -1,0 +1,22 @@
+{
+  "code": "n2",
+  "title": "Chuyển động nâng cao",
+  "level": 3,
+  "status": "chua-lam",
+  "overview": "Phối hợp nhiều trục cho máy tốc độ cao và chính xác cao.",
+  "objectives": [
+    "Khối hàm PLCopen Motion",
+    "Nội suy đường thẳng và cung tròn",
+    "Cam và gear điện tử",
+    "Đồng bộ trục",
+    "Chỉnh gain servo"
+  ],
+  "outcomes": [
+    "Đọc và áp dụng được các khối PLCopen Motion",
+    "Thiết kế được biên dạng cam điện tử",
+    "Giải thích được ảnh hưởng của gain đến đáp ứng servo"
+  ],
+  "prerequisites": [
+    "t2"
+  ]
+}

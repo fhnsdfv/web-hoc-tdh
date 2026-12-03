@@ -1,0 +1,22 @@
+{
+  "code": "c2",
+  "title": "Cảm biến và cơ cấu chấp hành",
+  "level": 1,
+  "status": "chua-lam",
+  "overview": "Các thiết bị giúp máy “cảm nhận” và “chuyển động”.",
+  "objectives": [
+    "Cảm biến tiệm cận, cảm biến quang, encoder",
+    "Cảm biến analog (4–20 mA, 0–10 V); ngõ ra NPN/PNP",
+    "Khí nén: xi lanh, van điện từ, giác hút",
+    "Motor AC/DC và biến tần"
+  ],
+  "outcomes": [
+    "Chọn được loại cảm biến phù hợp cho từng ứng dụng",
+    "Nắm nguyên lý đấu cảm biến NPN/PNP vào PLC",
+    "Giải thích được mạch khí nén điều khiển xi lanh",
+    "Hiểu các tham số cơ bản của biến tần"
+  ],
+  "prerequisites": [
+    "c1"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "code": "t3",
+  "title": "Truyền thông công nghiệp và HMI/SCADA",
+  "level": 2,
+  "status": "chua-lam",
+  "overview": "Cách các thiết bị trong nhà máy trao đổi dữ liệu với nhau và với người vận hành.",
+  "objectives": [
+    "RS232, RS485",
+    "Modbus RTU và Modbus TCP",
+    "EtherCAT, EtherNet/IP, PROFINET, CC-Link IE",
+    "Thiết kế HMI: màn hình, alarm, recipe",
+    "SCADA"
+  ],
+  "outcomes": [
+    "Phân biệt và chọn được mạng phù hợp",
+    "Giải thích được khung Modbus và bảng địa chỉ",
+    "Thiết kế được bố cục màn hình HMI chuẩn",
+    "Hiểu kiến trúc một hệ SCADA"
+  ],
+  "prerequisites": [
+    "c3"
+  ]
+}

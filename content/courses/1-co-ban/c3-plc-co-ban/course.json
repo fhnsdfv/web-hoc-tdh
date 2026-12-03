@@ -1,0 +1,22 @@
+{
+  "code": "c3",
+  "title": "PLC cơ bản",
+  "level": 1,
+  "status": "chua-lam",
+  "overview": "PLC là gì, hoạt động ra sao và cách viết chương trình ladder đầu tiên.",
+  "objectives": [
+    "Cấu trúc phần cứng PLC",
+    "Chu kỳ quét",
+    "Địa chỉ I/O (Omron, Inovance)",
+    "Lệnh tiếp điểm, cuộn dây, set/reset, bắt sườn",
+    "Timer và counter"
+  ],
+  "outcomes": [
+    "Giải thích được chu kỳ quét",
+    "Viết được các mạch ladder cơ bản: tự giữ, khóa chéo, trễ thời gian, đếm sản phẩm",
+    "Đọc hiểu được chương trình ladder đơn giản của một máy"
+  ],
+  "prerequisites": [
+    "c1"
+  ]
+}
