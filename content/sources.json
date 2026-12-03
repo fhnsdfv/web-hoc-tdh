@@ -71,7 +71,7 @@
     "url": "https://robotacademy.net.au",
     "type": "khoa-hoc",
     "lang": "en",
-    "note": "Chưa mở trực tiếp trang, cần kiểm khi dùng"
+    "note": "Chưa mở được trang (bị chặn truy cập tự động), cần kiểm khi dùng"
   },
   {
     "id": "siemens-basics-robotics",
@@ -91,11 +91,12 @@
   },
   {
     "id": "modern-robotics-coursera",
-    "title": "Modern Robotics (Coursera)",
+    "title": "Modern Robotics: Mechanics, Planning, and Control (Coursera Specialization)",
     "author": "Northwestern University",
-    "url": "https://www.coursera.org/learn/modernrobotics-course1",
+    "url": "https://www.coursera.org/specializations/modernrobotics",
     "type": "khoa-hoc",
-    "lang": "en"
+    "lang": "en",
+    "note": "6 khóa; khóa 1–3 ứng với chương 2–9 của sách Lynch & Park"
   },
   {
     "id": "ur-academy",
@@ -153,5 +154,74 @@
     "url": "https://damodev.csdn.net/6ae0506d49ed150a32da2e0f.html",
     "type": "bai-viet",
     "lang": "zh"
+  },
+  {
+    "id": "lynch-park-modern-robotics",
+    "title": "Modern Robotics: Mechanics, Planning, and Control",
+    "author": "Kevin M. Lynch, Frank C. Park (Cambridge University Press, 2017)",
+    "url": "https://hades.mech.northwestern.edu/index.php/Modern_Robotics",
+    "type": "sach",
+    "lang": "en",
+    "note": "Có bản PDF preprint miễn phí trên trang của tác giả; phụ lục C về tham số DH"
+  },
+  {
+    "id": "craig-intro-robotics",
+    "title": "Introduction to Robotics: Mechanics and Control (4th edition)",
+    "author": "John J. Craig (Pearson, 2018)",
+    "url": "https://www.pearson.com/en-us/subject-catalog/p/introduction-to-robotics-mechanics-and-control/P200000003304/9780133489798",
+    "type": "sach",
+    "lang": "en",
+    "note": "Sách trả phí"
+  },
+  {
+    "id": "ur-what-is-singularity",
+    "title": "What is a singularity?",
+    "author": "Universal Robots",
+    "url": "https://www.universal-robots.com/articles/ur/application-installation/what-is-a-singularity/",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "beckhoff-tf5240-singularities",
+    "title": "TF5240 Kinematic transformations – Singularities with a six-axis articulated robot kinematic",
+    "author": "Beckhoff",
+    "url": "https://infosys.beckhoff.com/content/1033/tf5240_kinematic_transformation/1049596043.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "robodk-robot-calibration",
+    "title": "Robot Calibration (Laser Tracker) – RoboDK Documentation",
+    "author": "RoboDK",
+    "url": "https://robodk.com/doc/en/Robot-Calibration-LaserTracker-Introduction.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "robodk-getting-started",
+    "title": "Getting Started – RoboDK Documentation",
+    "author": "RoboDK",
+    "url": "https://robodk.com/doc/en/Getting-Started.html",
+    "type": "manual",
+    "lang": "en",
+    "note": "Quy trình mô phỏng, lập trình offline và post processor"
+  },
+  {
+    "id": "iso-9283",
+    "title": "ISO 9283:1998 Manipulating industrial robots — Performance criteria and related test methods",
+    "author": "ISO",
+    "url": "https://webstore.ansi.org/standards/iso/ISO92831998",
+    "type": "tieu-chuan",
+    "lang": "en",
+    "note": "Bản gốc phải mua; tham khảo qua tài liệu tóm tắt công khai"
+  },
+  {
+    "id": "csdn-dh-zh",
+    "title": "【机器人知识体系搭建】03_正运动学与 DH 约定",
+    "author": "CSDN",
+    "url": "https://damodev.csdn.net/6afbb71d40858c2d881bf093.html",
+    "type": "bai-viet",
+    "lang": "zh",
+    "note": "Đối chiếu thuật ngữ tiếng Trung"
   }
 ]
