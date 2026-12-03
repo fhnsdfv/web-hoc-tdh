@@ -1,0 +1,22 @@
+{
+  "code": "c3",
+  "title": "PLC cơ bản",
+  "level": 1,
+  "status": "de-cuong",
+  "overview": "Giới thiệu tổng quát: khóa nói về gì, vì sao cần học.",
+  "objectives": [
+    "Mục tiêu 1: kiến thức khóa sẽ dạy",
+    "Mục tiêu 2"
+  ],
+  "outcomes": [
+    "Học xong giải thích được …",
+    "Học xong đọc/viết/chọn được …"
+  ],
+  "prerequisites": ["c1"],
+  "hours": 8,
+  "sources": ["kuphaldt-lia", "plcacademy", "hust-fx5u", "hnue-plc", "greatlearning-plc"],
+  "chapters": [
+    { "dir": "01-tong-quan-plc", "title": "Tổng quan về PLC" },
+    { "dir": "02-chu-ky-quet", "title": "Chu kỳ quét" }
+  ]
+}
