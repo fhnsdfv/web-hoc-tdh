@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+  <rect width="460" height="260" fill="#fff"/>
+  <circle cx="230" cy="230" r="14" fill="#999" stroke="#333"/>
+  <text x="200" y="256" font-size="12">robot (nhìn từ trên)</text>
+  <path d="M80,90 Q230,-10 380,90" fill="none" stroke="#c4532d" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <line x1="80" y1="90" x2="378" y2="90" stroke="#1f62d0" stroke-width="2" marker-end="url(#a)"/>
+  <circle cx="80" cy="90" r="5" fill="#333"/><circle cx="380" cy="90" r="5" fill="#333"/>
+  <text x="50" y="112">A</text><text x="392" y="112">B</text>
+  <text x="150" y="26" fill="#c4532d">Nội suy khớp: TCP đi theo đường cong</text>
+  <text x="120" y="118" fill="#1f62d0">Nội suy Đề-các: TCP đi đúng đường thẳng</text>
+  <line x1="230" y1="216" x2="230" y2="100" stroke="#bbb" stroke-dasharray="3 3"/>
+  <text x="240" y="170" font-size="12" fill="#777">đường thẳng đi sát robot hơn:</text>
+  <text x="240" y="186" font-size="12" fill="#777">dễ chạm vùng kỳ dị vai</text>
+</svg>

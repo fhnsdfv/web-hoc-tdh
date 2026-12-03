@@ -81,5 +81,15 @@
   { "id": "manipulability", "vi": "Độ linh hoạt (manipulability)", "en": "Manipulability", "zh": "可操作度", "pinyin": "kěcāozuòdù" },
   { "id": "wrist-singularity", "vi": "Kỳ dị cổ tay", "en": "Wrist singularity", "zh": "腕部奇异点", "pinyin": "wànbù qíyìdiǎn" },
   { "id": "elbow-singularity", "vi": "Kỳ dị khuỷu", "en": "Elbow singularity", "zh": "肘部奇异点", "pinyin": "zhǒubù qíyìdiǎn" },
-  { "id": "shoulder-singularity", "vi": "Kỳ dị vai", "en": "Shoulder singularity", "zh": "肩部奇异点", "pinyin": "jiānbù qíyìdiǎn" }
+  { "id": "shoulder-singularity", "vi": "Kỳ dị vai", "en": "Shoulder singularity", "zh": "肩部奇异点", "pinyin": "jiānbù qíyìdiǎn" },
+  { "id": "path", "vi": "Đường đi (hình học)", "en": "Path", "zh": "路径", "pinyin": "lùjìng" },
+  { "id": "joint-space", "vi": "Không gian khớp", "en": "Joint space", "zh": "关节空间", "pinyin": "guānjié kōngjiān" },
+  { "id": "cartesian-space", "vi": "Không gian Đề-các", "en": "Cartesian space", "zh": "笛卡尔空间", "pinyin": "dìkǎ'ěr kōngjiān" },
+  { "id": "trapezoidal-profile", "vi": "Profile vận tốc hình thang", "en": "Trapezoidal velocity profile", "zh": "梯形速度曲线", "pinyin": "tīxíng sùdù qūxiàn" },
+  { "id": "s-curve", "vi": "Profile vận tốc chữ S", "en": "S-curve profile", "zh": "S形速度曲线", "pinyin": "S xíng sùdù qūxiàn" },
+  { "id": "jerk", "vi": "Độ giật (đạo hàm của gia tốc)", "en": "Jerk", "zh": "加加速度", "pinyin": "jiājiāsùdù" },
+  { "id": "linear-interpolation", "vi": "Nội suy đường thẳng", "en": "Linear interpolation", "zh": "直线插补", "pinyin": "zhíxiàn chābǔ" },
+  { "id": "circular-interpolation", "vi": "Nội suy cung tròn", "en": "Circular interpolation", "zh": "圆弧插补", "pinyin": "yuánhú chābǔ" },
+  { "id": "blending", "vi": "Vùng bo (blending)", "en": "Blending (corner zone)", "zh": "平滑过渡", "pinyin": "pínghuá guòdù" },
+  { "id": "stop-point", "vi": "Điểm dừng chính xác (fine point)", "en": "Stop point (fine point)", "zh": "停止点", "pinyin": "tíngzhǐdiǎn" }
 ]
