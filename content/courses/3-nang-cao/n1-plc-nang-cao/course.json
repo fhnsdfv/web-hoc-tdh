@@ -2,7 +2,7 @@
   "code": "n1",
   "title": "PLC nâng cao",
   "level": 3,
-  "status": "chua-lam",
+  "status": "dang-viet",
   "overview": "Kỹ thuật lập trình PLC cho dự án lớn, nhiều máy, nhiều người cùng làm.",
   "objectives": [
     "Lập trình hướng đối tượng (IEC 61131-3 bản 3)",
@@ -19,5 +19,53 @@
   ],
   "prerequisites": [
     "t1"
+  ],
+  "hours": 18,
+  "sources": [
+    "plcopen-oop-guidelines",
+    "plcopen-compliant-libraries",
+    "plcopen-coding-guidelines",
+    "codesys-oop-help",
+    "wiki-isa88",
+    "isa-tr88-00-02",
+    "opc-30050-packml",
+    "siemens-lpml-v30",
+    "beckhoff-tc3-packml-v2",
+    "wiki-packml",
+    "raffaeli-vc-2022",
+    "johansson-vc-2017",
+    "omron-w618-3d-simulation",
+    "beckhoff-te1111",
+    "omron-w504-sysmac-studio",
+    "omron-w589-version-control",
+    "beckhoff-tc3-sourcecontrol",
+    "pro-git",
+    "inovance-codesys",
+    "beckhoff-tc3-plc-intro",
+    "beckhoff-tc3-super",
+    "beckhoff-tc3-method",
+    "beckhoff-tc3-abstract"
+  ],
+  "chapters": [
+    {
+      "dir": "01-lap-trinh-huong-doi-tuong",
+      "title": "Lập trình hướng đối tượng theo IEC 61131-3"
+    },
+    {
+      "dir": "02-thiet-ke-thu-vien-fb",
+      "title": "Thiết kế chương trình theo module và thư viện FB"
+    },
+    {
+      "dir": "03-chuan-packml",
+      "title": "Chuẩn PackML"
+    },
+    {
+      "dir": "04-chay-thu-ao",
+      "title": "Chạy thử ảo (virtual commissioning)"
+    },
+    {
+      "dir": "05-quan-ly-phien-ban",
+      "title": "Quản lý phiên bản và làm việc nhóm"
+    }
   ]
 }

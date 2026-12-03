@@ -386,5 +386,203 @@
     "type": "manual",
     "lang": "en",
     "note": "Tài liệu 3HAC035728-001, bản W; chương 5 Calibration"
+  },
+  {
+    "id": "plcopen-oop-guidelines",
+    "title": "PLCopen Guidelines for usage of Object-Oriented Programming, Version 1.0",
+    "author": "PLCopen – Promotional Committee 2 (Training)",
+    "url": "https://www.plcopen.org/downloads/",
+    "type": "tieu-chuan",
+    "lang": "en",
+    "note": "Tài liệu kỹ thuật của PLCopen, bản chính thức 18/11/2021, tải miễn phí ở trang Downloads"
+  },
+  {
+    "id": "plcopen-compliant-libraries",
+    "title": "PLCopen Software Creation Guidelines: Creating PLCopen Compliant Libraries, Version 1.0",
+    "author": "PLCopen",
+    "url": "https://www.plcopen.org/downloads/",
+    "type": "tieu-chuan",
+    "lang": "en",
+    "note": "Bản chính thức 4/5/2017; mô hình hành vi chung (Common Behaviour Model) cho FB"
+  },
+  {
+    "id": "plcopen-coding-guidelines",
+    "title": "PLCopen Coding Guidelines, Version 1.0",
+    "author": "PLCopen – Software Construction Guidelines",
+    "url": "https://www.plcopen.org/guidelines/software-construction-guidelines/",
+    "type": "tieu-chuan",
+    "lang": "en",
+    "note": "Bản chính thức 20/4/2016; tải ở trang Downloads của PLCopen"
+  },
+  {
+    "id": "codesys-oop-help",
+    "title": "CODESYS Online Help – Object-Oriented Programming (Method, Interface, Property, Extension of a Function Block, THIS)",
+    "author": "CODESYS GmbH",
+    "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_f_object_oriented_programming.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "isa-tr88-00-02",
+    "title": "ANSI/ISA-TR88.00.02-2022 Machine and Unit States: An Implementation Example of ANSI/ISA-88.00.01",
+    "author": "ISA",
+    "url": "https://www.isa.org/getmedia/300dbd50-d549-41ac-b372-a5e52f32fc97/tr_880002_preview.pdf",
+    "type": "tieu-chuan",
+    "lang": "en",
+    "note": "Bản gốc phải mua; em chỉ đọc mục lục trong bản xem trước công khai của ISA"
+  },
+  {
+    "id": "opc-30050-packml",
+    "title": "OPC 30050: OPC UA for PackML – Common Object Model: PackML",
+    "author": "OPC Foundation và OMAC",
+    "url": "https://reference.opcfoundation.org/specs/OPC-30050/full",
+    "type": "tieu-chuan",
+    "lang": "en"
+  },
+  {
+    "id": "siemens-lpml-v30",
+    "title": "LPMLV30 for SIMATIC – thư viện OMAC PackML Machine, V3.0",
+    "author": "Siemens AG",
+    "url": "https://cache.industry.siemens.com/dl/files/441/49970441/att_1093215/v1/LPMLV30_SIMATIC_V3_0_en_09_2021.pdf",
+    "type": "manual",
+    "lang": "en",
+    "note": "Entry-ID 49970441, bản 09/2021"
+  },
+  {
+    "id": "beckhoff-tc3-packml-v2",
+    "title": "TwinCAT 3 PLC Lib: Tc3_PackML_V2",
+    "author": "Beckhoff Automation",
+    "url": "https://download.beckhoff.com/download/Document/automation/twincat3/TwinCAT_3_PLC_Lib_Tc3_PackML_V2_EN.pdf",
+    "type": "manual",
+    "lang": "en",
+    "note": "TE1000, bản 1.2.4"
+  },
+  {
+    "id": "wiki-packml",
+    "title": "PackML",
+    "author": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/PackML",
+    "type": "bai-viet",
+    "lang": "en",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "wiki-isa88",
+    "title": "ISA-88",
+    "author": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/ISA-88",
+    "type": "bai-viet",
+    "lang": "en",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "raffaeli-vc-2022",
+    "title": "Engineering Method and Tool for the Complete Virtual Commissioning of Robotic Cells",
+    "author": "R. Raffaeli, P. Bilancia, F. Neri, M. Peruzzini, M. Pellicciari (Applied Sciences 12, 3164, 2022)",
+    "url": "https://doi.org/10.3390/app12063164",
+    "type": "bai-viet",
+    "lang": "en",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "johansson-vc-2017",
+    "title": "Testing and Evaluation of Virtual Commissioning – Case study of an existing robot cell at Scania modelled with 3DExperience",
+    "author": "Oscar Johansson (luận văn thạc sĩ, Chalmers University of Technology, 2017)",
+    "url": "https://publications.lib.chalmers.se/records/fulltext/250398/250398.pdf",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "omron-w618-3d-simulation",
+    "title": "Sysmac Studio 3D Simulation Function Operation Manual (W618)",
+    "author": "OMRON",
+    "url": "https://files.omron.eu/downloads/latest/manual/en/w618_sysmac_studio_-_3d_simulation_function_operation_manual_en.pdf",
+    "type": "manual",
+    "lang": "en",
+    "note": "Bản W618-E1-10"
+  },
+  {
+    "id": "beckhoff-te1111",
+    "title": "TE1111 TwinCAT 3 EtherCAT Simulation",
+    "author": "Beckhoff Automation",
+    "url": "https://www.beckhoff.com/en-au/products/automation/twincat/texxxx-twincat-3-engineering/te1111.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "omron-w504-sysmac-studio",
+    "title": "Sysmac Studio Version 1 Operation Manual (W504)",
+    "author": "OMRON",
+    "url": "https://assets.omron.com/m/5588b79554a8fdfe/original/Sysmac-Studio-Operation-Manual.pdf",
+    "type": "manual",
+    "lang": "en",
+    "note": "Bản W504-E1-48"
+  },
+  {
+    "id": "omron-w589-version-control",
+    "title": "Sysmac Studio Project Version Control Function Operation Manual (W589)",
+    "author": "OMRON",
+    "url": "https://files.omron.eu/downloads/latest/manual/en/w589_project_version_control_function_operation_manual_en.pdf",
+    "type": "manual",
+    "lang": "en",
+    "note": "Bản W589-E1-05"
+  },
+  {
+    "id": "beckhoff-tc3-sourcecontrol",
+    "title": "TwinCAT 3 Source Control",
+    "author": "Beckhoff Automation",
+    "url": "https://download.beckhoff.com/download/Document/automation/twincat3/TC3_SourceControl_EN.pdf",
+    "type": "manual",
+    "lang": "en",
+    "note": "TE1000, bản 1.4.2"
+  },
+  {
+    "id": "pro-git",
+    "title": "Pro Git (2nd edition)",
+    "author": "Scott Chacon, Ben Straub",
+    "url": "https://git-scm.com/book/en/v2",
+    "type": "sach",
+    "lang": "en",
+    "license": "CC BY-NC-SA 3.0"
+  },
+  {
+    "id": "inovance-codesys",
+    "title": "Inovance has worked with CODESYS since 2015 & is now listed on the CODESYS website",
+    "author": "Raúl Sampé Rosique (Inovance Technology Europe)",
+    "url": "https://www.inovance.eu/news/details/inovance-has-worked-with-codesys-since-2015-is-now-listed-on-the-codesys-website-173",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "beckhoff-tc3-plc-intro",
+    "title": "TwinCAT 3 PLC – Quickstart (System overview)",
+    "author": "Beckhoff Automation",
+    "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/43731823474373314315.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "beckhoff-tc3-super",
+    "title": "TwinCAT 3 PLC – SUPER (con trỏ tới FB cơ sở)",
+    "author": "Beckhoff Automation",
+    "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2528837771.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "beckhoff-tc3-method",
+    "title": "TwinCAT 3 PLC – Object Method (phạm vi truy cập, FINAL, ABSTRACT)",
+    "author": "Beckhoff Automation",
+    "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/2530307467.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "beckhoff-tc3-abstract",
+    "title": "TwinCAT 3 PLC – ABSTRACT concept",
+    "author": "Beckhoff Automation",
+    "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/6413748235.html",
+    "type": "manual",
+    "lang": "en"
   }
 ]

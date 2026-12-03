@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#333"/></marker>
+  <marker id="t" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0L12,6L0,12z" fill="#fff" stroke="#1f62d0"/></marker></defs>
+  <rect width="640" height="300" fill="#fff"/>
+  <rect x="380" y="20" width="180" height="62" fill="#eef3fb" stroke="#1f62d0" stroke-dasharray="5 3"/>
+  <text x="470" y="38" text-anchor="middle" fill="#1f62d0">«interface» I_Device</text>
+  <text x="470" y="56" text-anchor="middle" fill="#1f62d0">Reset()</text>
+  <text x="470" y="73" text-anchor="middle" fill="#1f62d0">GetFault() : BOOL</text>
+  <rect x="280" y="150" width="110" height="44" fill="#f4f4f4" stroke="#333"/>
+  <text x="335" y="168" text-anchor="middle">fbCylA</text>
+  <text x="335" y="185" text-anchor="middle" font-size="11">FB_Cylinder</text>
+  <rect x="410" y="150" width="110" height="44" fill="#f4f4f4" stroke="#333"/>
+  <text x="465" y="168" text-anchor="middle">fbCylB</text>
+  <text x="465" y="185" text-anchor="middle" font-size="11">FB_Cylinder</text>
+  <rect x="540" y="150" width="90" height="44" fill="#f4f4f4" stroke="#333"/>
+  <text x="585" y="168" text-anchor="middle">fbConv</text>
+  <text x="585" y="185" text-anchor="middle" font-size="11">FB_ConveyorVfd</text>
+  <line x1="335" y1="150" x2="420" y2="84" stroke="#1f62d0" stroke-dasharray="5 3" marker-end="url(#t)"/>
+  <line x1="465" y1="150" x2="468" y2="84" stroke="#1f62d0" stroke-dasharray="5 3" marker-end="url(#t)"/>
+  <line x1="585" y1="150" x2="520" y2="84" stroke="#1f62d0" stroke-dasharray="5 3" marker-end="url(#t)"/>
+  <text x="548" y="118" fill="#1f62d0" font-size="12">IMPLEMENTS</text>
+  <text x="40" y="118">aDev : ARRAY[1..3] OF I_Device</text>
+  <rect x="40" y="130" width="60" height="30" fill="#fff" stroke="#333"/><text x="70" y="150" text-anchor="middle">aDev[1]</text>
+  <rect x="40" y="160" width="60" height="30" fill="#fff" stroke="#333"/><text x="70" y="180" text-anchor="middle">aDev[2]</text>
+  <rect x="40" y="190" width="60" height="30" fill="#fff" stroke="#333"/><text x="70" y="210" text-anchor="middle">aDev[3]</text>
+  <path d="M100,145 C180,145 220,165 278,168" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M100,175 C220,215 380,225 440,196" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <path d="M100,205 C240,265 520,255 575,196" fill="none" stroke="#333" marker-end="url(#a)"/>
+  <text x="40" y="270">aDev[i].Reset() gọi Reset của kiểu FB thật mà phần tử đang tham chiếu tới.</text>
+  <text x="40" y="290" fill="#666">Mũi tên liền: tham chiếu lúc chạy. Mũi tên đứt: FB thực thi interface.</text>
+</svg>

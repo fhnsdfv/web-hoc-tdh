@@ -107,5 +107,20 @@
   { "id": "backlash", "vi": "Độ rơ (khe hở hộp số)", "en": "Backlash", "zh": "背隙", "pinyin": "bèixì" },
   { "id": "stiffness", "vi": "Độ cứng vững", "en": "Stiffness", "zh": "刚度", "pinyin": "gāngdù" },
   { "id": "encoder", "vi": "Bộ mã hóa vòng quay (encoder)", "en": "Encoder", "zh": "编码器", "pinyin": "biānmǎqì" },
-  { "id": "revolution-counter", "vi": "Bộ đếm vòng quay động cơ", "en": "Revolution counter", "zh": "转数计数器", "pinyin": "zhuànshù jìshùqì" }
+  { "id": "revolution-counter", "vi": "Bộ đếm vòng quay động cơ", "en": "Revolution counter", "zh": "转数计数器", "pinyin": "zhuànshù jìshùqì" },
+  { "id": "object-oriented-programming", "vi": "Lập trình hướng đối tượng (OOP)", "en": "Object-oriented programming", "zh": "面向对象编程", "pinyin": "miànxiàng duìxiàng biānchéng" },
+  { "id": "function-block", "vi": "Khối chức năng (FB)", "en": "Function block", "zh": "功能块", "pinyin": "gōngnéngkuài" },
+  { "id": "class", "vi": "Lớp", "en": "Class", "zh": "类", "pinyin": "lèi" },
+  { "id": "instance", "vi": "Thể hiện (instance)", "en": "Instance", "zh": "实例", "pinyin": "shílì" },
+  { "id": "method", "vi": "Method (phương thức)", "en": "Method", "zh": "方法", "pinyin": "fāngfǎ" },
+  { "id": "property", "vi": "Property (thuộc tính có hàm Get/Set)", "en": "Property", "zh": "属性", "pinyin": "shǔxìng" },
+  { "id": "access-specifier", "vi": "Phạm vi truy cập", "en": "Access specifier", "zh": "访问修饰符", "pinyin": "fǎngwèn xiūshìfú" },
+  { "id": "encapsulation", "vi": "Đóng gói dữ liệu", "en": "Encapsulation", "zh": "封装", "pinyin": "fēngzhuāng" },
+  { "id": "interface", "vi": "Interface (giao diện lập trình)", "en": "Interface", "zh": "接口", "pinyin": "jiēkǒu" },
+  { "id": "polymorphism", "vi": "Đa hình", "en": "Polymorphism", "zh": "多态", "pinyin": "duōtài" },
+  { "id": "dynamic-binding", "vi": "Liên kết động", "en": "Dynamic binding", "zh": "动态绑定", "pinyin": "dòngtài bǎngdìng" },
+  { "id": "inheritance", "vi": "Kế thừa", "en": "Inheritance", "zh": "继承", "pinyin": "jìchéng" },
+  { "id": "composition", "vi": "Kết hợp (composition)", "en": "Composition", "zh": "组合", "pinyin": "zǔhé" },
+  { "id": "namespace", "vi": "Không gian tên (namespace)", "en": "Namespace", "zh": "命名空间", "pinyin": "mìngmíng kōngjiān" },
+  { "id": "method-override", "vi": "Ghi đè method", "en": "Method override", "zh": "方法重写", "pinyin": "fāngfǎ chóngxiě" }
 ]
