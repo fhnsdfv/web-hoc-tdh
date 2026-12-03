@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" font-family="sans-serif" font-size="13">
+  <rect width="640" height="290" fill="#fff"/>
+  <text x="240" y="30" text-anchor="middle" font-weight="bold">① Chạy tới khi xong</text>
+  <text x="510" y="30" text-anchor="middle" font-weight="bold">② Tắt giữa chừng = hủy</text>
+  <line x1="380" y1="45" x2="380" y2="220" stroke="#ccc"/>
+  <text x="20" y="85">xEnable</text>
+  <text x="20" y="145">xBusy</text>
+  <text x="20" y="205">xDone</text>
+  <g stroke="#ccc"><line x1="110" y1="90" x2="620" y2="90"/><line x1="110" y1="150" x2="620" y2="150"/><line x1="110" y1="210" x2="620" y2="210"/></g>
+  <path d="M110,90H130V70H330V90H410V70H500V90H620" fill="none" stroke="#1f62d0" stroke-width="2"/>
+  <path d="M110,150H130V130H240V150H410V130H500V150H620" fill="none" stroke="#333" stroke-width="2"/>
+  <path d="M110,210H240V190H330V210H620" fill="none" stroke="#c4532d" stroke-width="2"/>
+  <g stroke="#999" stroke-dasharray="4 3"><line x1="240" y1="60" x2="240" y2="220"/><line x1="330" y1="60" x2="330" y2="220"/><line x1="500" y1="60" x2="500" y2="220"/></g>
+  <text x="240" y="234" text-anchor="middle" font-size="11">xong</text>
+  <text x="330" y="234" text-anchor="middle" font-size="11">xEnable ↓: reset</text>
+  <text x="500" y="234" text-anchor="middle" font-size="11">xEnable ↓: hủy, xDone không lên</text>
+  <text x="20" y="262">Biến vào không chốt: đổi biến vào khi đang chạy thì có tác dụng ngay.</text>
+  <text x="20" y="282">Biến thể liên tục (LConC) không có xDone: chạy tới khi xEnable về FALSE.</text>
+</svg>

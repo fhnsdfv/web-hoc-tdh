@@ -584,5 +584,13 @@
     "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/6413748235.html",
     "type": "manual",
     "lang": "en"
+  },
+  {
+    "id": "codesys-libraries",
+    "title": "CODESYS Online Help – Using Library POUs",
+    "author": "CODESYS GmbH",
+    "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_using_libraries.html",
+    "type": "manual",
+    "lang": "en"
   }
 ]

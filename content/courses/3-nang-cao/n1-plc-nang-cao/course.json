@@ -44,7 +44,8 @@
     "beckhoff-tc3-plc-intro",
     "beckhoff-tc3-super",
     "beckhoff-tc3-method",
-    "beckhoff-tc3-abstract"
+    "beckhoff-tc3-abstract",
+    "codesys-libraries"
   ],
   "chapters": [
     {
