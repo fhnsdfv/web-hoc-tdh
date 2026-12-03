@@ -1,0 +1,23 @@
+[
+  {
+    "id": "plc",
+    "vi": "Bộ điều khiển logic khả trình (PLC)",
+    "en": "Programmable logic controller",
+    "zh": "可编程逻辑控制器",
+    "pinyin": "kěbiānchéng luójí kòngzhìqì"
+  },
+  {
+    "id": "timer",
+    "vi": "Bộ định thời",
+    "en": "Timer",
+    "zh": "定时器",
+    "pinyin": "dìngshíqì"
+  },
+  {
+    "id": "counter",
+    "vi": "Bộ đếm",
+    "en": "Counter",
+    "zh": "计数器",
+    "pinyin": "jìshùqì"
+  }
+]

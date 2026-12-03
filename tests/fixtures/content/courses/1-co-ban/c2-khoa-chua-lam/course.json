@@ -1,0 +1,10 @@
+{
+  "code": "c2",
+  "title": "Khóa mẫu chưa làm",
+  "level": 1,
+  "status": "chua-lam",
+  "overview": "Khóa mẫu chưa có đề cương.",
+  "objectives": ["Mục tiêu mẫu"],
+  "outcomes": ["Kết quả mẫu"],
+  "prerequisites": ["c1"]
+}

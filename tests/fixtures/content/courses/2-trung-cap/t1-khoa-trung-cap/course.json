@@ -1,0 +1,13 @@
+{
+  "code": "t1",
+  "title": "Khóa mẫu trung cấp",
+  "level": 2,
+  "status": "cho-duyet",
+  "overview": "Khóa mẫu đã viết xong.",
+  "objectives": ["Mục tiêu mẫu"],
+  "outcomes": ["Kết quả mẫu của khóa trung cấp"],
+  "prerequisites": ["c1"],
+  "hours": 1,
+  "sources": ["nguon-sach", "nguon-bai-giang", "nguon-manual", "nguon-khoa-hoc", "nguon-bai-viet"],
+  "chapters": [{ "dir": "01-chuong-mot", "title": "Chương mẫu" }]
+}

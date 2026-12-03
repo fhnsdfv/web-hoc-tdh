@@ -1,0 +1,16 @@
+{
+  "code": "c1",
+  "title": "Khóa mẫu cơ bản",
+  "level": 1,
+  "status": "dang-viet",
+  "overview": "Khóa mẫu để kiểm thử giao diện.",
+  "objectives": ["Mục tiêu mẫu thứ nhất", "Mục tiêu mẫu thứ hai"],
+  "outcomes": ["Kết quả mẫu thứ nhất"],
+  "prerequisites": [],
+  "hours": 2,
+  "sources": ["nguon-sach", "nguon-bai-giang", "nguon-manual", "nguon-khoa-hoc", "nguon-bai-viet"],
+  "chapters": [
+    { "dir": "01-mo-dau", "title": "Mở đầu" },
+    { "dir": "02-phan-tiep", "title": "Phần tiếp theo" }
+  ]
+}

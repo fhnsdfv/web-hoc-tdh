@@ -1,0 +1,7 @@
+[
+  { "id": "nguon-sach", "title": "Sách mẫu", "type": "sach", "url": "https://example.com/sach", "license": "CC BY 4.0" },
+  { "id": "nguon-bai-giang", "title": "Bài giảng mẫu", "type": "bai-giang", "lang": "vi" },
+  { "id": "nguon-manual", "title": "Tài liệu hãng mẫu", "type": "manual" },
+  { "id": "nguon-khoa-hoc", "title": "Khóa học mẫu", "type": "khoa-hoc" },
+  { "id": "nguon-bai-viet", "title": "Bài viết mẫu", "type": "bai-viet", "lang": "zh", "note": "Chỉ dùng để kiểm thử" }
+]
