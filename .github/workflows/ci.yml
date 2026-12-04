@@ -24,6 +24,10 @@ jobs:
         run: npm test
       - name: Build
         run: npm run build
+      - name: Web một file phải khớp với nội dung và code
+        run: |
+          npm run build:file
+          git diff --exit-code -- web-hoc-tdh.html || { echo "web-hoc-tdh.html đã cũ: chạy npm run build:file rồi commit."; exit 1; }
       - name: Cài Chromium cho test e2e
         run: npx playwright install --with-deps chromium
       - name: Test e2e (khổ điện thoại)

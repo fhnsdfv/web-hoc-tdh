@@ -15,7 +15,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "build:e2e": "vite build --mode e2e",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "build:file": "vite build --mode file"
   },
   "dependencies": {
     "marked": "^18.4.0",
@@ -32,6 +33,7 @@
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
+    "vite-plugin-singlefile": "^2.3.4",
     "vitest": "^5.1.2"
   }
 }
