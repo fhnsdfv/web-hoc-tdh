@@ -6,6 +6,12 @@ Web tự học **lý thuyết** tự động hóa theo dạng **khóa học**, t
 - Bài nào cũng có bảng từ vựng Việt – Anh – Hán tự – pinyin.
 - Đọc được offline trên điện thoại (PWA); tính năng này sẽ có ở phần cuối.
 
+## Mở web trên máy tính (không cần cài gì)
+1. Tải repo về: `git clone https://github.com/fhnsdfv/web-hoc-tdh.git`, hoặc trên GitHub bấm **Code → Download ZIP** rồi giải nén.
+2. Nhấp đúp file **`web-hoc-tdh.html`** ở thư mục gốc. Web mở bằng trình duyệt (Chrome, Edge, Firefox), chạy được cả khi không có mạng.
+
+Khóa hoặc bài chưa có nội dung hiện mờ, không bấm vào được. Tiến độ học lưu trong trình duyệt đang dùng.
+
 ## Bản đồ repo
 | Thư mục | Chứa gì |
 |---|---|
@@ -55,7 +61,8 @@ npm run dev
 | `npm run typecheck` | Kiểm tra kiểu TypeScript |
 | `npm test` | Unit test (Vitest) |
 | `npm run build` | Build ra `dist/`, chạy được trên mọi host tĩnh |
-| `npm run test:e2e` | Test giao diện khổ điện thoại (Playwright) bằng khóa mẫu; lần đầu cần `npx playwright install chromium` |
+| `npm run build:file` | Build lại `web-hoc-tdh.html`: cả web gộp trong một file, nhấp đúp là mở |
+| `npm run test:e2e` | Test giao diện khổ điện thoại (Playwright) bằng khóa mẫu, và test mở `web-hoc-tdh.html` trực tiếp; lần đầu cần `npx playwright install chromium` |
 
 ## Thêm hoặc sửa nội dung
 - Thêm khóa, thêm bài: làm theo [docs/quy-trinh-noi-dung.md](docs/quy-trinh-noi-dung.md) và copy mẫu trong `templates/`.

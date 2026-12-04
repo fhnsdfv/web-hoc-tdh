@@ -16,4 +16,5 @@ Repo web học lý thuyết tự động hóa dạng khóa học. Đọc trướ
 - **Duyệt:** bài mới luôn `verified: false`; chỉ đổi thành `true` khi anh đã duyệt.
 - **Từ vựng:** dùng chung trong `content/glossary.json`; pinyin viết bằng dấu thanh, không dùng số.
 - **Kiểm tra:** chạy `npm run validate`, `npm run typecheck` và `npm test` trước khi commit; sửa giao diện thì chạy thêm `npm run test:e2e`.
+- **Web một file:** sửa nội dung hay giao diện thì chạy `npm run build:file` và commit cả `web-hoc-tdh.html` (CI báo lỗi nếu file cũ).
 - **Artifact:** hỏi anh trước khi publish.
