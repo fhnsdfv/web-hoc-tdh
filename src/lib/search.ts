@@ -1,4 +1,4 @@
-import type { Catalog } from './content';
+import { hasContent, type Catalog } from './content';
 import { normalize } from './normalize';
 import { routes } from './router';
 import { stripComments } from './schema';
@@ -47,11 +47,12 @@ export function buildIndex(catalog: Catalog): SearchEntry[] {
   }
   for (const c of catalog.courses) {
     const code = c.code.toUpperCase();
+    // Khóa chưa có nội dung vẫn tìm thấy nhưng không có link; bài chưa viết thì không đưa vào.
     entries.push(
-      makeEntry('course', `${code}. ${c.title}`, `Cấp ${c.level}`, routes.course(c.code), [c.overview, ...c.objectives, ...c.outcomes].join('\n')),
+      makeEntry('course', `${code}. ${c.title}`, `Cấp ${c.level}`, hasContent(c) ? routes.course(c.code) : undefined, [c.overview, ...c.objectives, ...c.outcomes].join('\n')),
     );
     for (const ch of c.chapters) {
-      for (const l of ch.lessons) {
+      for (const l of ch.lessons.filter((x) => x.written)) {
         const termText = l.terms.map((t) => `${t.vi} · ${t.en} · ${t.zh} · ${t.pinyin}`);
         entries.push(makeEntry('lesson', l.title, `${code} · ${ch.title}`, routes.lesson(c.code, l.slug), [plainText(l.body), ...termText].join('\n')));
       }

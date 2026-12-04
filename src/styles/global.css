@@ -252,6 +252,17 @@ h3 {
   border-color: var(--primary);
 }
 
+/* Khóa hoặc bài chưa có nội dung: hiện mờ, không bấm được. */
+.card.disabled,
+.row.disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.card.disabled:hover {
+  border-color: var(--border);
+}
+
 .card h3 {
   margin: 6px 0 4px;
 }
@@ -275,7 +286,8 @@ h3 {
   list-style: none;
 }
 
-.toc li a {
+.toc li a,
+.toc li .row {
   display: flex;
   align-items: center;
   gap: 8px;

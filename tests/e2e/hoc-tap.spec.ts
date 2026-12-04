@@ -9,12 +9,18 @@ test('học bài, lưu tiến độ và học tiếp', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Lộ trình học' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Cấp 1: Cơ bản' })).toBeVisible();
   await expect(page.getByRole('link', { name: /Học tiếp/ })).toHaveCount(0);
+  // Khóa chưa có bài: hiện nhưng không bấm vào được.
+  await expect(page.getByText('Khóa mẫu chưa làm')).toBeVisible();
+  await expect(page.getByRole('link', { name: /Khóa mẫu chưa làm/ })).toHaveCount(0);
   await shot(page, '1-lo-trinh');
 
   await page.getByRole('link', { name: /Khóa mẫu cơ bản/ }).click();
   for (const heading of ['Giới thiệu tổng quát', 'Mục tiêu', 'Kết quả đạt được', 'Nội dung khóa', 'Nguồn tham khảo']) {
     await expect(page.getByRole('heading', { name: heading })).toBeVisible();
   }
+  // Bài chưa viết: hiện tên, không phải link.
+  await expect(page.getByText('Bài ba')).toBeVisible();
+  await expect(page.getByRole('link', { name: /Bài ba/ })).toHaveCount(0);
   await shot(page, '2-khoa-hoc');
 
   await page.getByRole('link', { name: 'Bắt đầu' }).click();
@@ -29,6 +35,8 @@ test('học bài, lưu tiến độ và học tiếp', async ({ page }) => {
   await page.getByRole('button', { name: 'Hoàn thành bài' }).click();
   await expect(page.getByRole('button', { name: '✓ Đã hoàn thành' })).toBeVisible();
   await expect(page.getByText('1/4 bài · 25%')).toBeVisible();
+  // "Bài tiếp" bỏ qua bài ba (chưa viết).
+  await expect(page.getByRole('link', { name: 'Bài tiếp →' })).toHaveAttribute('href', '#/khoa/c1/bai/bai-bon');
 
   // Tải lại trang: tiến độ vẫn còn.
   await page.reload();

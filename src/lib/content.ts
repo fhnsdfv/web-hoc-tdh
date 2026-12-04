@@ -167,3 +167,14 @@ export function buildCatalog(raw: RawContent): Catalog {
     terms,
   };
 }
+
+/** Khóa có ít nhất một bài đã viết thì mới mở được từ lộ trình, mục "Học trước" và tìm kiếm. */
+export const hasContent = (course: Course): boolean => course.lessons.some((l) => l.written);
+
+/** Bài đã viết gần nhất trước (`step = -1`) hoặc sau (`step = 1`) bài đang xem; bỏ qua bài chưa viết. */
+export function nearestWritten(course: Course, lesson: Lesson, step: 1 | -1): Lesson | undefined {
+  for (let i = lesson.index + step; i >= 0 && i < course.lessons.length; i += step) {
+    if (course.lessons[i].written) return course.lessons[i];
+  }
+  return undefined;
+}

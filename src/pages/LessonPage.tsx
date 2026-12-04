@@ -4,6 +4,7 @@ import { ProgressBar } from '../components/ProgressBar';
 import { SourceList } from '../components/SourceList';
 import { UnverifiedBadge } from '../components/StatusBadge';
 import { VocabTable } from '../components/VocabTable';
+import { nearestWritten } from '../lib/content';
 import { catalog } from '../lib/content-source';
 import { courseStats } from '../lib/progress';
 import { routes, useDocumentTitle } from '../lib/router';
@@ -23,8 +24,9 @@ export function LessonPage({ code, slug }: { code: string; slug: string }) {
 
   const chapterIndex = course.chapters.findIndex((ch) => ch.dir === lesson.chapterDir);
   const chapter = course.chapters[chapterIndex];
-  const prev = course.lessons[lesson.index - 1];
-  const next = course.lessons[lesson.index + 1];
+  // Bài trước, bài tiếp: bỏ qua bài chưa viết.
+  const prev = nearestWritten(course, lesson, -1);
+  const next = nearestWritten(course, lesson, 1);
   const isDone = done.has(lesson.id);
   const lastInChapter = chapter.lessons[chapter.lessons.length - 1] === lesson;
 

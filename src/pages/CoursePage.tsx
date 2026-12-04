@@ -3,6 +3,7 @@ import { courseFacts } from '../components/CourseCard';
 import { ProgressBar } from '../components/ProgressBar';
 import { SourceList } from '../components/SourceList';
 import { StatusBadge, UnverifiedBadge } from '../components/StatusBadge';
+import { hasContent } from '../lib/content';
 import { catalog } from '../lib/content-source';
 import { continueLesson, courseStats } from '../lib/progress';
 import { routes, useDocumentTitle } from '../lib/router';
@@ -13,6 +14,13 @@ import { NotFoundPage } from './NotFoundPage';
 export function courseLabel(code: string): string {
   const course = catalog.courseByCode.get(code);
   return course ? `${code.toUpperCase()}. ${course.title}` : code.toUpperCase();
+}
+
+/** Link tới khóa; khóa chưa có nội dung thì chỉ hiện tên, không bấm được. */
+function CourseLink({ code }: { code: string }) {
+  const course = catalog.courseByCode.get(code);
+  if (course && hasContent(course)) return <a href={routes.course(code)}>{courseLabel(code)}</a>;
+  return <span className="muted">{courseLabel(code)} (chưa có nội dung)</span>;
 }
 
 export function CoursePage({ code }: { code: string }) {
@@ -70,7 +78,7 @@ export function CoursePage({ code }: { code: string }) {
             {course.prerequisites.map((p, i) => (
               <Fragment key={p}>
                 {i > 0 && ', '}
-                <a href={routes.course(p)}>{courseLabel(p)}</a>
+                <CourseLink code={p} />
               </Fragment>
             ))}
           </p>
@@ -93,13 +101,21 @@ export function CoursePage({ code }: { code: string }) {
               <ol>
                 {chapter.lessons.map((lesson) => (
                   <li key={lesson.slug}>
-                    <a href={routes.lesson(code, lesson.slug)}>
-                      <span className="check" aria-label={done.has(lesson.id) ? 'Đã học' : undefined}>
-                        {done.has(lesson.id) ? '✓' : ''}
+                    {lesson.written ? (
+                      <a href={routes.lesson(code, lesson.slug)}>
+                        <span className="check" aria-label={done.has(lesson.id) ? 'Đã học' : undefined}>
+                          {done.has(lesson.id) ? '✓' : ''}
+                        </span>
+                        <span className="grow">{lesson.title}</span>
+                        {!lesson.verified && <UnverifiedBadge />}
+                      </a>
+                    ) : (
+                      <span className="row disabled" aria-disabled="true">
+                        <span className="check" />
+                        <span className="grow">{lesson.title}</span>
+                        <span className="small">chưa viết</span>
                       </span>
-                      <span className="grow">{lesson.title}</span>
-                      {!lesson.written ? <span className="muted small">chưa viết</span> : !lesson.verified && <UnverifiedBadge />}
-                    </a>
+                    )}
                   </li>
                 ))}
               </ol>
@@ -111,7 +127,7 @@ export function CoursePage({ code }: { code: string }) {
             )}
           </div>
         ))}
-        {course.lessons.length > 0 && (
+        {hasContent(course) && (
           <p>
             <a href={routes.courseSummary(code)}>Tổng kết khóa →</a>
           </p>

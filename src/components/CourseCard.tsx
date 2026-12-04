@@ -1,4 +1,4 @@
-import type { Course } from '../lib/content';
+import { hasContent, type Course } from '../lib/content';
 import { courseStats } from '../lib/progress';
 import { routes } from '../lib/router';
 import { ProgressBar } from './ProgressBar';
@@ -15,12 +15,25 @@ export function courseFacts(course: Course): string {
 
 export function CourseCard({ course, done }: { course: Course; done: ReadonlySet<string> }) {
   const stats = courseStats(course, done);
+  const head = (
+    <div className="card-head">
+      <span className="code">{course.code.toUpperCase()}</span>
+      <StatusBadge status={course.status} />
+    </div>
+  );
+  // Khóa chưa có bài nào viết xong: hiện mờ, không bấm vào được.
+  if (!hasContent(course)) {
+    return (
+      <div className="card disabled" aria-disabled="true">
+        {head}
+        <h3>{course.title}</h3>
+        <p className="meta">Chưa có nội dung</p>
+      </div>
+    );
+  }
   return (
     <a className="card" href={routes.course(course.code)}>
-      <div className="card-head">
-        <span className="code">{course.code.toUpperCase()}</span>
-        <StatusBadge status={course.status} />
-      </div>
+      {head}
       <h3>{course.title}</h3>
       <p className="meta">{courseFacts(course)}</p>
       {stats.total > 0 && <ProgressBar stats={stats} label={`Tiến độ ${course.code.toUpperCase()}`} />}

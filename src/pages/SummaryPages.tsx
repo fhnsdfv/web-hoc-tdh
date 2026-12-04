@@ -14,7 +14,11 @@ export function ChapterSummaryPage({ code, chapter: dir }: { code: string; chapt
   useDocumentTitle(chapter && `Tóm tắt: ${chapter.title}`);
   if (!course || !chapter) return <NotFoundPage />;
 
-  const nextChapter = course.chapters.slice(index + 1).find((ch) => ch.lessons.length > 0);
+  // Bài đầu tiên đã viết của các chương sau; chưa có thì sang tổng kết khóa.
+  const nextLesson = course.chapters
+    .slice(index + 1)
+    .flatMap((ch) => ch.lessons)
+    .find((l) => l.written);
   return (
     <article>
       <nav className="breadcrumb" aria-label="Vị trí">
@@ -28,8 +32,8 @@ export function ChapterSummaryPage({ code, chapter: dir }: { code: string; chapt
         <a className="button" href={routes.course(code)}>
           ← Về khóa học
         </a>
-        {nextChapter ? (
-          <a className="button" href={routes.lesson(code, nextChapter.lessons[0].slug)}>
+        {nextLesson ? (
+          <a className="button" href={routes.lesson(code, nextLesson.slug)}>
             Chương tiếp →
           </a>
         ) : (
