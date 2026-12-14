@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-family="sans-serif" font-size="13">
+<rect width="640" height="220" fill="#fff"/>
+<rect x="40" y="50" width="40" height="110" fill="#c4532d" opacity="0.6"/><text x="60" y="180" text-anchor="middle" font-size="12">kích từ N</text>
+<rect x="220" y="50" width="40" height="110" fill="#1f62d0" opacity="0.6"/><text x="240" y="180" text-anchor="middle" font-size="12">kích từ S</text>
+<circle cx="150" cy="105" r="45" fill="#f4f4f4" stroke="#333" stroke-width="2"/><text x="150" y="100" text-anchor="middle" font-size="12">phần ứng</text><text x="150" y="116" text-anchor="middle" font-size="11">(quay)</text>
+<rect x="138" y="152" width="24" height="16" fill="#999"/><text x="150" y="200" text-anchor="middle" font-size="11">cổ góp + chổi than (mòn)</text>
+<text x="460" y="24" text-anchor="middle" font-weight="bold">PWM</text>
+<polyline points="330,150 330,70 360,70 360,150 380,150 380,150 380,70 410,70 410,150 430,150 430,150 430,70 460,70 460,150 480,150 480,150 480,70 510,70 510,150 530,150 530,150 530,70 560,70 560,150 580,150" fill="none" stroke="#333" stroke-width="2"/>
+<line x1="330" y1="102" x2="582" y2="102" stroke="#c4532d" stroke-dasharray="5 4"/><text x="586" y="106" font-size="10" fill="#c4532d">trung bình</text>
+<text x="455" y="180" text-anchor="middle" font-size="12">tỉ lệ thời gian đóng (duty cycle) = 60 %</text><text x="455" y="198" text-anchor="middle" font-size="12">→ điện áp trung bình ≈ 60 % điện áp nguồn</text>
+</svg>

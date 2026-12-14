@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-family="sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c4532d"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f62d0"/></marker></defs>
+<rect width="640" height="230" fill="#fff"/>
+<circle cx="150" cy="115" r="90" fill="#f4f4f4" stroke="#333" stroke-width="2"/><circle cx="150" cy="115" r="50" fill="#eef3fb" stroke="#1f62d0" stroke-width="2"/>
+<text x="150" y="48" text-anchor="middle" font-size="12">U</text>
+<text x="212" y="84" text-anchor="middle" font-size="12">V</text>
+<text x="212" y="156" text-anchor="middle" font-size="12">W</text>
+<text x="150" y="192" text-anchor="middle" font-size="12">U</text>
+<text x="88" y="156" text-anchor="middle" font-size="12">V</text>
+<text x="88" y="84" text-anchor="middle" font-size="12">W</text>
+<path d="M180,20 A100,100 0 0 1 247,90" fill="none" stroke="#c4532d" stroke-width="2.5" marker-end="url(#a)"/><text x="255" y="40" fill="#c4532d" font-size="12">từ trường quay n_đb</text>
+<path d="M160,80 A36,36 0 0 1 185,107" fill="none" stroke="#1f62d0" stroke-width="2.5" marker-end="url(#b)"/><text x="150" y="120" text-anchor="middle" fill="#1f62d0" font-size="12">rô-to n</text>
+<rect x="330" y="50" width="290" height="130" fill="#fff" stroke="#333"/>
+<text x="350" y="80" font-size="13">n_đb = 120 · f / p</text>
+<text x="350" y="108" font-size="13">s = (n_đb − n) / n_đb</text>
+<text x="350" y="136" font-size="12">ví dụ: 4 cực, 50 Hz → n_đb = 1500</text>
+<text x="350" y="164" font-size="12">nhãn 1440 vòng/phút → s = 4 %</text>
+<text x="150" y="225" text-anchor="middle" font-size="12">rô-to luôn quay chậm hơn từ trường một chút (độ trượt)</text>
+</svg>

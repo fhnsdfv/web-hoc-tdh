@@ -2,7 +2,7 @@
   "code": "c2",
   "title": "Cảm biến và cơ cấu chấp hành",
   "level": 1,
-  "status": "dang-viet",
+  "status": "cho-duyet",
   "overview": "Các thiết bị giúp máy “cảm nhận” và “chuyển động”.",
   "objectives": [
     "Cảm biến tiệm cận, cảm biến quang, encoder",
@@ -31,7 +31,9 @@
     "schmalz-vacuum-knowledge",
     "wiki-photoelectric-sensor",
     "wiki-rotary-encoder",
-    "wiki-incremental-encoder"
+    "wiki-incremental-encoder",
+    "controlcom-dcv",
+    "tameson-52-valve"
   ],
   "chapters": [
     {

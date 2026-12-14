@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" font-family="sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<rect width="640" height="240" fill="#fff"/>
+<rect x="40" y="40" width="110" height="60" fill="#f4f4f4" stroke="#333"/><text x="95" y="66" text-anchor="middle" font-weight="bold" font-size="12">Chỉnh lưu</text><text x="95" y="84" text-anchor="middle" font-size="11">diode: AC → DC</text>
+<line x1="150" y1="70" x2="168" y2="70" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="170" y="40" width="110" height="60" fill="#f4f4f4" stroke="#333"/><text x="225" y="66" text-anchor="middle" font-weight="bold" font-size="12">Bus DC</text><text x="225" y="84" text-anchor="middle" font-size="11">tụ lọc phẳng</text>
+<line x1="280" y1="70" x2="298" y2="70" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<rect x="300" y="40" width="110" height="60" fill="#eef3fb" stroke="#333"/><text x="355" y="66" text-anchor="middle" font-weight="bold" font-size="12">Nghịch lưu</text><text x="355" y="84" text-anchor="middle" font-size="11">transistor: DC → AC</text>
+<text x="20" y="74" text-anchor="middle" font-size="11">lưới</text><line x1="400" y1="70" x2="425" y2="70" stroke="#333" stroke-width="2" marker-end="url(#a)"/><circle cx="450" cy="70" r="22" fill="#fff" stroke="#333" stroke-width="2"/><text x="450" y="75" text-anchor="middle" font-size="12">M</text>
+<line x1="520" y1="110" x2="620" y2="110" stroke="#333"/><line x1="520" y1="30" x2="520" y2="110" stroke="#333"/><line x1="520" y1="110" x2="605" y2="40" stroke="#1f62d0" stroke-width="2.5"/>
+<text x="570" y="126" text-anchor="middle" font-size="11">tần số f</text><text x="516" y="40" text-anchor="end" font-size="11">U</text><text x="570" y="24" text-anchor="middle" font-size="11">V/f: U tăng theo f</text>
+<rect x="40" y="140" width="560" height="80" fill="#fff" stroke="#999" stroke-dasharray="4 3"/>
+<text x="55" y="165" font-size="12">F0-02 nguồn lệnh: 0 bàn phím, 1 đầu nối, 2 truyền thông</text>
+<text x="55" y="185" font-size="12">F0-03 nguồn tần số: 0/1 đặt số, 2 AI1, 6 nhiều cấp, 9 truyền thông…</text>
+<text x="55" y="205" font-size="12">F0-17/F0-18 thời gian tăng/giảm tốc; F1-01…05 thông số nhãn động cơ</text>
+<text x="590" y="158" text-anchor="end" font-size="11" fill="#999">Inovance MD200</text>
+</svg>
