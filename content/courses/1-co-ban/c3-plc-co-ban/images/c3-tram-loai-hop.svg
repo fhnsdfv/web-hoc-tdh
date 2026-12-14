@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 796" font-family="sans-serif" font-size="13">
+<rect width="640" height="796" fill="#fff"/>
+<line x1="40" y1="15" x2="40" y2="781" stroke="#333" stroke-width="3"/>
+<line x1="600" y1="15" x2="600" y2="781" stroke="#333" stroke-width="3"/>
+<path d="M50,58 H83 M83,46 V70 M107,46 V70 M107,58 H140" stroke="#333" stroke-width="2" fill="none"/>
+<text x="95" y="40" text-anchor="middle" font-size="11">START</text>
+<text x="95" y="86" text-anchor="middle" font-size="10" fill="#1f62d0">0.00</text>
+<path d="M40,58 H50 M140,58 H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M50,118 H83 M83,106 V130 M107,106 V130 M107,118 H140" stroke="#333" stroke-width="2" fill="none"/>
+<text x="95" y="100" text-anchor="middle" font-size="11">RUN</text>
+<text x="95" y="146" text-anchor="middle" font-size="10" fill="#1f62d0">W0.00</text>
+<path d="M40,118 H50 M140,118 H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M40,58 V118 M150,58 V118" stroke="#333" stroke-width="2"/>
+<path d="M150,58 H183 M183,46 V70 M207,46 V70 M207,58 H240" stroke="#333" stroke-width="2" fill="none"/>
+<text x="195" y="40" text-anchor="middle" font-size="11">STOP</text>
+<text x="195" y="86" text-anchor="middle" font-size="10" fill="#1f62d0">0.01</text>
+<path d="M240,58 H273 M273,46 V70 M297,46 V70 M297,58 H330" stroke="#333" stroke-width="2" fill="none"/>
+<text x="285" y="40" text-anchor="middle" font-size="11">OL</text>
+<text x="285" y="86" text-anchor="middle" font-size="10" fill="#1f62d0">0.02</text>
+<path d="M330,58 H530" stroke="#333" stroke-width="2"/>
+<path d="M530,58 H560" stroke="#333" stroke-width="2"/>
+<path d="M566,46 Q558,58 566,70 M584,46 Q592,58 584,70" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="40" text-anchor="middle" font-size="11">RUN</text>
+<text x="575" y="86" text-anchor="middle" font-size="10" fill="#1f62d0">W0.00</text>
+<path d="M590,58 H600" stroke="#333" stroke-width="2"/>
+<text x="46" y="20" font-size="11" fill="#666">1. lệnh chạy tự giữ</text>
+<path d="M40,226 H73 M73,214 V238 M97,214 V238 M97,226 H130" stroke="#333" stroke-width="2" fill="none"/>
+<text x="85" y="208" text-anchor="middle" font-size="11">RUN</text>
+<text x="85" y="254" text-anchor="middle" font-size="10" fill="#1f62d0">W0.00</text>
+<path d="M130,226 H163 M163,214 V238 M187,214 V238 M187,226 H220" stroke="#333" stroke-width="2" fill="none"/>
+<text x="175" y="208" text-anchor="middle" font-size="11">AT_POS</text>
+<text x="175" y="254" text-anchor="middle" font-size="10" fill="#1f62d0">0.03</text>
+<path d="M220,226 H253 M253,214 V238 M277,214 V238 M277,226 H310" stroke="#333" stroke-width="2" fill="none"/>
+<text x="265" y="208" text-anchor="middle" font-size="11">NG</text>
+<text x="265" y="254" text-anchor="middle" font-size="10" fill="#1f62d0">0.04</text>
+<path d="M310,226 H530" stroke="#333" stroke-width="2"/>
+<path d="M530,226 H560" stroke="#333" stroke-width="2"/>
+<path d="M566,214 Q558,226 566,238 M584,214 Q592,226 584,238" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="231" text-anchor="middle" font-size="12" font-weight="bold">S</text>
+<text x="575" y="208" text-anchor="middle" font-size="11">REJECT</text>
+<text x="575" y="254" text-anchor="middle" font-size="10" fill="#1f62d0">W0.01</text>
+<path d="M590,226 H600" stroke="#333" stroke-width="2"/>
+<text x="46" y="188" font-size="11" fill="#666">2. bắt đầu loại hộp</text>
+<path d="M50,334 H83 M83,322 V346 M107,322 V346 M107,334 H140" stroke="#333" stroke-width="2" fill="none"/>
+<text x="95" y="316" text-anchor="middle" font-size="11">CYL_OUT</text>
+<text x="95" y="362" text-anchor="middle" font-size="10" fill="#1f62d0">0.05</text>
+<path d="M40,334 H50 M140,334 H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M50,394 H83 M83,382 V406 M107,382 V406 M107,394 H140" stroke="#333" stroke-width="2" fill="none"/>
+<line x1="86" y1="405" x2="104" y2="383" stroke="#333" stroke-width="2"/>
+<text x="95" y="376" text-anchor="middle" font-size="11">STOP</text>
+<text x="95" y="422" text-anchor="middle" font-size="10" fill="#1f62d0">0.01</text>
+<path d="M40,394 H50 M140,394 H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M40,334 V394 M150,334 V394" stroke="#333" stroke-width="2"/>
+<path d="M150,334 H530" stroke="#333" stroke-width="2"/>
+<path d="M530,334 H560" stroke="#333" stroke-width="2"/>
+<path d="M566,322 Q558,334 566,346 M584,322 Q592,334 584,346" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="339" text-anchor="middle" font-size="12" font-weight="bold">R</text>
+<text x="575" y="316" text-anchor="middle" font-size="11">REJECT</text>
+<text x="575" y="362" text-anchor="middle" font-size="10" fill="#1f62d0">W0.01</text>
+<path d="M590,334 H600" stroke="#333" stroke-width="2"/>
+<text x="46" y="296" font-size="11" fill="#666">   xi lanh ra hết, hoặc nhấn Stop, thì kết thúc</text>
+<path d="M40,502 H73 M73,490 V514 M97,490 V514 M97,502 H130" stroke="#333" stroke-width="2" fill="none"/>
+<text x="85" y="484" text-anchor="middle" font-size="11">REJECT</text>
+<text x="85" y="530" text-anchor="middle" font-size="10" fill="#1f62d0">W0.01</text>
+<path d="M130,502 H530" stroke="#333" stroke-width="2"/>
+<path d="M530,502 H560" stroke="#333" stroke-width="2"/>
+<path d="M566,490 Q558,502 566,514 M584,490 Q592,502 584,514" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="484" text-anchor="middle" font-size="11">PUSH</text>
+<text x="575" y="530" text-anchor="middle" font-size="10" fill="#1f62d0">100.01</text>
+<path d="M590,502 H600" stroke="#333" stroke-width="2"/>
+<text x="46" y="464" font-size="11" fill="#666">3. van đẩy</text>
+<path d="M40,610 H73 M73,598 V622 M97,598 V622 M97,610 H130" stroke="#333" stroke-width="2" fill="none"/>
+<text x="85" y="592" text-anchor="middle" font-size="11">PUSH</text>
+<text x="85" y="638" text-anchor="middle" font-size="10" fill="#1f62d0">100.01</text>
+<path d="M130,610 H163 M163,598 V622 M187,598 V622 M187,610 H220" stroke="#333" stroke-width="2" fill="none"/>
+<line x1="166" y1="621" x2="184" y2="599" stroke="#333" stroke-width="2"/>
+<text x="175" y="592" text-anchor="middle" font-size="11">CYL_OUT</text>
+<text x="175" y="638" text-anchor="middle" font-size="10" fill="#1f62d0">0.05</text>
+<path d="M220,610 H490" stroke="#333" stroke-width="2"/>
+<path d="M490,610 H500" stroke="#333" stroke-width="2"/><rect x="500" y="598" width="90" height="32" fill="#eef3fb" stroke="#1f62d0"/>
+<text x="545" y="612" text-anchor="middle" font-size="12" font-weight="bold">TIM 0</text>
+<text x="545" y="628" text-anchor="middle" font-size="11">#0050 (5 s)</text>
+<text x="46" y="572" font-size="11" fill="#666">4. báo kẹt xi lanh</text>
+<path d="M40,718 H73 M73,706 V730 M97,706 V730 M97,718 H130" stroke="#333" stroke-width="2" fill="none"/>
+<text x="85" y="700" text-anchor="middle" font-size="11">RUN</text>
+<text x="85" y="746" text-anchor="middle" font-size="10" fill="#1f62d0">W0.00</text>
+<path d="M130,718 H163 M163,706 V730 M187,706 V730 M187,718 H220" stroke="#333" stroke-width="2" fill="none"/>
+<line x1="166" y1="729" x2="184" y2="707" stroke="#333" stroke-width="2"/>
+<text x="175" y="700" text-anchor="middle" font-size="11">REJECT</text>
+<text x="175" y="746" text-anchor="middle" font-size="10" fill="#1f62d0">W0.01</text>
+<path d="M220,718 H253 M253,706 V730 M277,706 V730 M277,718 H310" stroke="#333" stroke-width="2" fill="none"/>
+<line x1="256" y1="729" x2="274" y2="707" stroke="#333" stroke-width="2"/>
+<text x="265" y="700" text-anchor="middle" font-size="11">T0</text>
+<path d="M310,718 H530" stroke="#333" stroke-width="2"/>
+<path d="M530,718 H560" stroke="#333" stroke-width="2"/>
+<path d="M566,706 Q558,718 566,730 M584,706 Q592,718 584,730" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="700" text-anchor="middle" font-size="11">CONV</text>
+<text x="575" y="746" text-anchor="middle" font-size="10" fill="#1f62d0">100.00</text>
+<path d="M590,718 H600" stroke="#333" stroke-width="2"/>
+<text x="46" y="680" font-size="11" fill="#666">5. băng tải</text>
+</svg>

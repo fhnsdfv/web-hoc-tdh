@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 412" font-family="sans-serif" font-size="13">
+<rect width="640" height="412" fill="#fff"/>
+<line x1="40" y1="15" x2="40" y2="397" stroke="#333" stroke-width="3"/>
+<line x1="600" y1="15" x2="600" y2="397" stroke="#333" stroke-width="3"/>
+<path d="M50,58 H83 M83,46 V70 M107,46 V70 M107,58 H140" stroke="#333" stroke-width="2" fill="none"/>
+<text x="95" y="40" text-anchor="middle" font-size="11">START</text>
+<text x="95" y="86" text-anchor="middle" font-size="10" fill="#1f62d0">0.00</text>
+<path d="M40,58 H50 M140,58 H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M50,118 H83 M83,106 V130 M107,106 V130 M107,118 H140" stroke="#333" stroke-width="2" fill="none"/>
+<text x="95" y="100" text-anchor="middle" font-size="11">MOTOR</text>
+<text x="95" y="146" text-anchor="middle" font-size="10" fill="#1f62d0">100.00</text>
+<path d="M40,118 H50 M140,118 H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M40,58 V118 M150,58 V118" stroke="#333" stroke-width="2"/>
+<path d="M150,58 H183 M183,46 V70 M207,46 V70 M207,58 H240" stroke="#333" stroke-width="2" fill="none"/>
+<text x="195" y="40" text-anchor="middle" font-size="11">STOP</text>
+<text x="195" y="86" text-anchor="middle" font-size="10" fill="#1f62d0">0.01</text>
+<path d="M240,58 H273 M273,46 V70 M297,46 V70 M297,58 H330" stroke="#333" stroke-width="2" fill="none"/>
+<text x="285" y="40" text-anchor="middle" font-size="11">OL</text>
+<text x="285" y="86" text-anchor="middle" font-size="10" fill="#1f62d0">0.02</text>
+<path d="M330,58 H530" stroke="#333" stroke-width="2"/>
+<path d="M530,58 H560" stroke="#333" stroke-width="2"/>
+<path d="M566,46 Q558,58 566,70 M584,46 Q592,58 584,70" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="40" text-anchor="middle" font-size="11">MOTOR</text>
+<text x="575" y="86" text-anchor="middle" font-size="10" fill="#1f62d0">100.00</text>
+<path d="M590,58 H600" stroke="#333" stroke-width="2"/>
+<text x="46" y="20" font-size="11" fill="#666">tự giữ: Stop và OL (thật thường đóng) viết bằng tiếp điểm thường mở</text>
+<path d="M40,226 H73 M73,214 V238 M97,214 V238 M97,226 H130" stroke="#333" stroke-width="2" fill="none"/>
+<text x="85" y="208" text-anchor="middle" font-size="11">FWD</text>
+<text x="85" y="254" text-anchor="middle" font-size="10" fill="#1f62d0">0.03</text>
+<path d="M130,226 H163 M163,214 V238 M187,214 V238 M187,226 H220" stroke="#333" stroke-width="2" fill="none"/>
+<text x="175" y="208" text-anchor="middle" font-size="11">STOP</text>
+<text x="175" y="254" text-anchor="middle" font-size="10" fill="#1f62d0">0.01</text>
+<path d="M220,226 H253 M253,214 V238 M277,214 V238 M277,226 H310" stroke="#333" stroke-width="2" fill="none"/>
+<line x1="256" y1="237" x2="274" y2="215" stroke="#333" stroke-width="2"/>
+<text x="265" y="208" text-anchor="middle" font-size="11">REV</text>
+<text x="265" y="254" text-anchor="middle" font-size="10" fill="#1f62d0">100.01</text>
+<path d="M310,226 H530" stroke="#333" stroke-width="2"/>
+<path d="M530,226 H560" stroke="#333" stroke-width="2"/>
+<path d="M566,214 Q558,226 566,238 M584,214 Q592,226 584,238" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="208" text-anchor="middle" font-size="11">FWD</text>
+<text x="575" y="254" text-anchor="middle" font-size="10" fill="#1f62d0">100.00</text>
+<path d="M590,226 H600" stroke="#333" stroke-width="2"/>
+<text x="46" y="188" font-size="11" fill="#666">khóa chéo: chiều thuận chặn bởi chiều ngược</text>
+<path d="M40,334 H73 M73,322 V346 M97,322 V346 M97,334 H130" stroke="#333" stroke-width="2" fill="none"/>
+<text x="85" y="316" text-anchor="middle" font-size="11">REV_PB</text>
+<text x="85" y="362" text-anchor="middle" font-size="10" fill="#1f62d0">0.04</text>
+<path d="M130,334 H163 M163,322 V346 M187,322 V346 M187,334 H220" stroke="#333" stroke-width="2" fill="none"/>
+<text x="175" y="316" text-anchor="middle" font-size="11">STOP</text>
+<text x="175" y="362" text-anchor="middle" font-size="10" fill="#1f62d0">0.01</text>
+<path d="M220,334 H253 M253,322 V346 M277,322 V346 M277,334 H310" stroke="#333" stroke-width="2" fill="none"/>
+<line x1="256" y1="345" x2="274" y2="323" stroke="#333" stroke-width="2"/>
+<text x="265" y="316" text-anchor="middle" font-size="11">FWD</text>
+<text x="265" y="362" text-anchor="middle" font-size="10" fill="#1f62d0">100.00</text>
+<path d="M310,334 H530" stroke="#333" stroke-width="2"/>
+<path d="M530,334 H560" stroke="#333" stroke-width="2"/>
+<path d="M566,322 Q558,334 566,346 M584,322 Q592,334 584,346" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="316" text-anchor="middle" font-size="11">REV</text>
+<text x="575" y="362" text-anchor="middle" font-size="10" fill="#1f62d0">100.01</text>
+<path d="M590,334 H600" stroke="#333" stroke-width="2"/>
+<text x="46" y="296" font-size="11" fill="#666">chiều ngược chặn bởi chiều thuận (tự giữ lược bớt cho gọn)</text>
+</svg>
