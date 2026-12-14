@@ -213,5 +213,6 @@
   { "id": "residual-current-device", "vi": "Thiết bị chống dòng rò (RCD)", "en": "Residual current device (RCD)", "zh": "剩余电流保护器", "pinyin": "shèngyú diànliú bǎohùqì" },
   { "id": "touch-voltage", "vi": "Điện áp tiếp xúc", "en": "Touch voltage", "zh": "接触电压", "pinyin": "jiēchù diànyā" },
   { "id": "stop-category", "vi": "Loại dừng (stop category)", "en": "Stop category", "zh": "停止类别", "pinyin": "tíngzhǐ lèibié" },
-  { "id": "lockout-tagout", "vi": "Khóa và treo thẻ (LOTO)", "en": "Lockout/tagout (LOTO)", "zh": "上锁挂牌", "pinyin": "shàngsuǒ guàpái" }
+  { "id": "lockout-tagout", "vi": "Khóa và treo thẻ (LOTO)", "en": "Lockout/tagout (LOTO)", "zh": "上锁挂牌", "pinyin": "shàngsuǒ guàpái" },
+  { "id": "electrical-safety", "vi": "An toàn điện", "en": "Electrical safety", "zh": "电气安全", "pinyin": "diànqì ānquán" }
 ]

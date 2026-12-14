@@ -36,8 +36,8 @@ Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi l
 | Khởi động trực tiếp; mạch khởi động – dừng có tự giữ | S1, S4, S5 | `04-mach-dieu-khien-bang-ro-le/01-mach-khoi-dong-dung-co-tu-giu` |
 | Khóa chéo điện và cơ; đảo chiều động cơ; thời gian chuyển | S3, S1 | `04-mach-dieu-khien-bang-ro-le/02-khoa-cheo-va-dao-chieu-dong-co` |
 | Khởi động sao – tam giác: dòng, mômen, trình tự, chọn contactor | S4, S3 | `04-mach-dieu-khien-bang-ro-le/03-khoi-dong-sao-tam-giac` |
-| Tác hại dòng điện qua người (IEC 60479-1); sơ đồ nối đất TT, TN, IT; RCD | S7, S1 | `05-an-toan-dien/01-dien-giat-noi-dat-va-rcd` |
-| Loại dừng 0, 1, 2; nút dừng khẩn cấp; khóa và treo thẻ | S9, S10, S8, S1 | `05-an-toan-dien/02-dung-may-va-dung-khan-cap` |
+| Tác hại dòng điện qua người (IEC 60479-1); sơ đồ nối đất TT, TN, IT; RCD | S7, S13 | `05-an-toan-dien/01-dien-giat-noi-dat-va-rcd` |
+| Loại dừng 0, 1, 2; nút dừng khẩn cấp; khóa và treo thẻ | S9, S10, S8, S13 | `05-an-toan-dien/02-dung-may-va-dung-khan-cap` |
 
 ## Ghi chú
 - **Tiêu chuẩn IEC** (60204-1, 60617, 60898-1, 60947-4-1, 60364, 60479-1, 81346) phải mua bản gốc. Em chỉ dùng các nội dung được manual hãng hoặc bài viết công khai trích lại, và ghi rõ trong bài.

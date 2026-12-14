@@ -2,7 +2,7 @@
   "code": "c1",
   "title": "Điện công nghiệp cơ bản",
   "level": 1,
-  "status": "dang-viet",
+  "status": "cho-duyet",
   "overview": "Nền tảng điện của mọi máy tự động: nguồn điện, khí cụ điện và mạch điều khiển bằng rơ-le.",
   "objectives": [
     "Điện DC/AC, định luật Ohm, công suất",
