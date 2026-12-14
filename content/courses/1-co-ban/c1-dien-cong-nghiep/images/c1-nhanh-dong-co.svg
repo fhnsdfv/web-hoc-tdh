@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+  <rect width="640" height="300" fill="#fff"/>
+  <text x="150" y="22" text-anchor="middle" font-weight="bold">Mạch động lực</text>
+  <text x="150" y="44" text-anchor="middle">L1  L2  L3</text>
+  <line x1="150" y1="50" x2="150" y2="62" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="80" y="64" width="140" height="40" fill="#f4f4f4" stroke="#333"/><text x="150" y="82" text-anchor="middle" font-weight="bold">-Q1  CB / cầu chì</text><text x="150" y="98" text-anchor="middle" font-size="12">bảo vệ ngắn mạch</text>
+  <line x1="150" y1="104" x2="150" y2="118" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="80" y="120" width="140" height="40" fill="#eef3fb" stroke="#1f62d0"/><text x="150" y="138" text-anchor="middle" font-weight="bold">-K1  contactor</text><text x="150" y="154" text-anchor="middle" font-size="12">đóng, cắt động cơ</text>
+  <line x1="150" y1="160" x2="150" y2="174" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="80" y="176" width="140" height="40" fill="#f4f4f4" stroke="#333"/><text x="150" y="194" text-anchor="middle" font-weight="bold">-F2  rơ-le nhiệt</text><text x="150" y="210" text-anchor="middle" font-size="12">bảo vệ quá tải</text>
+  <line x1="150" y1="216" x2="150" y2="232" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+  <circle cx="150" cy="258" r="24" fill="#fff" stroke="#333" stroke-width="2"/><text x="150" y="263" text-anchor="middle" font-weight="bold">M 3~</text>
+  <text x="470" y="22" text-anchor="middle" font-weight="bold">Mạch điều khiển (24 VDC)</text>
+  <line x1="360" y1="45" x2="360" y2="250" stroke="#c4532d" stroke-width="2"/><text x="360" y="40" text-anchor="middle" fill="#c4532d">+24V</text>
+  <line x1="580" y1="45" x2="580" y2="250" stroke="#333" stroke-width="2"/><text x="580" y="40" text-anchor="middle">0V</text>
+  <line x1="360" y1="110" x2="395" y2="110" stroke="#333" stroke-width="2"/>
+  <path d="M395,110 h10 M405,110 V102 H426 M426,110 h9 M405,114 L428,98" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="415" y="92" text-anchor="middle" font-size="12">-F2</text><text x="415" y="132" text-anchor="middle" font-size="12">95-96</text>
+  <line x1="435" y1="110" x2="480" y2="110" stroke="#333" stroke-width="2"/>
+  <rect x="480" y="98" width="60" height="24" fill="#eef3fb" stroke="#1f62d0"/><text x="510" y="115" text-anchor="middle" font-size="12">… -K1</text>
+  <line x1="540" y1="110" x2="580" y2="110" stroke="#333" stroke-width="2"/>
+  <text x="470" y="155" text-anchor="middle" font-size="12">quá tải: 95-96 mở, -K1 nhả</text>
+  <line x1="360" y1="200" x2="395" y2="200" stroke="#333" stroke-width="2"/>
+  <path d="M395,200 h10 M405,200 L425,190 M425,200 h10" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="415" y="182" text-anchor="middle" font-size="12">-F2</text><text x="415" y="222" text-anchor="middle" font-size="12">97-98</text>
+  <line x1="435" y1="200" x2="480" y2="200" stroke="#333" stroke-width="2"/>
+  <rect x="480" y="188" width="60" height="24" fill="#f4f4f4" stroke="#333"/><text x="510" y="205" text-anchor="middle" font-size="12">PLC / đèn</text>
+  <line x1="540" y1="200" x2="580" y2="200" stroke="#333" stroke-width="2"/>
+  <text x="470" y="245" text-anchor="middle" font-size="12">quá tải: 97-98 đóng, báo lỗi</text>
+  <line x1="220" y1="196" x2="360" y2="110" stroke="#999" stroke-dasharray="4 4"/>
+</svg>

@@ -697,5 +697,21 @@
     "type": "tieu-chuan",
     "lang": "vi",
     "note": "Trang gốc chặn tải tự động; nội dung về 220/380 V và 230/400 V mới đọc qua phần trích"
+  },
+  {
+    "id": "siemens-ic10-protection",
+    "title": "Industrial Controls Catalog IC 10 · 2020 – Chapter 7: Protection Equipment (SIRIUS 3RV2, 3RU2, 3RB3)",
+    "author": "Siemens",
+    "url": "https://cache.industry.siemens.com/dl/files/999/109771999/att_1007826/v1/SIRIUS_IC10_chap07_English_2020_201912181335436457.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "abb-mcb-catalogue",
+    "title": "System pro M compact – Technical catalogue, MCBs (2CSC400001D0201)",
+    "author": "ABB",
+    "url": "https://library.e.abb.com/public/50ee702e65c293a7c1256f6b0040619b/2CSC400001D0201.pdf",
+    "type": "manual",
+    "lang": "en"
   }
 ]

@@ -32,7 +32,9 @@
     "myelectrical-refdes",
     "wiki-iec-81346",
     "kuphaldt-liec",
-    "tcvn-7995-2009"
+    "tcvn-7995-2009",
+    "siemens-ic10-protection",
+    "abb-mcb-catalogue"
   ],
   "chapters": [
     {

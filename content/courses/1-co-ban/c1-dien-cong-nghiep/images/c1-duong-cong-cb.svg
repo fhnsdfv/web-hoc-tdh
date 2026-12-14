@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" font-size="13">
+<rect width="640" height="300" fill="#fff"/>
+<rect x="70" y="30" width="530" height="220" fill="none" stroke="#333"/>
+<line x1="70" y1="250" x2="70" y2="255" stroke="#333"/><text x="70" y="269" text-anchor="middle" font-size="12">1</text>
+<line x1="178" y1="250" x2="178" y2="255" stroke="#333"/><text x="178" y="269" text-anchor="middle" font-size="12">2</text>
+<line x1="241" y1="250" x2="241" y2="255" stroke="#333"/><text x="241" y="269" text-anchor="middle" font-size="12">3</text>
+<line x1="321" y1="250" x2="321" y2="255" stroke="#333"/><text x="321" y="269" text-anchor="middle" font-size="12">5</text>
+<line x1="429" y1="250" x2="429" y2="255" stroke="#333"/><text x="429" y="269" text-anchor="middle" font-size="12">10</text>
+<line x1="537" y1="250" x2="537" y2="255" stroke="#333"/><text x="537" y="269" text-anchor="middle" font-size="12">20</text>
+<line x1="600" y1="250" x2="600" y2="255" stroke="#333"/><text x="600" y="269" text-anchor="middle" font-size="12">30</text>
+<line x1="65" y1="250" x2="70" y2="250" stroke="#333"/><text x="62" y="254" text-anchor="end" font-size="12">10 ms</text>
+<line x1="65" y1="171" x2="70" y2="171" stroke="#333"/><text x="62" y="175" text-anchor="end" font-size="12">1 s</text>
+<line x1="65" y1="100" x2="70" y2="100" stroke="#333"/><text x="62" y="104" text-anchor="end" font-size="12">1 min</text>
+<line x1="65" y1="30" x2="70" y2="30" stroke="#333"/><text x="62" y="34" text-anchor="end" font-size="12">1 h</text>
+<text x="335.0" y="292" text-anchor="middle" font-size="12">Bội số dòng định mức (I / In), thang log</text>
+<polyline points="91.8,35.4 100.9,49.7 109.9,60.6 119.0,69.5 128.1,77.1 137.2,83.8 146.3,89.8 155.3,95.2 164.4,100.3 173.5,105.0 182.6,109.4 191.7,113.5 200.7,117.5 209.8,121.3 218.9,125.0 228.0,128.5 237.1,131.9 241.2,133.4 241.2,250.0" fill="none" stroke="#1f62d0" stroke-width="2"/>
+<rect x="241.2" y="191.5" width="79.6" height="58.5" fill="#1f62d0" opacity="0.15"/>
+<text x="281" y="236" text-anchor="middle" fill="#1f62d0" font-weight="bold">B</text>
+<polyline points="91.8,35.4 100.9,49.7 109.9,60.6 119.0,69.5 128.1,77.1 137.2,83.8 146.3,89.8 155.3,95.2 164.4,100.3 173.5,105.0 182.6,109.4 191.7,113.5 200.7,117.5 209.8,121.3 218.9,125.0 228.0,128.5 237.1,131.9 246.1,135.2 255.2,138.4 264.3,141.5 273.4,144.6 282.5,147.6 291.5,150.5 300.6,153.4 309.7,156.2 318.8,159.0 320.8,159.6 320.8,250.0" fill="none" stroke="#c4532d" stroke-width="2"/>
+<rect x="320.8" y="191.5" width="108.0" height="58.5" fill="#c4532d" opacity="0.15"/>
+<text x="375" y="236" text-anchor="middle" fill="#c4532d" font-weight="bold">C</text>
+<polyline points="91.8,35.4 100.9,49.7 109.9,60.6 119.0,69.5 128.1,77.1 137.2,83.8 146.3,89.8 155.3,95.2 164.4,100.3 173.5,105.0 182.6,109.4 191.7,113.5 200.7,117.5 209.8,121.3 218.9,125.0 228.0,128.5 237.1,131.9 246.1,135.2 255.2,138.4 264.3,141.5 273.4,144.6 282.5,147.6 291.5,150.5 300.6,153.4 309.7,156.2 318.8,159.0 327.9,161.8 336.9,164.5 346.0,167.1 355.1,169.8 364.2,172.4 373.3,175.0 382.3,177.5 391.4,180.1 400.5,182.6 409.6,185.1 418.7,187.6 427.7,190.0 428.8,190.3 428.8,250.0" fill="none" stroke="#333" stroke-width="2"/>
+<rect x="428.8" y="191.5" width="108.0" height="58.5" fill="#333" opacity="0.15"/>
+<text x="483" y="236" text-anchor="middle" fill="#333" font-weight="bold">D</text>
+<text x="122" y="42" font-size="12">phần nhiệt: quá tải, cắt chậm</text>
+<text x="444" y="88" font-size="12" text-anchor="middle">phần điện từ:</text><text x="444" y="104" font-size="12" text-anchor="middle">ngắn mạch, cắt tức thời</text>
+</svg>
