@@ -2,7 +2,7 @@
   "code": "c3",
   "title": "PLC cơ bản",
   "level": 1,
-  "status": "chua-lam",
+  "status": "dang-viet",
   "overview": "PLC là gì, hoạt động ra sao và cách viết chương trình ladder đầu tiên.",
   "objectives": [
     "Cấu trúc phần cứng PLC",
@@ -18,5 +18,36 @@
   ],
   "prerequisites": [
     "c1"
+  ],
+  "hours": 12,
+  "sources": [
+    "kuphaldt-lia",
+    "omron-w480-cp1e-software",
+    "omron-w483-cp1e-instructions",
+    "omron-w479-cp1e-hardware",
+    "inovance-h5u-guide",
+    "hnue-plc"
+  ],
+  "chapters": [
+    {
+      "dir": "01-plc-la-gi",
+      "title": "PLC là gì và hoạt động thế nào"
+    },
+    {
+      "dir": "02-bo-nho-va-dia-chi",
+      "title": "Bộ nhớ và địa chỉ"
+    },
+    {
+      "dir": "03-lenh-bit-co-ban",
+      "title": "Lệnh bit cơ bản"
+    },
+    {
+      "dir": "04-timer-va-counter",
+      "title": "Timer và counter"
+    },
+    {
+      "dir": "05-mach-ladder-co-ban",
+      "title": "Các mạch ladder cơ bản"
+    }
   ]
 }

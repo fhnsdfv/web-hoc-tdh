@@ -799,5 +799,29 @@
     "url": "https://tameson.com/pages/52-way-and-42-way-pneumatic-valve",
     "type": "bai-viet",
     "lang": "en"
+  },
+  {
+    "id": "omron-w480-cp1e-software",
+    "title": "CP1E CPU Unit Software User's Manual (W480-E1-09)",
+    "author": "OMRON",
+    "url": "https://files.omron.eu/downloads/latest/manual/en/w480_cp1e_users_manual_en.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "omron-w483-cp1e-instructions",
+    "title": "CP1E/CP2E CPU Unit Instructions Reference Manual (W483-E1-07)",
+    "author": "OMRON",
+    "url": "https://files.omron.eu/downloads/latest/manual/en/w483_cp1e_instructions_reference_manual_en.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "omron-w479-cp1e-hardware",
+    "title": "CP1E CPU Unit Hardware User's Manual (W479-E1-08)",
+    "author": "OMRON",
+    "url": "https://files.omron.eu/downloads/latest/manual/en/w479_cp1e_cpu_unit_hardware_users_manual_en.pdf",
+    "type": "manual",
+    "lang": "en"
   }
 ]
