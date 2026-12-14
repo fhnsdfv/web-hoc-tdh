@@ -783,5 +783,21 @@
     "url": "https://www.schmalz.com/en/vacuum-knowledge/the-vacuum-system-and-its-components/",
     "type": "manual",
     "lang": "en"
+  },
+  {
+    "id": "controlcom-dcv",
+    "title": "Fundamentals of Directional Control Valves in Fluid Control Systems",
+    "author": "control.com",
+    "url": "https://control.com/technical-articles/fundamentals-of-directional-control-valves-in-fluid-control-systems/",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "tameson-52-valve",
+    "title": "Understanding 5/2 and 4/2-Way Pneumatic Solenoid Valves",
+    "author": "Tameson",
+    "url": "https://tameson.com/pages/52-way-and-42-way-pneumatic-valve",
+    "type": "bai-viet",
+    "lang": "en"
   }
 ]

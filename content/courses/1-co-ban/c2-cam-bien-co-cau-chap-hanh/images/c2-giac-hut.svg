@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-family="sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c4532d"/></marker></defs>
+<rect width="640" height="220" fill="#fff"/>
+<text x="150" y="20" text-anchor="middle" font-weight="bold">Lực giữ F = Δp × A</text>
+<path d="M90,70 L210,70 L190,110 L110,110 Z" fill="#eef3fb" stroke="#333"/><rect x="140" y="40" width="20" height="30" fill="#ccc" stroke="#333"/>
+<rect x="60" y="110" width="180" height="20" fill="#999"/><text x="150" y="124" text-anchor="middle" font-size="11" fill="#fff">vật</text>
+<text x="150" y="98" text-anchor="middle" font-size="11">chân không</text>
+<line x1="80" y1="175" x2="80" y2="135" stroke="#c4532d" stroke-width="2" marker-end="url(#a)"/>
+<line x1="120" y1="175" x2="120" y2="135" stroke="#c4532d" stroke-width="2" marker-end="url(#a)"/>
+<line x1="180" y1="175" x2="180" y2="135" stroke="#c4532d" stroke-width="2" marker-end="url(#a)"/>
+<line x1="220" y1="175" x2="220" y2="135" stroke="#c4532d" stroke-width="2" marker-end="url(#a)"/>
+<text x="150" y="195" text-anchor="middle" font-size="11">không khí bên ngoài ép vật vào giác</text>
+<rect x="330" y="35" width="290" height="40" fill="#f4f4f4" stroke="#333"/><text x="345" y="60" font-weight="bold">I</text><text x="380" y="53" font-size="12">giác ngang</text><text x="380" y="68" font-size="12">lực thẳng đứng</text>
+<rect x="330" y="85" width="290" height="40" fill="#f4f4f4" stroke="#333"/><text x="345" y="110" font-weight="bold">II</text><text x="380" y="103" font-size="12">giác ngang</text><text x="380" y="118" font-size="12">lực ngang → ma sát</text>
+<rect x="330" y="135" width="290" height="40" fill="#f4f4f4" stroke="#333"/><text x="345" y="160" font-weight="bold">III</text><text x="380" y="153" font-size="12">giác đứng</text><text x="380" y="168" font-size="12">lực thẳng đứng → ma sát</text>
+<text x="475" y="210" text-anchor="middle" font-size="11">tính theo trường hợp xấu nhất, nhân hệ số an toàn S</text>
+</svg>

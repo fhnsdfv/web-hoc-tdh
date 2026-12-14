@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" font-family="sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c4532d"/></marker></defs>
+<rect width="640" height="200" fill="#fff"/>
+<text x="165" y="22" text-anchor="middle" font-size="12" font-weight="bold">Đẩy ra: khí tác dụng lên cả mặt piston</text>
+<rect x="40" y="60" width="200" height="80" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="110" y="62" width="14" height="76" fill="#999"/><rect x="124" y="92" width="176" height="16" fill="#ccc" stroke="#333"/>
+<rect x="42" y="62" width="68" height="76" fill="#1f62d0" opacity="0.2"/>
+<line x1="60" y1="100" x2="106" y2="100" stroke="#c4532d" stroke-width="2" marker-end="url(#a)"/><text x="165" y="170" text-anchor="middle" font-size="12">A = 0,7854 · D²</text>
+<text x="165" y="188" text-anchor="middle" font-size="11">F = p · A</text>
+<text x="475" y="22" text-anchor="middle" font-size="12" font-weight="bold">Kéo về: khí tác dụng lên vành khăn</text>
+<rect x="350" y="60" width="200" height="80" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="480" y="62" width="14" height="76" fill="#999"/><rect x="494" y="92" width="116" height="16" fill="#ccc" stroke="#333"/>
+<rect x="494" y="62" width="54" height="30" fill="#1f62d0" opacity="0.2"/><rect x="494" y="108" width="54" height="30" fill="#1f62d0" opacity="0.2"/>
+<line x1="540" y1="76" x2="498" y2="76" stroke="#c4532d" stroke-width="2" marker-end="url(#a)"/><text x="475" y="170" text-anchor="middle" font-size="12">A = 0,7854 · (D² − d²)</text>
+<text x="475" y="188" text-anchor="middle" font-size="11">F = p · A</text>
+</svg>
