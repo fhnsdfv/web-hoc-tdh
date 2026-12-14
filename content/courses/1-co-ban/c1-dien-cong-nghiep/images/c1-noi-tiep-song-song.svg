@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" font-family="sans-serif" font-size="13">
+  <rect width="640" height="250" fill="#fff"/>
+  <text x="150" y="24" text-anchor="middle" font-weight="bold">Nối tiếp</text>
+  <text x="470" y="24" text-anchor="middle" font-weight="bold">Song song</text>
+  <path d="M40,60 H260 V190 H40 Z" fill="none" stroke="#333" stroke-width="2"/>
+  <rect x="30" y="105" width="20" height="40" fill="#f4f4f4" stroke="#333"/><text x="22" y="129" text-anchor="end" font-size="12">U</text>
+  <rect x="100" y="50" width="50" height="20" fill="#eef3fb" stroke="#1f62d0"/><text x="125" y="45" text-anchor="middle" font-size="12">R₁: U₁</text>
+  <rect x="180" y="50" width="50" height="20" fill="#eef3fb" stroke="#1f62d0"/><text x="205" y="45" text-anchor="middle" font-size="12">R₂: U₂</text>
+  <rect x="250" y="105" width="20" height="40" fill="#eef3fb" stroke="#1f62d0"/><text x="278" y="129" font-size="12">R₃: U₃</text>
+  <text x="150" y="215" text-anchor="middle" fill="#c4532d">Cùng một dòng I</text>
+  <text x="150" y="236" text-anchor="middle">U = U₁ + U₂ + U₃</text>
+  <path d="M360,60 H600 M360,190 H600 M360,60 V190" fill="none" stroke="#333" stroke-width="2"/>
+  <rect x="350" y="105" width="20" height="40" fill="#f4f4f4" stroke="#333"/><text x="342" y="129" text-anchor="end" font-size="12">U</text>
+  <g stroke="#333" stroke-width="2"><line x1="450" y1="60" x2="450" y2="190"/><line x1="520" y1="60" x2="520" y2="190"/><line x1="590" y1="60" x2="590" y2="190"/></g>
+  <rect x="440" y="105" width="20" height="40" fill="#eef3fb" stroke="#1f62d0"/><text x="468" y="100" font-size="12">I₁</text>
+  <rect x="510" y="105" width="20" height="40" fill="#eef3fb" stroke="#1f62d0"/><text x="538" y="100" font-size="12">I₂</text>
+  <rect x="580" y="105" width="20" height="40" fill="#eef3fb" stroke="#1f62d0"/><text x="608" y="100" font-size="12">I₃</text>
+  <text x="480" y="215" text-anchor="middle" fill="#c4532d">Cùng một điện áp U</text>
+  <text x="480" y="236" text-anchor="middle">I = I₁ + I₂ + I₃</text>
+</svg>

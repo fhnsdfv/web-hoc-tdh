@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#c4532d"/></marker></defs>
+  <rect width="640" height="240" fill="#fff"/>
+  <rect x="90" y="110" width="40" height="90" fill="#f4f4f4" stroke="#333"/>
+  <g stroke="#1f62d0" stroke-width="3" fill="none">
+    <path d="M84,120 h52"/><path d="M84,135 h52"/><path d="M84,150 h52"/><path d="M84,165 h52"/><path d="M84,180 h52"/><path d="M84,195 h52"/>
+  </g>
+  <line x1="84" y1="120" x2="40" y2="120" stroke="#333" stroke-width="2"/><line x1="84" y1="195" x2="40" y2="195" stroke="#333" stroke-width="2"/>
+  <text x="34" y="124" text-anchor="end">A1</text><text x="34" y="199" text-anchor="end">A2</text>
+  <text x="110" y="222" text-anchor="middle" font-size="12">cuộn dây + lõi sắt</text>
+  <path d="M70,96 L230,70" stroke="#333" stroke-width="6"/>
+  <circle cx="70" cy="96" r="5" fill="#333"/><text x="64" y="86" text-anchor="end" font-size="12">bản lề</text>
+  <text x="150" y="64" text-anchor="middle" font-size="12">phần ứng</text>
+  <line x1="110" y1="106" x2="110" y2="92" stroke="#c4532d" stroke-width="2" marker-end="url(#a)"/>
+  <text x="122" y="104" font-size="12" fill="#c4532d">lực hút</text>
+  <path d="M230,70 L230,40" stroke="#333" stroke-width="2"/>
+  <path d="M230,40 L300,40" stroke="#333" stroke-width="2"/><circle cx="300" cy="40" r="4" fill="#333"/>
+  <circle cx="300" cy="62" r="4" fill="#333"/><path d="M300,62 L360,62" stroke="#333" stroke-width="2"/>
+  <text x="372" y="45" font-size="12">tiếp điểm thường mở:</text><text x="372" y="63" font-size="12">đóng lại khi cuộn dây có điện</text>
+  <path d="M245,75 q10,8 0,16 q-10,8 0,16 q10,8 0,16" stroke="#333" fill="none"/><text x="262" y="110" font-size="12">lò xo kéo về khi mất điện</text>
+  <rect x="440" y="130" width="180" height="80" fill="#eef3fb" stroke="#1f62d0"/>
+  <text x="530" y="155" text-anchor="middle" font-weight="bold">Khi ngắt điện cuộn dây</text>
+  <text x="530" y="176" text-anchor="middle" font-size="12">cuộn dây sinh xung áp lớn</text>
+  <text x="530" y="195" text-anchor="middle" font-size="12">→ diode, varistor hoặc RC dập</text>
+</svg>

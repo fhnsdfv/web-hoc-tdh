@@ -2,7 +2,7 @@
   "code": "c1",
   "title": "Điện công nghiệp cơ bản",
   "level": 1,
-  "status": "chua-lam",
+  "status": "dang-viet",
   "overview": "Nền tảng điện của mọi máy tự động: nguồn điện, khí cụ điện và mạch điều khiển bằng rơ-le.",
   "objectives": [
     "Điện DC/AC, định luật Ohm, công suất",
@@ -16,5 +16,44 @@
     "Giải thích được mạch khởi động–dừng có tự giữ",
     "Chọn được CB, contactor theo dòng tải"
   ],
-  "prerequisites": []
+  "prerequisites": [],
+  "hours": 15,
+  "sources": [
+    "kuphaldt-lia",
+    "caothang-khi-cu-dien",
+    "siemens-3rt2-manual",
+    "abb-starting-combinations",
+    "abb-thermal-overload",
+    "abb-mcb-trip-curves",
+    "abb-tap3-earthing",
+    "abb-pilot-devices",
+    "lenze-stop-categories",
+    "wenglor-stop-category",
+    "myelectrical-refdes",
+    "wiki-iec-81346",
+    "kuphaldt-liec",
+    "tcvn-7995-2009"
+  ],
+  "chapters": [
+    {
+      "dir": "01-dien-co-ban",
+      "title": "Điện cơ bản cho người làm tự động hóa"
+    },
+    {
+      "dir": "02-khi-cu-dong-cat-va-bao-ve",
+      "title": "Khí cụ đóng cắt và bảo vệ"
+    },
+    {
+      "dir": "03-doc-ban-ve-dien",
+      "title": "Đọc bản vẽ điện theo IEC"
+    },
+    {
+      "dir": "04-mach-dieu-khien-bang-ro-le",
+      "title": "Mạch điều khiển bằng rơ-le và contactor"
+    },
+    {
+      "dir": "05-an-toan-dien",
+      "title": "An toàn điện"
+    }
+  ]
 }

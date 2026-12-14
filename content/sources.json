@@ -592,5 +592,110 @@
     "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_using_libraries.html",
     "type": "manual",
     "lang": "en"
+  },
+  {
+    "id": "caothang-khi-cu-dien",
+    "title": "Giáo trình Khí cụ điện – Chương 1: Lý thuyết cơ sở khí cụ điện",
+    "author": "Trường Cao đẳng Kỹ thuật Cao Thắng, Khoa Điện công nghiệp",
+    "url": "https://dcn.caothang.edu.vn/images/files/CHUONG%201-L%C3%9D%20THUY%E1%BA%BET%20C%C6%A0%20S%E1%BB%9E%20KC%C4%90.pdf",
+    "type": "bai-giang",
+    "lang": "vi"
+  },
+  {
+    "id": "siemens-3rt2-manual",
+    "title": "SIRIUS Innovations – SIRIUS 3RT2 Contactors/Contactor assemblies, Manual (10/2014)",
+    "author": "Siemens",
+    "url": "https://cache.industry.siemens.com/dl/files/557/60306557/att_111612/v1/manual_contactors_3RT2_en-US.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "abb-starting-combinations",
+    "title": "Main Catalogue – Starting Combinations (1SBC009500R1002)",
+    "author": "ABB",
+    "url": "https://library.e.abb.com/public/15e87a4a627c26d2c1256f0800219d52/1SBC009500R1002.pdf",
+    "type": "manual",
+    "lang": "en",
+    "note": "Bảng dòng định mức động cơ theo công suất; khởi động trực tiếp và sao–tam giác"
+  },
+  {
+    "id": "abb-thermal-overload",
+    "title": "Technical Catalogue – Thermal Overload Relays, Electronic Overload Relays (2CDC106014C0201)",
+    "author": "ABB",
+    "url": "https://library.e.abb.com/public/8489ed224735e6cac1256faf0028b970/2CDC106014C0201.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "abb-mcb-trip-curves",
+    "title": "What you need to know about miniature circuit breaker trip curves",
+    "author": "Thomas Weinmann, ABB",
+    "url": "https://library.e.abb.com/public/b5acf03b2a1f42e3b08ed2fc27672c30/What%20you%20need%20to%20know%20about%20MCB%20trip%20curves.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "abb-tap3-earthing",
+    "title": "Technical Application Papers No. 3 – Distribution systems and protection against indirect contact and earth fault (1SDC007102G0201)",
+    "author": "ABB",
+    "url": "https://library.e.abb.com/public/919c0020f203b3b2c125719c005205f4/1SDC007102G0201.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "abb-pilot-devices",
+    "title": "ABB Training Manual No. 1: Pilot Devices – 101 (1SXU150185X0201)",
+    "author": "ABB",
+    "url": "https://library.e.abb.com/public/3353c204b10b3c12852575d200666f58/1SXU150185X0201.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "lenze-stop-categories",
+    "title": "Stop-categories (EN 60204) – Lenze Knowledge Base 200502242",
+    "author": "Lenze",
+    "url": "https://www.lenze.com/en-de/go/akb/200502242/1",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "wenglor-stop-category",
+    "title": "Stop Category – wenglor Glossary",
+    "author": "wenglor",
+    "url": "https://wenglor.com/en/Stop-Category/l/cxmCID123755",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "myelectrical-refdes",
+    "title": "IEC Reference Designations",
+    "author": "myElectrical",
+    "url": "https://myelectrical.com/notes/entryid/24/iec-reference-designations",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-iec-81346",
+    "title": "IEC 81346",
+    "url": "https://en.wikipedia.org/wiki/IEC_81346",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "kuphaldt-liec",
+    "title": "Lessons In Electric Circuits (Volume I – DC, Volume II – AC)",
+    "author": "Tony R. Kuphaldt",
+    "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/",
+    "type": "sach",
+    "lang": "en",
+    "license": "Creative Commons (xem phụ lục A3 của sách)"
+  },
+  {
+    "id": "tcvn-7995-2009",
+    "title": "TCVN 7995:2009 Điện áp tiêu chuẩn (tương đương IEC 60038:2002)",
+    "url": "https://thuvienphapluat.vn/TCVN/Dien-dien-tu/TCVN-7995-2009-Dien-ap-tieu-chuan-904377.aspx",
+    "type": "tieu-chuan",
+    "lang": "vi",
+    "note": "Trang gốc chặn tải tự động; nội dung về 220/380 V và 230/400 V mới đọc qua phần trích"
   }
 ]

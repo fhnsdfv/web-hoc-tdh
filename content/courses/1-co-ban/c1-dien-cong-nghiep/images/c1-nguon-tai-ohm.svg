@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="sans-serif" font-size="13">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c4532d"/></marker></defs>
+  <rect width="640" height="260" fill="#fff"/>
+  <path d="M90,60 H330 M90,200 H330 M90,60 V105 M90,155 V200 M330,60 V95 M330,165 V200" stroke="#333" stroke-width="2" fill="none"/>
+  <line x1="72" y1="105" x2="108" y2="105" stroke="#333" stroke-width="3"/>
+  <line x1="80" y1="118" x2="100" y2="118" stroke="#333" stroke-width="3"/>
+  <line x1="72" y1="131" x2="108" y2="131" stroke="#333" stroke-width="3"/>
+  <line x1="80" y1="144" x2="100" y2="144" stroke="#333" stroke-width="3"/>
+  <line x1="90" y1="144" x2="90" y2="155" stroke="#333" stroke-width="2"/>
+  <line x1="90" y1="95" x2="90" y2="105" stroke="#333" stroke-width="2"/>
+  <text x="62" y="102" text-anchor="end" font-weight="bold">+</text><text x="62" y="152" text-anchor="end" font-weight="bold">−</text>
+  <text x="40" y="132" text-anchor="middle" font-size="12" transform="rotate(-90 40 128)">Nguồn 24 VDC</text>
+  <rect x="315" y="95" width="30" height="70" fill="#eef3fb" stroke="#1f62d0" stroke-width="2"/>
+  <text x="362" y="125">Tải R</text><text x="362" y="143" font-size="12">(cuộn van)</text>
+  <text x="320" y="88" font-weight="bold">+</text>
+  <line x1="160" y1="45" x2="260" y2="45" stroke="#c4532d" stroke-width="2" marker-end="url(#a)"/>
+  <text x="210" y="36" text-anchor="middle" fill="#c4532d">dòng I ra cực + của nguồn</text>
+  <line x1="260" y1="215" x2="160" y2="215" stroke="#c4532d" stroke-width="2" marker-end="url(#a)"/>
+  <text x="210" y="236" text-anchor="middle" fill="#c4532d">dòng I về cực − của nguồn</text>
+  <rect x="460" y="60" width="150" height="140" fill="#f4f4f4" stroke="#333"/>
+  <text x="535" y="85" text-anchor="middle" font-weight="bold">Công thức</text>
+  <text x="535" y="112" text-anchor="middle">U = I · R</text>
+  <text x="535" y="137" text-anchor="middle">P = U · I</text>
+  <text x="535" y="162" text-anchor="middle">P = I² · R</text>
+  <text x="535" y="187" text-anchor="middle">P = U² / R</text>
+</svg>
