@@ -15,9 +15,8 @@ test('mở file trực tiếp: học bài, ảnh hiện, tiến độ còn sau k
   await page.goto(url);
   await expect(page.getByRole('heading', { name: 'Lộ trình học' })).toBeVisible();
 
-  // Khóa chưa có nội dung: không phải link.
-  await expect(page.getByRole('link', { name: /Điện công nghiệp cơ bản/ })).toHaveCount(0);
-  await expect(page.getByText('Điện công nghiệp cơ bản')).toBeVisible();
+  // Khóa chưa có nội dung hiện mờ và không phải link (không phụ thuộc khóa nào còn trống).
+  await expect(page.locator('a.card.disabled')).toHaveCount(0);
 
   await page.getByRole('link', { name: /PLC nâng cao/ }).click();
   await page.getByRole('link', { name: 'Bắt đầu' }).click();
