@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 412" font-family="sans-serif" font-size="13">
+<rect width="640" height="412" fill="#fff"/>
+<line x1="40" y1="15" x2="40" y2="337" stroke="#333" stroke-width="3"/>
+<line x1="600" y1="15" x2="600" y2="337" stroke="#333" stroke-width="3"/>
+<path d="M40,58 H73 M73,46 V70 M97,46 V70 M97,58 H130" stroke="#333" stroke-width="2" fill="none"/>
+<text x="85" y="40" text-anchor="middle" font-size="11">START</text>
+<text x="85" y="86" text-anchor="middle" font-size="10" fill="#1f62d0">0.00</text>
+<path d="M130,58 H530" stroke="#333" stroke-width="2"/>
+<path d="M530,58 H560" stroke="#333" stroke-width="2"/>
+<path d="M566,46 Q558,58 566,70 M584,46 Q592,58 584,70" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="63" text-anchor="middle" font-size="12" font-weight="bold">S</text>
+<text x="575" y="40" text-anchor="middle" font-size="11">RUN</text>
+<text x="575" y="86" text-anchor="middle" font-size="10" fill="#1f62d0">W0.00</text>
+<path d="M590,58 H600" stroke="#333" stroke-width="2"/>
+<text x="46" y="20" font-size="11" fill="#666">SET: điều kiện ON thì bật bit, điều kiện OFF thì giữ nguyên</text>
+<path d="M40,166 H73 M73,154 V178 M97,154 V178 M97,166 H130" stroke="#333" stroke-width="2" fill="none"/>
+<text x="85" y="148" text-anchor="middle" font-size="11">STOP_PB</text>
+<text x="85" y="194" text-anchor="middle" font-size="10" fill="#1f62d0">0.01</text>
+<path d="M130,166 H530" stroke="#333" stroke-width="2"/>
+<path d="M530,166 H560" stroke="#333" stroke-width="2"/>
+<path d="M566,154 Q558,166 566,178 M584,154 Q592,166 584,178" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="171" text-anchor="middle" font-size="12" font-weight="bold">R</text>
+<text x="575" y="148" text-anchor="middle" font-size="11">RUN</text>
+<text x="575" y="194" text-anchor="middle" font-size="10" fill="#1f62d0">W0.00</text>
+<path d="M590,166 H600" stroke="#333" stroke-width="2"/>
+<text x="46" y="128" font-size="11" fill="#666">RSET: điều kiện ON thì tắt bit</text>
+<path d="M40,274 H73 M73,262 V286 M97,262 V286 M97,274 H130" stroke="#333" stroke-width="2" fill="none"/>
+<text x="85" y="256" text-anchor="middle" font-size="11">NÚT</text>
+<text x="85" y="302" text-anchor="middle" font-size="10" fill="#1f62d0">0.02</text>
+<path d="M130,274 H490" stroke="#333" stroke-width="2"/>
+<path d="M490,274 H500" stroke="#333" stroke-width="2"/><rect x="500" y="262" width="90" height="32" fill="#eef3fb" stroke="#1f62d0"/>
+<text x="545" y="276" text-anchor="middle" font-size="12" font-weight="bold">DIFU</text>
+<text x="545" y="292" text-anchor="middle" font-size="11">W0.01</text>
+<text x="46" y="236" font-size="11" fill="#666">DIFU: W0.01 ON đúng 1 chu kỳ khi nút vừa nhấn</text>
+<text x="45" y="372" font-size="11">nút 0.02</text><polyline points="120,372 200,372 200,357 420,357 420,372 600,372" fill="none" stroke="#333" stroke-width="2"/>
+<text x="45" y="407" font-size="11">W0.01</text><polyline points="120,407 200,407 200,392 220,392 220,407 600,407" fill="none" stroke="#1f62d0" stroke-width="2"/>
+<text x="230" y="402" font-size="11" fill="#1f62d0">1 chu kỳ</text>
+</svg>
