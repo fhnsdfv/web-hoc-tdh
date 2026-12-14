@@ -26,7 +26,7 @@ Khóa hoặc bài chưa có nội dung hiện mờ, không bấm vào được. 
 ## Tiến độ khóa học
 | Mã | Khóa học | Cấp | Trạng thái |
 |---|---|---|---|
-| C1 | Điện công nghiệp cơ bản | Cơ bản | Chưa làm |
+| C1 | Điện công nghiệp cơ bản | Cơ bản | Chờ duyệt |
 | C2 | Cảm biến và cơ cấu chấp hành | Cơ bản | Chưa làm |
 | C3 | PLC cơ bản | Cơ bản | Chưa làm |
 | C4 | Nhập môn robot công nghiệp | Cơ bản | Chưa làm |
