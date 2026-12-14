@@ -2,7 +2,7 @@
   "code": "c2",
   "title": "Cảm biến và cơ cấu chấp hành",
   "level": 1,
-  "status": "chua-lam",
+  "status": "dang-viet",
   "overview": "Các thiết bị giúp máy “cảm nhận” và “chuyển động”.",
   "objectives": [
     "Cảm biến tiệm cận, cảm biến quang, encoder",
@@ -18,5 +18,41 @@
   ],
   "prerequisites": [
     "c1"
+  ],
+  "hours": 15,
+  "sources": [
+    "kuphaldt-lia",
+    "kuphaldt-liec",
+    "nwtc-pneumatics",
+    "keyence-sensor-basics",
+    "posital-incremental-interface",
+    "inovance-h5u-guide",
+    "inovance-md200-guide",
+    "schmalz-vacuum-knowledge",
+    "wiki-photoelectric-sensor",
+    "wiki-rotary-encoder",
+    "wiki-incremental-encoder"
+  ],
+  "chapters": [
+    {
+      "dir": "01-cam-bien-on-off",
+      "title": "Cảm biến ON/OFF và cách đấu vào PLC"
+    },
+    {
+      "dir": "02-encoder",
+      "title": "Encoder"
+    },
+    {
+      "dir": "03-cam-bien-analog",
+      "title": "Cảm biến analog"
+    },
+    {
+      "dir": "04-khi-nen",
+      "title": "Khí nén và chân không"
+    },
+    {
+      "dir": "05-dong-co-va-bien-tan",
+      "title": "Động cơ và biến tần"
+    }
   ]
 }

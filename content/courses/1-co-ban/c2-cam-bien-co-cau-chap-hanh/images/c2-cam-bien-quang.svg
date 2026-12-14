@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" font-family="sans-serif" font-size="13">
+<rect width="640" height="240" fill="#fff"/>
+<text x="20" y="26" font-weight="bold" font-size="13">Thu phát riêng</text>
+<rect x="20" y="40" width="50" height="30" fill="#f4f4f4" stroke="#333"/><text x="45" y="60" text-anchor="middle" font-size="11">phát</text>
+<line x1="70" y1="55" x2="420" y2="55" stroke="#c4532d" stroke-width="2" stroke-dasharray="6 3"/>
+<rect x="420" y="40" width="50" height="30" fill="#f4f4f4" stroke="#333"/><text x="445" y="60" text-anchor="middle" font-size="11">thu</text>
+<rect x="230" y="35" width="30" height="40" fill="#eef3fb" stroke="#1f62d0"/>
+<text x="490" y="60" font-size="12">vật chắn tia → phát hiện</text>
+<text x="20" y="101" font-weight="bold" font-size="13">Phản xạ gương</text>
+<rect x="20" y="115" width="50" height="30" fill="#f4f4f4" stroke="#333"/><text x="45" y="135" text-anchor="middle" font-size="10">phát+thu</text>
+<line x1="70" y1="125" x2="420" y2="125" stroke="#c4532d" stroke-width="2" stroke-dasharray="6 3"/><line x1="420" y1="135" x2="70" y2="135" stroke="#c4532d" stroke-width="2" stroke-dasharray="6 3"/>
+<rect x="420" y="112" width="12" height="36" fill="#999"/><text x="440" y="134" font-size="11">tấm phản xạ</text>
+<rect x="230" y="110" width="30" height="40" fill="#eef3fb" stroke="#1f62d0"/>
+<text x="520" y="134" font-size="12">vật chắn tia</text>
+<text x="20" y="176" font-weight="bold" font-size="13">Phản xạ khuếch tán</text>
+<rect x="20" y="190" width="50" height="30" fill="#f4f4f4" stroke="#333"/><text x="45" y="210" text-anchor="middle" font-size="10">phát+thu</text>
+<line x1="70" y1="200" x2="230" y2="200" stroke="#c4532d" stroke-width="2" stroke-dasharray="6 3"/><line x1="230" y1="210" x2="70" y2="210" stroke="#c4532d" stroke-width="2" stroke-dasharray="6 3"/>
+<rect x="230" y="185" width="30" height="40" fill="#eef3fb" stroke="#1f62d0"/>
+<text x="280" y="210" font-size="12">tia phản xạ từ chính vật về bộ thu → phát hiện</text>
+</svg>

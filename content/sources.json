@@ -683,7 +683,7 @@
   },
   {
     "id": "kuphaldt-liec",
-    "title": "Lessons In Electric Circuits (Volume I – DC, Volume II – AC)",
+    "title": "Lessons In Electric Circuits (bộ 6 tập: DC, AC, bán dẫn, số, tra cứu, thí nghiệm)",
     "author": "Tony R. Kuphaldt",
     "url": "https://www.ibiblio.org/kuphaldt/electricCircuits/",
     "type": "sach",
@@ -711,6 +711,76 @@
     "title": "System pro M compact – Technical catalogue, MCBs (2CSC400001D0201)",
     "author": "ABB",
     "url": "https://library.e.abb.com/public/50ee702e65c293a7c1256f6b0040619b/2CSC400001D0201.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "keyence-sensor-basics",
+    "title": "Sensor Basics: Introductory Guide to Sensors",
+    "author": "KEYENCE",
+    "url": "https://www.keyence.com/ss/products/sensor/sensorbasics/",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-photoelectric-sensor",
+    "title": "Photoelectric sensor",
+    "url": "https://en.wikipedia.org/wiki/Photoelectric_sensor",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "posital-incremental-interface",
+    "title": "Incremental Encoder Interface",
+    "author": "POSITAL",
+    "url": "https://www.posital.com/en/incremental-encoder-interface",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-rotary-encoder",
+    "title": "Rotary encoder",
+    "url": "https://en.wikipedia.org/wiki/Rotary_encoder",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-incremental-encoder",
+    "title": "Incremental encoder",
+    "url": "https://en.wikipedia.org/wiki/Incremental_encoder",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "inovance-h5u-guide",
+    "title": "H5U Series Programmable Logic Controller User Guide (A13)",
+    "author": "Inovance",
+    "url": "https://portal-file.inovance.com/owfile/ProdDoc/SC/19011517-SC/A13/19011517-SC_A13_H5U%20Series%20Programmable%20Logic%20Controller%20User%20Guide_EN_20251229.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "inovance-md200-guide",
+    "title": "MD200 Series AC Drive User Guide (C02)",
+    "author": "Inovance",
+    "url": "https://inovance.eu/fileadmin/downloads/Manuals/EN/MD200/MD200_User_Guide_EN_C02_19012113.PDF",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "nwtc-pneumatics",
+    "title": "Fluids 1: Fluid Power and Pneumatics (NWTC)",
+    "author": "Jessy Haid, Northeast Wisconsin Technical College",
+    "url": "https://eng.libretexts.org/Courses/Northeast_Wisconsin_Technical_College/Fluids_1%3A_Fluid_Power_and_Pneumatics_(NWTC)",
+    "type": "bai-giang",
+    "lang": "en",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "schmalz-vacuum-knowledge",
+    "title": "Vacuum knowledge – the vacuum system and its components",
+    "author": "Schmalz",
+    "url": "https://www.schmalz.com/en/vacuum-knowledge/the-vacuum-system-and-its-components/",
     "type": "manual",
     "lang": "en"
   }
