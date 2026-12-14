@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="sans-serif" font-size="13">
+<rect width="640" height="320" fill="#fff"/>
+<text x="60" y="22" text-anchor="middle" font-size="12">L1</text><line x1="60" y1="26" x2="60" y2="60" stroke="#333" stroke-width="2"/>
+<text x="100" y="22" text-anchor="middle" font-size="12">L2</text><line x1="100" y1="26" x2="100" y2="60" stroke="#333" stroke-width="2"/>
+<text x="140" y="22" text-anchor="middle" font-size="12">L3</text><line x1="140" y1="26" x2="140" y2="60" stroke="#333" stroke-width="2"/>
+<circle cx="60" cy="40" r="3"/>
+<circle cx="100" cy="46" r="3"/>
+<circle cx="140" cy="52" r="3"/>
+<path d="M60,40 H270 V60" stroke="#c4532d" stroke-width="1.5" fill="none"/>
+<path d="M100,46 H310 V60" stroke="#c4532d" stroke-width="1.5" fill="none"/>
+<path d="M140,52 H230 V60" stroke="#c4532d" stroke-width="1.5" fill="none"/>
+<path d="M60,60 V66 M60,90 V96 M60,90 L71,68" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M100,60 V66 M100,90 V96 M100,90 L111,68" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M140,60 V66 M140,90 V96 M140,90 L151,68" stroke="#333" stroke-width="2" fill="none"/>
+<rect x="48" y="56" width="110" height="44" fill="none" stroke="#1f62d0" stroke-dasharray="4 3"/><text x="44" y="82" text-anchor="end" font-size="12" fill="#1f62d0">-K1</text>
+<path d="M60,96 V112 H67 V122 H53 V132 H60 V150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M100,96 V112 H107 V122 H93 V132 H100 V150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M140,96 V112 H147 V122 H133 V132 H140 V150" stroke="#333" stroke-width="2" fill="none"/>
+<text x="44" y="126" text-anchor="end" font-size="12">-F2</text>
+<text x="71" y="160" font-size="10">U1</text><rect x="52" y="150" width="16" height="60" fill="#eef3fb" stroke="#333"/><text x="71" y="210" font-size="10">U2</text>
+<text x="111" y="160" font-size="10">V1</text><rect x="92" y="150" width="16" height="60" fill="#eef3fb" stroke="#333"/><text x="111" y="210" font-size="10">V2</text>
+<text x="151" y="160" font-size="10">W1</text><rect x="132" y="150" width="16" height="60" fill="#eef3fb" stroke="#333"/><text x="151" y="210" font-size="10">W2</text>
+<text x="100" y="292" text-anchor="middle" font-size="12">3 cuộn dây động cơ (6 đầu dây)</text>
+<path d="M60,210 V250 H230 V96" stroke="#333" stroke-width="1.5" fill="none"/>
+<path d="M100,210 V256 H270 V96" stroke="#333" stroke-width="1.5" fill="none"/>
+<path d="M140,210 V262 H310 V96" stroke="#333" stroke-width="1.5" fill="none"/>
+<path d="M230,60 V66 M230,90 V96 M230,90 L241,68" stroke="#c4532d" stroke-width="2" fill="none"/>
+<path d="M270,60 V66 M270,90 V96 M270,90 L281,68" stroke="#c4532d" stroke-width="2" fill="none"/>
+<path d="M310,60 V66 M310,90 V96 M310,90 L321,68" stroke="#c4532d" stroke-width="2" fill="none"/>
+<rect x="218" y="56" width="110" height="44" fill="none" stroke="#c4532d" stroke-dasharray="4 3"/><text x="334" y="82" font-size="12" fill="#c4532d">-K3 tam giác</text>
+<path d="M230,250 H380 V266" stroke="#333" stroke-width="1.5" fill="none"/><circle cx="230" cy="250" r="3"/>
+<path d="M380,266 V272 M380,296 V302 M380,296 L391,274" stroke="#1f62d0" stroke-width="2" fill="none"/>
+<path d="M270,256 H410 V266" stroke="#333" stroke-width="1.5" fill="none"/><circle cx="270" cy="256" r="3"/>
+<path d="M410,266 V272 M410,296 V302 M410,296 L421,274" stroke="#1f62d0" stroke-width="2" fill="none"/>
+<path d="M310,262 H440 V266" stroke="#333" stroke-width="1.5" fill="none"/><circle cx="310" cy="262" r="3"/>
+<path d="M440,266 V272 M440,296 V302 M440,296 L451,274" stroke="#1f62d0" stroke-width="2" fill="none"/>
+<path d="M380,302 H440" stroke="#333" stroke-width="2"/>
+<text x="456" y="292" font-size="12" fill="#1f62d0">-K2 sao (chụm)</text>
+<text x="530" y="24" text-anchor="middle" font-weight="bold">Trình tự</text>
+<text x="470" y="55" text-anchor="end" font-size="11">-K2 sao</text><line x1="478" y1="50" x2="630" y2="50" stroke="#ddd"/>
+<rect x="510" y="42" width="64" height="16" fill="#1f62d0" opacity="0.8"/>
+<text x="470" y="91" text-anchor="end" font-size="11">-K1 nguồn</text><line x1="478" y1="86" x2="630" y2="86" stroke="#ddd"/>
+<rect x="515" y="78" width="115" height="16" fill="#333" opacity="0.8"/>
+<text x="470" y="127" text-anchor="end" font-size="11">-K3 tam giác</text><line x1="478" y1="122" x2="630" y2="122" stroke="#ddd"/>
+<rect x="580" y="114" width="50" height="16" fill="#c4532d" opacity="0.8"/>
+<text x="530" y="168" text-anchor="middle" font-size="11">sao: thường 6–10 s</text><text x="582" y="170" text-anchor="middle" font-size="11"></text>
+<text x="550" y="186" text-anchor="middle" font-size="11">K2 mở, chờ khoảng 50 ms</text><text x="550" y="201" text-anchor="middle" font-size="11">rồi K3 mới đóng</text>
+</svg>

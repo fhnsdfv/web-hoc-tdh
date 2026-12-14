@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="sans-serif" font-size="13">
+<rect width="640" height="330" fill="#fff"/>
+<text x="130" y="18" text-anchor="middle" font-weight="bold">Động lực</text>
+<text x="50" y="36" text-anchor="middle" font-size="12">L1</text>
+<path d="M50,40 V90 M50,60 H150 V90" stroke="#333" stroke-width="2" fill="none"/><circle cx="50" cy="60" r="3"/>
+<path d="M50,90 V96 M50,124 V130 M50,124 L62,98" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150,90 V96 M150,124 V130 M150,124 L162,98" stroke="#c4532d" stroke-width="2" fill="none"/>
+<text x="80" y="36" text-anchor="middle" font-size="12">L2</text>
+<path d="M80,40 V90 M80,66 H180 V90" stroke="#333" stroke-width="2" fill="none"/><circle cx="80" cy="66" r="3"/>
+<path d="M80,90 V96 M80,124 V130 M80,124 L92,98" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M180,90 V96 M180,124 V130 M180,124 L192,98" stroke="#c4532d" stroke-width="2" fill="none"/>
+<text x="110" y="36" text-anchor="middle" font-size="12">L3</text>
+<path d="M110,40 V90 M110,72 H210 V90" stroke="#333" stroke-width="2" fill="none"/><circle cx="110" cy="72" r="3"/>
+<path d="M110,90 V96 M110,124 V130 M110,124 L122,98" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M210,90 V96 M210,124 V130 M210,124 L222,98" stroke="#c4532d" stroke-width="2" fill="none"/>
+<rect x="40" y="86" width="84" height="48" fill="none" stroke="#1f62d0" stroke-dasharray="4 3"/><text x="36" y="114" text-anchor="end" font-size="12" fill="#1f62d0">-K1</text>
+<rect x="140" y="86" width="84" height="48" fill="none" stroke="#c4532d" stroke-dasharray="4 3"/><text x="228" y="114" font-size="12" fill="#c4532d">-K2</text>
+<line x1="50" y1="130" x2="50" y2="225" stroke="#333" stroke-width="2"/>
+<line x1="80" y1="130" x2="80" y2="225" stroke="#333" stroke-width="2"/>
+<line x1="110" y1="130" x2="110" y2="225" stroke="#333" stroke-width="2"/>
+<path d="M210,130 V165 H50" stroke="#c4532d" stroke-width="2" fill="none"/><circle cx="50" cy="165" r="3" fill="#c4532d"/>
+<path d="M180,130 V180 H80" stroke="#c4532d" stroke-width="2" fill="none"/><circle cx="80" cy="180" r="3" fill="#c4532d"/>
+<path d="M150,130 V195 H110" stroke="#c4532d" stroke-width="2" fill="none"/><circle cx="110" cy="195" r="3" fill="#c4532d"/>
+<text x="230" y="170" font-size="11" fill="#c4532d">L3 → T1</text><text x="230" y="185" font-size="11" fill="#c4532d">L2 → T2</text><text x="230" y="200" font-size="11" fill="#c4532d">L1 → T3</text>
+<path d="M50,225 L66,262 M110,225 L94,262 M80,225 V258" stroke="#333" stroke-width="2" fill="none"/>
+<text x="50" y="240" text-anchor="end" font-size="11">T1</text><text x="122" y="240" font-size="11">T3</text>
+<circle cx="80" cy="284" r="26" fill="#fff" stroke="#333" stroke-width="2"/><text x="80" y="289" text-anchor="middle" font-weight="bold">M 3~</text>
+<text x="300" y="18" text-anchor="start" font-weight="bold">Điều khiển</text>
+<line x1="300" y1="40" x2="625" y2="40" stroke="#c4532d" stroke-width="2"/><text x="300" y="34" fill="#c4532d" font-size="12">+24V</text>
+<line x1="300" y1="312" x2="625" y2="312" stroke="#333" stroke-width="2"/><text x="300" y="326" font-size="12">0V</text>
+<path d="M340,40 V48 H353 M340,74 V80 M340,74 L355,45" stroke="#333" stroke-width="2" fill="none"/>
+<text x="360" y="66" font-size="11">-F2 95-96</text>
+<path d="M340,80 V88 H353 M340,114 V120 M340,114 L355,85" stroke="#333" stroke-width="2" fill="none"/>
+<text x="360" y="106" font-size="11">-S1 Stop</text>
+<path d="M340,120 V130 H585" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M385,130 V145 M445,130 V145 M385,185 V195 M445,185 V195 M385,195 H445 M415,195 V205" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M385,145 V151 M385,179 V185 M385,179 L397,153" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M445,145 V151 M445,179 V185 M445,179 L457,153" stroke="#1f62d0" stroke-width="2" fill="none"/>
+<text x="379" y="170" text-anchor="end" font-size="10">-S2 Thuận</text><text x="440" y="141" font-size="10" fill="#1f62d0" text-anchor="end">-K1 13-14</text>
+<path d="M415,205 V213 H428 M415,239 V245 M415,239 L430,210" stroke="#333" stroke-width="2" fill="none"/>
+<text x="435" y="228" font-size="10">-K2 21-22</text>
+<rect x="399" y="255" width="32" height="34" fill="#eef3fb" stroke="#1f62d0" stroke-width="2"/><text x="415" y="276" text-anchor="middle" font-size="12" font-weight="bold">-K1</text><line x1="415" y1="245" x2="415" y2="255" stroke="#333" stroke-width="2"/><line x1="415" y1="289" x2="415" y2="312" stroke="#333" stroke-width="2"/>
+<path d="M525,130 V145 M585,130 V145 M525,185 V195 M585,185 V195 M525,195 H585 M555,195 V205" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M525,145 V151 M525,179 V185 M525,179 L537,153" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M585,145 V151 M585,179 V185 M585,179 L597,153" stroke="#c4532d" stroke-width="2" fill="none"/>
+<text x="519" y="170" text-anchor="end" font-size="10">-S3 Ngược</text><text x="580" y="141" font-size="10" fill="#c4532d" text-anchor="end">-K2 13-14</text>
+<path d="M555,205 V213 H568 M555,239 V245 M555,239 L570,210" stroke="#333" stroke-width="2" fill="none"/>
+<text x="575" y="228" font-size="10">-K1 21-22</text>
+<rect x="539" y="255" width="32" height="34" fill="#eef3fb" stroke="#c4532d" stroke-width="2"/><text x="555" y="276" text-anchor="middle" font-size="12" font-weight="bold">-K2</text><line x1="555" y1="245" x2="555" y2="255" stroke="#333" stroke-width="2"/><line x1="555" y1="289" x2="555" y2="312" stroke="#333" stroke-width="2"/>
+<text x="485" y="250" text-anchor="middle" font-size="10">khóa chéo</text>
+</svg>
