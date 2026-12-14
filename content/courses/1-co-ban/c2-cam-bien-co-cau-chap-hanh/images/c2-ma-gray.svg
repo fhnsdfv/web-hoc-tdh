@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 275" font-family="sans-serif" font-size="13">
+<rect width="640" height="275" fill="#fff"/>
+<text x="160" y="18" text-anchor="middle" font-weight="bold">Nhị phân</text>
+<path d="M160.0,50.0 A90,90 0 0 1 223.6,76.4 L209.5,90.5 A70,70 0 0 0 160.0,70.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M160.0,70.0 A70,70 0 0 1 209.5,90.5 L195.4,104.6 A50,50 0 0 0 160.0,90.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M160.0,90.0 A50,50 0 0 1 195.4,104.6 L181.2,118.8 A30,30 0 0 0 160.0,110.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<text x="200" y="48" text-anchor="middle" font-size="11">0</text>
+<path d="M223.6,76.4 A90,90 0 0 1 250.0,140.0 L230.0,140.0 A70,70 0 0 0 209.5,90.5 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M209.5,90.5 A70,70 0 0 1 230.0,140.0 L210.0,140.0 A50,50 0 0 0 195.4,104.6 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M195.4,104.6 A50,50 0 0 1 210.0,140.0 L190.0,140.0 A30,30 0 0 0 181.2,118.8 Z" fill="#1f62d0" stroke="#fff"/>
+<text x="256" y="104" text-anchor="middle" font-size="11">1</text>
+<path d="M250.0,140.0 A90,90 0 0 1 223.6,203.6 L209.5,189.5 A70,70 0 0 0 230.0,140.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M230.0,140.0 A70,70 0 0 1 209.5,189.5 L195.4,175.4 A50,50 0 0 0 210.0,140.0 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M210.0,140.0 A50,50 0 0 1 195.4,175.4 L181.2,161.2 A30,30 0 0 0 190.0,140.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<text x="256" y="184" text-anchor="middle" font-size="11">2</text>
+<path d="M223.6,203.6 A90,90 0 0 1 160.0,230.0 L160.0,210.0 A70,70 0 0 0 209.5,189.5 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M209.5,189.5 A70,70 0 0 1 160.0,210.0 L160.0,190.0 A50,50 0 0 0 195.4,175.4 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M195.4,175.4 A50,50 0 0 1 160.0,190.0 L160.0,170.0 A30,30 0 0 0 181.2,161.2 Z" fill="#1f62d0" stroke="#fff"/>
+<text x="200" y="240" text-anchor="middle" font-size="11">3</text>
+<path d="M160.0,230.0 A90,90 0 0 1 96.4,203.6 L110.5,189.5 A70,70 0 0 0 160.0,210.0 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M160.0,210.0 A70,70 0 0 1 110.5,189.5 L124.6,175.4 A50,50 0 0 0 160.0,190.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M160.0,190.0 A50,50 0 0 1 124.6,175.4 L138.8,161.2 A30,30 0 0 0 160.0,170.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<text x="120" y="240" text-anchor="middle" font-size="11">4</text>
+<path d="M96.4,203.6 A90,90 0 0 1 70.0,140.0 L90.0,140.0 A70,70 0 0 0 110.5,189.5 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M110.5,189.5 A70,70 0 0 1 90.0,140.0 L110.0,140.0 A50,50 0 0 0 124.6,175.4 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M124.6,175.4 A50,50 0 0 1 110.0,140.0 L130.0,140.0 A30,30 0 0 0 138.8,161.2 Z" fill="#1f62d0" stroke="#fff"/>
+<text x="64" y="184" text-anchor="middle" font-size="11">5</text>
+<path d="M70.0,140.0 A90,90 0 0 1 96.4,76.4 L110.5,90.5 A70,70 0 0 0 90.0,140.0 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M90.0,140.0 A70,70 0 0 1 110.5,90.5 L124.6,104.6 A50,50 0 0 0 110.0,140.0 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M110.0,140.0 A50,50 0 0 1 124.6,104.6 L138.8,118.8 A30,30 0 0 0 130.0,140.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<text x="64" y="104" text-anchor="middle" font-size="11">6</text>
+<path d="M96.4,76.4 A90,90 0 0 1 160.0,50.0 L160.0,70.0 A70,70 0 0 0 110.5,90.5 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M110.5,90.5 A70,70 0 0 1 160.0,70.0 L160.0,90.0 A50,50 0 0 0 124.6,104.6 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M124.6,104.6 A50,50 0 0 1 160.0,90.0 L160.0,110.0 A30,30 0 0 0 138.8,118.8 Z" fill="#1f62d0" stroke="#fff"/>
+<text x="120" y="48" text-anchor="middle" font-size="11">7</text>
+<text x="480" y="18" text-anchor="middle" font-weight="bold">Mã Gray</text>
+<path d="M480.0,50.0 A90,90 0 0 1 543.6,76.4 L529.5,90.5 A70,70 0 0 0 480.0,70.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M480.0,70.0 A70,70 0 0 1 529.5,90.5 L515.4,104.6 A50,50 0 0 0 480.0,90.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M480.0,90.0 A50,50 0 0 1 515.4,104.6 L501.2,118.8 A30,30 0 0 0 480.0,110.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<text x="520" y="48" text-anchor="middle" font-size="11">0</text>
+<path d="M543.6,76.4 A90,90 0 0 1 570.0,140.0 L550.0,140.0 A70,70 0 0 0 529.5,90.5 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M529.5,90.5 A70,70 0 0 1 550.0,140.0 L530.0,140.0 A50,50 0 0 0 515.4,104.6 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M515.4,104.6 A50,50 0 0 1 530.0,140.0 L510.0,140.0 A30,30 0 0 0 501.2,118.8 Z" fill="#1f62d0" stroke="#fff"/>
+<text x="576" y="104" text-anchor="middle" font-size="11">1</text>
+<path d="M570.0,140.0 A90,90 0 0 1 543.6,203.6 L529.5,189.5 A70,70 0 0 0 550.0,140.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M550.0,140.0 A70,70 0 0 1 529.5,189.5 L515.4,175.4 A50,50 0 0 0 530.0,140.0 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M530.0,140.0 A50,50 0 0 1 515.4,175.4 L501.2,161.2 A30,30 0 0 0 510.0,140.0 Z" fill="#1f62d0" stroke="#fff"/>
+<text x="576" y="184" text-anchor="middle" font-size="11">2</text>
+<path d="M543.6,203.6 A90,90 0 0 1 480.0,230.0 L480.0,210.0 A70,70 0 0 0 529.5,189.5 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M529.5,189.5 A70,70 0 0 1 480.0,210.0 L480.0,190.0 A50,50 0 0 0 515.4,175.4 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M515.4,175.4 A50,50 0 0 1 480.0,190.0 L480.0,170.0 A30,30 0 0 0 501.2,161.2 Z" fill="#f4f4f4" stroke="#fff"/>
+<text x="520" y="240" text-anchor="middle" font-size="11">3</text>
+<path d="M480.0,230.0 A90,90 0 0 1 416.4,203.6 L430.5,189.5 A70,70 0 0 0 480.0,210.0 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M480.0,210.0 A70,70 0 0 1 430.5,189.5 L444.6,175.4 A50,50 0 0 0 480.0,190.0 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M480.0,190.0 A50,50 0 0 1 444.6,175.4 L458.8,161.2 A30,30 0 0 0 480.0,170.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<text x="440" y="240" text-anchor="middle" font-size="11">4</text>
+<path d="M416.4,203.6 A90,90 0 0 1 390.0,140.0 L410.0,140.0 A70,70 0 0 0 430.5,189.5 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M430.5,189.5 A70,70 0 0 1 410.0,140.0 L430.0,140.0 A50,50 0 0 0 444.6,175.4 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M444.6,175.4 A50,50 0 0 1 430.0,140.0 L450.0,140.0 A30,30 0 0 0 458.8,161.2 Z" fill="#1f62d0" stroke="#fff"/>
+<text x="384" y="184" text-anchor="middle" font-size="11">5</text>
+<path d="M390.0,140.0 A90,90 0 0 1 416.4,76.4 L430.5,90.5 A70,70 0 0 0 410.0,140.0 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M410.0,140.0 A70,70 0 0 1 430.5,90.5 L444.6,104.6 A50,50 0 0 0 430.0,140.0 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M430.0,140.0 A50,50 0 0 1 444.6,104.6 L458.8,118.8 A30,30 0 0 0 450.0,140.0 Z" fill="#1f62d0" stroke="#fff"/>
+<text x="384" y="104" text-anchor="middle" font-size="11">6</text>
+<path d="M416.4,76.4 A90,90 0 0 1 480.0,50.0 L480.0,70.0 A70,70 0 0 0 430.5,90.5 Z" fill="#1f62d0" stroke="#fff"/>
+<path d="M430.5,90.5 A70,70 0 0 1 480.0,70.0 L480.0,90.0 A50,50 0 0 0 444.6,104.6 Z" fill="#f4f4f4" stroke="#fff"/>
+<path d="M444.6,104.6 A50,50 0 0 1 480.0,90.0 L480.0,110.0 A30,30 0 0 0 458.8,118.8 Z" fill="#f4f4f4" stroke="#fff"/>
+<text x="440" y="48" text-anchor="middle" font-size="11">7</text>
+<text x="160" y="266" text-anchor="middle" font-size="12">3 → 4: đổi cả 3 bit</text><text x="480" y="266" text-anchor="middle" font-size="12">mỗi bước chỉ đổi 1 bit</text>
+<text x="320" y="140" text-anchor="middle" font-size="11">vòng ngoài = bit cao</text>
+</svg>
