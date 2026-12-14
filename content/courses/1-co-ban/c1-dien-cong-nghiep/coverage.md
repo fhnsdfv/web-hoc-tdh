@@ -31,8 +31,8 @@ Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi l
 | Contactor: tiếp điểm chính, tiếp điểm phụ, cuộn hút; loại sử dụng AC-1, AC-3, AC-15, DC-13; tiếp điểm gương | S3, S13, S1, S4 | `02-khi-cu-dong-cat-va-bao-ve/02-contactor` |
 | Rơ-le nhiệt: dòng chỉnh định, cấp ngắt, mất pha, tiếp điểm 95-96, 97-98; chọn theo dòng động cơ | S5, S15, S4 | `02-khi-cu-dong-cat-va-bao-ve/03-ro-le-nhiet-va-bao-ve-dong-co` |
 | Rơ-le điều khiển, tiếp điểm dẫn hướng cưỡng bức; rơ-le thời gian; màu nút nhấn và đèn báo | S13, S1, S3, S8 | `02-khi-cu-dong-cat-va-bao-ve/04-ro-le-trung-gian-ro-le-thoi-gian-va-nut-nhan` |
-| Ký hiệu IEC 60617; mã tham chiếu IEC 81346; ký hiệu đầu nối thiết bị | S11, S12, S3, S5 | `03-doc-ban-ve-dien/01-ky-hieu-va-ma-thiet-bi` |
-| Mạch động lực và mạch điều khiển; đánh số dây, tham chiếu chéo; sơ đồ thang | S1, S11, S4 | `03-doc-ban-ve-dien/02-mach-dong-luc-va-mach-dieu-khien` |
+| Ký hiệu IEC 60617; mã tham chiếu IEC 81346; ký hiệu đầu nối thiết bị | S11, S12, S3, S5, S1 | `03-doc-ban-ve-dien/01-ky-hieu-va-ma-thiet-bi` |
+| Mạch động lực và mạch điều khiển; đánh số dây, tham chiếu chéo; sơ đồ thang | S1, S11, S4, S3 | `03-doc-ban-ve-dien/02-mach-dong-luc-va-mach-dieu-khien` |
 | Khởi động trực tiếp; mạch khởi động – dừng có tự giữ | S1, S4, S5 | `04-mach-dieu-khien-bang-ro-le/01-mach-khoi-dong-dung-co-tu-giu` |
 | Khóa chéo điện và cơ; đảo chiều động cơ; thời gian chuyển | S3, S1 | `04-mach-dieu-khien-bang-ro-le/02-khoa-cheo-va-dao-chieu-dong-co` |
 | Khởi động sao – tam giác: dòng, mômen, trình tự, chọn contactor | S4, S3 | `04-mach-dieu-khien-bang-ro-le/03-khoi-dong-sao-tam-giac` |

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" font-family="sans-serif" font-size="13">
+  <rect width="640" height="290" fill="#fff"/>
+  <line x1="40" y1="30" x2="40" y2="270" stroke="#c4532d" stroke-width="3"/><text x="40" y="22" text-anchor="middle" fill="#c4532d">+24V</text>
+  <line x1="600" y1="30" x2="600" y2="270" stroke="#333" stroke-width="3"/><text x="600" y="22" text-anchor="middle">0V</text>
+  <text x="18" y="84" font-size="12" fill="#1f62d0">1</text><text x="18" y="214" font-size="12" fill="#1f62d0">2</text>
+  <g stroke="#333" stroke-width="2" fill="none">
+    <path d="M40,80 H100 M100,80 V70 H122 M100,84 L124,66 M122,80 H200"/>
+    <path d="M200,80 H230 M260,80 H340 M230,80 L254,64 M200,80 V140 H230 M260,140 H340 V80 M230,140 L254,124"/>
+    <path d="M340,80 H430 M470,80 H600"/><rect x="430" y="66" width="40" height="28"/>
+    <path d="M40,210 H230 M260,210 H430 M230,210 L254,194 M470,210 H600"/><circle cx="450" cy="210" r="16"/><path d="M439,199 L461,221 M461,199 L439,221"/>
+  </g>
+  <text x="111" y="58" text-anchor="middle" font-size="12">-S1 Stop</text><text x="111" y="104" text-anchor="middle" font-size="12">11-12</text>
+  <text x="242" y="58" text-anchor="middle" font-size="12">-S2 Start</text><text x="242" y="104" text-anchor="middle" font-size="12">13-14</text>
+  <text x="242" y="162" text-anchor="middle" font-size="12">-K1 13-14 (tự giữ)</text>
+  <text x="450" y="58" text-anchor="middle" font-size="12" font-weight="bold">-K1</text><text x="420" y="104" font-size="12">A1</text><text x="472" y="104" font-size="12">A2</text>
+  <text x="242" y="188" text-anchor="middle" font-size="12">-K1 43-44</text>
+  <text x="450" y="242" text-anchor="middle" font-size="12">-P1 đèn chạy (xanh lá)</text>
+  <g font-size="11" fill="#1f62d0"><text x="70" y="74">1</text><text x="168" y="74">2</text><text x="380" y="74">3</text><text x="530" y="74">0</text><text x="140" y="204">1</text><text x="350" y="204">4</text></g>
+  <rect x="420" y="112" width="110" height="46" fill="#eef3fb" stroke="#1f62d0"/>
+  <text x="475" y="128" text-anchor="middle" font-size="11">tiếp điểm của -K1:</text>
+  <text x="475" y="142" text-anchor="middle" font-size="11">13-14 → nhánh 1</text>
+  <text x="475" y="155" text-anchor="middle" font-size="11">43-44 → nhánh 2</text>
+  <text x="320" y="284" text-anchor="middle" font-size="12">số xanh nhỏ: số dây; cùng số = cùng điện thế</text>
+</svg>

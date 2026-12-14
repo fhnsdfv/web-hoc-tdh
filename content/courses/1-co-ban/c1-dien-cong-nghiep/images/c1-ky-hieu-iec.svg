@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="sans-serif" font-size="13">
+  <rect width="640" height="260" fill="#fff"/>
+  <g stroke="#333" stroke-width="2" fill="none">
+    <!-- NO contact -->
+    <path d="M60,25 V55 M60,95 V120 M60,95 L74,52"/>
+    <!-- NC contact -->
+    <path d="M160,25 V55 H174 M160,95 V120 M160,95 L176,50"/>
+    <!-- push button NO -->
+    <path d="M260,25 V55 M260,95 V120 M260,95 L274,52 M266,74 H238 M238,66 V82"/>
+    <!-- push button NC -->
+    <path d="M360,25 V55 H374 M360,95 V120 M360,95 L376,50 M367,72 H338 M338,64 V80"/>
+    <!-- coil -->
+    <path d="M460,25 V55 M460,95 V120"/><rect x="445" y="55" width="30" height="40"/>
+    <!-- lamp -->
+    <path d="M560,25 V55 M560,95 V120"/><circle cx="560" cy="75" r="20"/><path d="M546,61 L574,89 M574,61 L546,89"/>
+    <!-- fuse -->
+    <path d="M60,150 V245"/><rect x="50" y="172" width="20" height="50"/>
+    <!-- thermal overload heater -->
+    <path d="M160,150 V175 H175 V195 H145 V215 H160 V245"/><rect x="138" y="168" width="44" height="54" stroke-dasharray="4 3"/>
+    <!-- circuit breaker -->
+    <path d="M260,150 V178 M260,218 V245 M260,218 L276,182 M270,170 L282,182 M282,170 L270,182"/>
+    <!-- motor -->
+    <path d="M360,150 V170 M360,230 V245"/><circle cx="360" cy="200" r="30"/>
+    <!-- transformer -->
+    <path d="M460,150 V168 M460,228 V245"/><circle cx="460" cy="186" r="18"/><circle cx="460" cy="210" r="18"/>
+  </g>
+  <text x="360" y="205" text-anchor="middle" font-weight="bold">M</text>
+  <g font-size="12" text-anchor="middle">
+    <text x="60" y="138">thường mở</text><text x="160" y="138">thường đóng</text><text x="260" y="138">nút nhấn mở</text><text x="360" y="138">nút nhấn đóng</text><text x="460" y="138">cuộn hút</text><text x="560" y="138">đèn báo</text>
+    <text x="60" y="258">cầu chì</text><text x="160" y="258">rơ-le nhiệt</text><text x="260" y="258">CB</text><text x="360" y="258">động cơ</text><text x="460" y="258">máy biến áp</text>
+  </g>
+  <text x="560" y="190" text-anchor="middle" font-size="12">vẽ minh họa;</text><text x="560" y="206" text-anchor="middle" font-size="12">tra IEC 60617 hoặc</text><text x="560" y="222" text-anchor="middle" font-size="12">thư viện phần mềm</text>
+</svg>
