@@ -395,5 +395,11 @@
   { "id": "data-record", "vi": "Bộ dữ liệu recipe", "en": "Data record", "zh": "配方数据记录", "pinyin": "pèifāng shùjù jìlù" },
   { "id": "scada", "vi": "Hệ SCADA", "en": "SCADA", "zh": "数据采集与监控系统", "pinyin": "shùjù cǎijí yǔ jiānkòng xìtǒng" },
   { "id": "historian", "vi": "Lưu trữ lịch sử (historian)", "en": "Historian", "zh": "历史数据库", "pinyin": "lìshǐ shùjùkù" },
-  { "id": "rtu-device", "vi": "Thiết bị đầu cuối từ xa (RTU)", "en": "Remote terminal unit (RTU)", "zh": "远程终端单元", "pinyin": "yuǎnchéng zhōngduān dānyuán" }
+  { "id": "rtu-device", "vi": "Thiết bị đầu cuối từ xa (RTU)", "en": "Remote terminal unit (RTU)", "zh": "远程终端单元", "pinyin": "yuǎnchéng zhōngduān dānyuán" },
+  { "id": "ptp-motion", "vi": "Chuyển động điểm – điểm (khớp)", "en": "Point-to-point (joint) motion", "zh": "关节运动", "pinyin": "guānjié yùndòng" },
+  { "id": "linear-motion", "vi": "Chuyển động thẳng", "en": "Linear motion", "zh": "直线运动", "pinyin": "zhíxiàn yùndòng" },
+  { "id": "circular-motion", "vi": "Chuyển động tròn", "en": "Circular motion", "zh": "圆弧运动", "pinyin": "yuánhú yùndòng" },
+  { "id": "fly-by-point", "vi": "Điểm bay (zone)", "en": "Fly-by point", "zh": "过渡点", "pinyin": "guòdùdiǎn" },
+  { "id": "motors-on", "vi": "Bật động cơ robot (motors on)", "en": "Motors on", "zh": "伺服上电", "pinyin": "cìfú shàngdiàn" },
+  { "id": "program-number", "vi": "Số chương trình", "en": "Program number", "zh": "程序号", "pinyin": "chéngxùhào" }
 ]

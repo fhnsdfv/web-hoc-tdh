@@ -2,7 +2,7 @@
   "code": "t4",
   "title": "Lập trình robot công nghiệp",
   "level": 2,
-  "status": "chua-lam",
+  "status": "cho-duyet",
   "overview": "Cách robot được dạy điểm và lập trình để làm việc trong một cell sản xuất.",
   "objectives": [
     "Bậc tự do",
@@ -21,5 +21,45 @@
   ],
   "prerequisites": [
     "c4"
+  ],
+  "hours": 12,
+  "sources": [
+    "craig-intro-robotics",
+    "lynch-park-modern-robotics",
+    "abb-rapid-reference",
+    "ur-script-manual",
+    "abb-s4cplus-spec",
+    "robodk-general",
+    "iso-9283",
+    "bonev-repeatability",
+    "wiki-robot-calibration",
+    "wiki-industrial-robot",
+    "wiki-teach-pendant",
+    "controlcom-robot-plc-handshake",
+    "ur-what-is-singularity",
+    "robodk-robomath",
+    "abb-irb120-product-manual"
+  ],
+  "chapters": [
+    {
+      "dir": "01-co-so",
+      "title": "Bậc tự do, độ chính xác và độ lặp lại"
+    },
+    {
+      "dir": "02-he-toa-do",
+      "title": "Hệ tọa độ và TCP"
+    },
+    {
+      "dir": "03-chuyen-dong",
+      "title": "Kiểu chuyển động"
+    },
+    {
+      "dir": "04-tay-day-va-chuong-trinh",
+      "title": "Tay dạy và chương trình robot"
+    },
+    {
+      "dir": "05-robot-va-plc",
+      "title": "Robot và PLC trong cell"
+    }
   ]
 }

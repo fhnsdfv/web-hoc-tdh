@@ -1194,5 +1194,20 @@
     "url": "https://maplesystems.com/?p=4056",
     "type": "manual",
     "lang": "en"
+  },
+  {
+    "id": "controlcom-robot-plc-handshake",
+    "title": "Robot-To-PLC Handshaking",
+    "author": "control.com",
+    "url": "https://control.com/technical-articles/robot-to-plc-handshaking/",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-teach-pendant",
+    "title": "Teach pendant",
+    "url": "https://en.wikipedia.org/wiki/Teach_pendant",
+    "type": "bai-viet",
+    "lang": "en"
   }
 ]
