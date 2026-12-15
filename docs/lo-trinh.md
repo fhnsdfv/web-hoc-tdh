@@ -8,7 +8,7 @@ Web được làm **từng phần một**. Mỗi phần có một nhánh và m�
 |---|---|---|---|
 | 0 | Khởi tạo repo: README, `docs/`, `templates/`, `CLAUDE.md`, CI, script kiểm tra nội dung | Repo đúng bố cục, CI chạy được | Chờ merge |
 | 1 | Khung toàn bộ web: trang Lộ trình, Khóa học, Bài học, Tìm kiếm, lưu tiến độ; khung 16 khóa (giới thiệu, mục tiêu, kết quả; chưa có chương và bài) | Web chạy được với đủ 16 khóa, có test | Chờ merge |
-| 2 trở đi | Nội dung theo thứ tự anh chỉ định. Mỗi khóa đi qua: đề cương (chương, tên bài, `coverage.md`) → viết từng bài | Mỗi phần một PR | Đang làm (Phần 2: N3, Phần 3: N1, Phần 5: C1, Phần 6: C2, Phần 7: C3) |
+| 2 trở đi | Nội dung theo thứ tự anh chỉ định. Mỗi khóa đi qua: đề cương (chương, tên bài, `coverage.md`) → viết từng bài | Mỗi phần một PR | Đang làm (Phần 2: N3, Phần 3: N1, Phần 5: C1, Phần 6: C2, Phần 7: C3, Phần 8: C4) |
 | 4 | Web một file `web-hoc-tdh.html`: tải repo về, nhấp đúp là mở; khóa, bài chưa có nội dung không bấm vào được | Mở được bằng `file://`, có test | Chờ anh duyệt |
 | Cuối | Bật PWA và deploy | Web app cài được lên điện thoại | Chưa làm |
 
@@ -22,6 +22,7 @@ Ghi lại theo thứ tự anh chỉ định, ví dụ: `Phần 2 – Đề cươ
 | 5 | C1 Điện công nghiệp cơ bản: đề cương (5 chương, 15 bài, `coverage.md`), viết đủ 15 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
 | 6 | C2 Cảm biến và cơ cấu chấp hành: đề cương (5 chương, 15 bài, `coverage.md`), viết đủ 15 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
 | 7 | C3 PLC cơ bản: đề cương (5 chương, 10 bài, `coverage.md`), viết đủ 10 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
+| 8 | C4 Nhập môn robot công nghiệp: đề cương (4 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 4 chương, tổng kết khóa | Chờ anh duyệt |
 
 ## Quy trình mỗi phần
 1. Tạo nhánh `phan-<số>/<mô-tả>` từ `main` mới nhất.
