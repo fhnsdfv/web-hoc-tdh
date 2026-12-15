@@ -2,7 +2,7 @@
   "code": "t1",
   "title": "Lập trình PLC trung cấp",
   "level": 2,
-  "status": "chua-lam",
+  "status": "dang-viet",
   "overview": "Chuyển từ viết ladder rời rạc sang lập trình máy có cấu trúc, dễ bảo trì.",
   "objectives": [
     "Các ngôn ngữ IEC 61131-3: LD, FBD, ST, SFC",
@@ -21,5 +21,46 @@
   "prerequisites": [
     "c2",
     "c3"
+  ],
+  "hours": 14,
+  "sources": [
+    "kuphaldt-lia",
+    "wiki-iec-61131-3",
+    "codesys-pou-help",
+    "codesys-sfc-help",
+    "omron-w501-nj-nx-software",
+    "inovance-h5u-guide",
+    "omron-w479-cp1e-hardware",
+    "omron-w483-cp1e-instructions",
+    "plcopen-coding-guidelines",
+    "isa-tr88-00-02",
+    "vlabs-alarm-annunciator",
+    "wiki-sfc",
+    "wiki-structured-text",
+    "wiki-function-block-diagram",
+    "wiki-finite-state-machine",
+    "wiki-alarm-management"
+  ],
+  "chapters": [
+    {
+      "dir": "01-ngon-ngu-iec-61131-3",
+      "title": "Tiêu chuẩn IEC 61131-3 và các ngôn ngữ"
+    },
+    {
+      "dir": "02-lap-trinh-tuan-tu",
+      "title": "Lập trình tuần tự"
+    },
+    {
+      "dir": "03-khoi-ham",
+      "title": "Function và function block"
+    },
+    {
+      "dir": "04-analog-va-alarm",
+      "title": "Tín hiệu analog và alarm"
+    },
+    {
+      "dir": "05-cau-truc-chuong-trinh-may",
+      "title": "Quy trình làm máy và cấu trúc chương trình"
+    }
   ]
 }

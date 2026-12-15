@@ -976,5 +976,79 @@
     "url": "https://en.wikipedia.org/wiki/Blob_detection",
     "type": "bai-viet",
     "lang": "en"
+  },
+  {
+    "id": "wiki-iec-61131-3",
+    "title": "IEC 61131-3",
+    "url": "https://en.wikipedia.org/wiki/IEC_61131-3",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-sfc",
+    "title": "Sequential function chart",
+    "url": "https://en.wikipedia.org/wiki/Sequential_function_chart",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-structured-text",
+    "title": "Structured text",
+    "url": "https://en.wikipedia.org/wiki/Structured_text",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-function-block-diagram",
+    "title": "Function block diagram",
+    "url": "https://en.wikipedia.org/wiki/Function_block_diagram",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-finite-state-machine",
+    "title": "Finite-state machine",
+    "url": "https://en.wikipedia.org/wiki/Finite-state_machine",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-alarm-management",
+    "title": "Alarm management",
+    "url": "https://en.wikipedia.org/wiki/Alarm_management",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "codesys-pou-help",
+    "title": "CODESYS Online Help – Object: POU, Program, Function, Function Block",
+    "author": "CODESYS GmbH",
+    "url": "https://content.helpme-codesys.com/en/CODESYS%20Development%20System/_cds_f_obj_pou.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "codesys-sfc-help",
+    "title": "CODESYS Online Help – Programming in SFC; Qualifiers for Actions in SFC",
+    "author": "CODESYS GmbH",
+    "url": "https://content.helpme-codesys.com/en/CODESYS%20SFC/_cds_programming_in_sfc.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "omron-w501-nj-nx-software",
+    "title": "NJ/NX-series CPU Unit Software User's Manual (W501)",
+    "author": "OMRON",
+    "url": "https://files.omron.eu/downloads/latest/manual/en/w501_nj_nx-series_cpu_unit_software_users_manual_en.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "vlabs-alarm-annunciator",
+    "title": "Design an alarm annunciator (Virtual Labs – PLC, COEP)",
+    "author": "Virtual Labs, COEP Technological University",
+    "url": "https://plccom-coep.vlabs.ac.in/exp/alarm-annunciator/theory.html",
+    "type": "bai-giang",
+    "lang": "en"
   }
 ]
