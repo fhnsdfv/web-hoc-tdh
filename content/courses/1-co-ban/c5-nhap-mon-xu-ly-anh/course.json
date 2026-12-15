@@ -27,7 +27,8 @@
     "wiki-image-resolution",
     "emva-1288",
     "wiki-grayscale",
-    "wiki-field-of-view"
+    "wiki-field-of-view",
+    "wiki-angle-of-view"
   ],
   "chapters": [
     {

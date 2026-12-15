@@ -52,6 +52,6 @@ Ví dụ: FOV ngang 100 mm, camera 2448 pixel ngang → 100 / 2448 ≈ 0,041 mm/
 Ở khóa T5 sẽ học cách chọn camera, ống kính chi tiết theo yêu cầu đo.
 
 ## Lưu ý theo hãng
-- Datasheet camera ghi số pixel ngang × dọc và kích thước pixel trên cảm biến; datasheet ống kính ghi tiêu cự, khoảng cách làm việc tối thiểu. Hãng vision thường có công cụ tính FOV theo tiêu cự và khoảng cách.
+- Datasheet camera ghi số pixel ngang × dọc và kích thước pixel trên cảm biến; datasheet ống kính ghi tiêu cự, khoảng cách làm việc tối thiểu.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

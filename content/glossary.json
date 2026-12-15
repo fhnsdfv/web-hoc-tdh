@@ -317,5 +317,9 @@
   { "id": "visual-inspection", "vi": "Kiểm tra bằng hình ảnh", "en": "Visual inspection", "zh": "视觉检测", "pinyin": "shìjué jiǎncè" },
   { "id": "robot-guidance", "vi": "Dẫn hướng robot", "en": "Robot guidance", "zh": "机器人引导", "pinyin": "jīqìrén yǐndǎo" },
   { "id": "smart-camera", "vi": "Camera thông minh", "en": "Smart camera", "zh": "智能相机", "pinyin": "zhìnéng xiàngjī" },
-  { "id": "frame-grabber", "vi": "Card thu ảnh", "en": "Frame grabber", "zh": "图像采集卡", "pinyin": "túxiàng cǎijíkǎ" }
+  { "id": "frame-grabber", "vi": "Card thu ảnh", "en": "Frame grabber", "zh": "图像采集卡", "pinyin": "túxiàng cǎijíkǎ" },
+  { "id": "bright-field", "vi": "Chiếu sáng trường sáng", "en": "Bright field lighting", "zh": "明场照明", "pinyin": "míngchǎng zhàomíng" },
+  { "id": "optical-filter", "vi": "Kính lọc", "en": "Optical filter", "zh": "滤光片", "pinyin": "lǜguāngpiàn" },
+  { "id": "polarizer", "vi": "Kính phân cực", "en": "Polarizer", "zh": "偏振片", "pinyin": "piānzhènpiàn" },
+  { "id": "f-number", "vi": "Số f", "en": "f-number", "zh": "光圈值", "pinyin": "guāngquānzhí" }
 ]

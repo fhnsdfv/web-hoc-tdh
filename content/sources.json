@@ -941,5 +941,12 @@
     "url": "https://en.wikipedia.org/wiki/Field_of_view",
     "type": "bai-viet",
     "lang": "en"
+  },
+  {
+    "id": "wiki-angle-of-view",
+    "title": "Angle of view (photography)",
+    "url": "https://en.wikipedia.org/wiki/Angle_of_view",
+    "type": "bai-viet",
+    "lang": "en"
   }
 ]
