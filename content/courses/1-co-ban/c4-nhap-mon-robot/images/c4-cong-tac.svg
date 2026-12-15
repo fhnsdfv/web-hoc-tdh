@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" font-family="sans-serif" font-size="13">
+<rect width="640" height="190" fill="#fff"/>
+<rect x="20" y="30" width="140" height="110" rx="8" fill="#eef3fb" stroke="#333"/><text x="90" y="55" text-anchor="middle" font-weight="bold" font-size="12">Cùng tồn tại</text><text x="90" y="85" text-anchor="middle" font-size="11">không chung</text><text x="90" y="101" text-anchor="middle" font-size="11">vùng làm việc</text>
+<rect x="175" y="30" width="140" height="110" rx="8" fill="#eef3fb" stroke="#333"/><text x="245" y="55" text-anchor="middle" font-weight="bold" font-size="12">Tuần tự</text><text x="245" y="85" text-anchor="middle" font-size="11">chung vùng,</text><text x="245" y="101" text-anchor="middle" font-size="11">lần lượt</text>
+<rect x="330" y="30" width="140" height="110" rx="8" fill="#f4f4f4" stroke="#333"/><text x="400" y="55" text-anchor="middle" font-weight="bold" font-size="12">Hợp tác</text><text x="400" y="85" text-anchor="middle" font-size="11">cùng chi tiết,</text><text x="400" y="101" text-anchor="middle" font-size="11">cùng lúc</text>
+<rect x="485" y="30" width="140" height="110" rx="8" fill="#f4f4f4" stroke="#333"/><text x="555" y="55" text-anchor="middle" font-weight="bold" font-size="12">Phản hồi</text><text x="555" y="85" text-anchor="middle" font-size="11">robot phản ứng</text><text x="555" y="101" text-anchor="middle" font-size="11">tức thời theo người</text>
+<line x1="30" y1="160" x2="610" y2="160" stroke="#999" stroke-width="2"/><text x="20" y="180" font-size="11">phổ biến hiện nay</text><text x="620" y="180" text-anchor="end" font-size="11">ít gặp, hướng tương lai</text>
+</svg>
