@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" font-family="sans-serif" font-size="13">
+<rect width="640" height="220" fill="#fff"/>
+<text x="10" y="18" font-weight="bold" font-size="12">Xung + hướng</text>
+<text x="100" y="40" font-size="11" text-anchor="end">Xung</text>
+<polyline points="150,45 170,45 170,25 190,25 190,45 210,45 210,25 230,25 230,45 250,45 250,25 270,25 270,45 290,45 290,25 310,25 310,45 330,45 330,25 350,25 350,45 370,45 370,25 390,25 390,45 420,45 420,25 440,25 440,45 460,45 460,25 480,25 480,45 500,45 500,25 520,25 520,45 540,45 540,25 560,25 560,45 620,45" fill="none" stroke="#1f62d0" stroke-width="2"/>
+<text x="100" y="72" font-size="11" text-anchor="end">Hướng</text>
+<polyline points="150,77 400,77 400,57 620,57" fill="none" stroke="#c4532d" stroke-width="2"/>
+<text x="270" y="100" font-size="10" fill="#666" text-anchor="middle">chiều thuận</text><text x="500" y="100" font-size="10" fill="#666" text-anchor="middle">chiều nghịch</text>
+<text x="10" y="125" font-weight="bold" font-size="12">CW/CCW</text>
+<text x="100" y="147" font-size="11" text-anchor="end">CW</text>
+<polyline points="150,152 170,152 170,132 190,132 190,152 210,152 210,132 230,132 230,152 250,152 250,132 270,132 270,152 290,152 290,132 310,132 310,152 330,152 330,132 350,132 350,152 370,152 370,132 390,132 390,152 620,152" fill="none" stroke="#1f62d0" stroke-width="2"/>
+<text x="100" y="179" font-size="11" text-anchor="end">CCW</text>
+<polyline points="150,184 420,184 420,164 440,164 440,184 460,184 460,164 480,164 480,184 500,184 500,164 520,164 520,184 540,184 540,164 560,164 560,184 620,184" fill="none" stroke="#c4532d" stroke-width="2"/>
+<text x="320" y="212" font-size="11" text-anchor="middle" fill="#666">số xung = quãng đường; tần số xung = tốc độ</text>
+</svg>
