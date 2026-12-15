@@ -875,5 +875,57 @@
     "url": "https://library.e.abb.com/public/90cbf8987abdc5bcc12576cb00528dcf/3HAC17710-1_rev3_en_library.pdf",
     "type": "manual",
     "lang": "en"
+  },
+  {
+    "id": "wiki-machine-vision",
+    "title": "Machine vision",
+    "url": "https://en.wikipedia.org/wiki/Machine_vision",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-pixel",
+    "title": "Pixel",
+    "url": "https://en.wikipedia.org/wiki/Pixel",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-image-sensor",
+    "title": "Image sensor",
+    "url": "https://en.wikipedia.org/wiki/Image_sensor",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-depth-of-field",
+    "title": "Depth of field",
+    "url": "https://en.wikipedia.org/wiki/Depth_of_field",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-image-resolution",
+    "title": "Image resolution",
+    "url": "https://en.wikipedia.org/wiki/Image_resolution",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "emva-1288",
+    "title": "EMVA 1288 – Standard for Measurement and Presentation of Specifications for Machine Vision Sensors and Cameras (Release 4.0)",
+    "author": "European Machine Vision Association (EMVA)",
+    "url": "https://www.emva.org/standards-technology/emva-1288/",
+    "type": "tieu-chuan",
+    "lang": "en"
+  },
+  {
+    "id": "basler-triggered-acquisition",
+    "title": "Triggered Image Acquisition (Basler Product Documentation)",
+    "author": "Basler AG",
+    "url": "https://docs.baslerweb.com/triggered-image-acquisition",
+    "type": "manual",
+    "lang": "en",
+    "note": "Kích chụp bằng phần cứng (đường vào) và phần mềm, chế độ free run, giới hạn tốc độ kích chụp."
   }
 ]

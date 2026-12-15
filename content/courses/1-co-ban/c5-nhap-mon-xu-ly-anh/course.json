@@ -2,7 +2,7 @@
   "code": "c5",
   "title": "Nhập môn xử lý ảnh",
   "level": 1,
-  "status": "chua-lam",
+  "status": "dang-viet",
   "overview": "Máy “nhìn” như thế nào; các thành phần của hệ vision và ứng dụng trong sản xuất.",
   "objectives": [
     "Các thành phần: chiếu sáng, ống kính, cảm biến ảnh, bộ xử lý",
@@ -14,5 +14,35 @@
     "Nhận biết được bài toán nào giải được bằng vision",
     "Mô tả được luồng xử lý của một hệ vision"
   ],
-  "prerequisites": []
+  "prerequisites": [],
+  "hours": 9,
+  "sources": [
+    "keyence-what-is-mv",
+    "ni-mv-lighting",
+    "basler-triggered-acquisition",
+    "wiki-machine-vision",
+    "wiki-pixel",
+    "wiki-image-sensor",
+    "wiki-depth-of-field",
+    "wiki-image-resolution",
+    "emva-1288"
+  ],
+  "chapters": [
+    {
+      "dir": "01-he-thong-vision",
+      "title": "Hệ thống vision"
+    },
+    {
+      "dir": "02-anh-so",
+      "title": "Ảnh số"
+    },
+    {
+      "dir": "03-chieu-sang-va-ong-kinh",
+      "title": "Chiếu sáng và ống kính"
+    },
+    {
+      "dir": "04-xu-ly-anh-co-ban",
+      "title": "Xử lý ảnh cơ bản"
+    }
+  ]
 }
