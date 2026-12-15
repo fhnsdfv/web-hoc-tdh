@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" font-family="sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="640" height="150" fill="#fff"/>
+<g font-size="12">
+<rect x="10" y="40" width="120" height="60" rx="5" fill="#f4f4f4" stroke="#333"/><text x="70" y="65" text-anchor="middle" font-weight="bold">Áp suất thật</text><text x="70" y="85" text-anchor="middle">0–10 bar</text>
+<rect x="170" y="40" width="120" height="60" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="230" y="65" text-anchor="middle" font-weight="bold">Cảm biến</text><text x="230" y="85" text-anchor="middle">4–20 mA</text>
+<rect x="330" y="40" width="130" height="60" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="395" y="65" text-anchor="middle" font-weight="bold">Mô-đun analog</text><text x="395" y="85" text-anchor="middle">Raw 0–6000</text>
+<rect x="500" y="40" width="130" height="60" rx="5" fill="#f4f4f4" stroke="#333"/><text x="565" y="65" text-anchor="middle" font-weight="bold">PLC: F_Scale</text><text x="565" y="85" text-anchor="middle">0,00–10,00 bar</text>
+</g>
+<line x1="130" y1="70" x2="168" y2="70" stroke="#333" marker-end="url(#a)"/><line x1="290" y1="70" x2="328" y2="70" stroke="#333" marker-end="url(#a)"/><line x1="460" y1="70" x2="498" y2="70" stroke="#333" marker-end="url(#a)"/>
+<text x="230" y="125" text-anchor="middle" font-size="11" fill="#c4532d">I = 16·x + 4 (x từ 0 đến 1)</text>
+<text x="395" y="125" text-anchor="middle" font-size="11" fill="#c4532d">&lt; 3,2 mA → báo đứt dây</text>
+<text x="565" y="125" text-anchor="middle" font-size="11" fill="#c4532d">P = Raw · 10 / 6000</text>
+</svg>
