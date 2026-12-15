@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" font-family="sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="640" height="120" fill="#fff"/>
+<rect x="5" y="20" width="110" height="70" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="60.0" y="42" text-anchor="middle" font-size="12" font-weight="bold">1. Yêu cầu</text><text x="60.0" y="62" text-anchor="middle" font-size="11">lưu trình</text><text x="60.0" y="79" text-anchor="middle" font-size="11" fill="#c4532d">bảng bước, alarm</text>
+<line x1="115" y1="55" x2="134" y2="55" stroke="#333" marker-end="url(#a)"/>
+<rect x="135" y="20" width="110" height="70" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="190.0" y="42" text-anchor="middle" font-size="12" font-weight="bold">2. Phần cứng</text><text x="190.0" y="62" text-anchor="middle" font-size="11">chọn thiết bị</text><text x="190.0" y="79" text-anchor="middle" font-size="11" fill="#c4532d">danh sách, I/O</text>
+<line x1="245" y1="55" x2="264" y2="55" stroke="#333" marker-end="url(#a)"/>
+<rect x="265" y="20" width="110" height="70" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="320.0" y="42" text-anchor="middle" font-size="12" font-weight="bold">3. Bản vẽ điện</text><text x="320.0" y="62" text-anchor="middle" font-size="11">IEC, mã TB</text><text x="320.0" y="79" text-anchor="middle" font-size="11" fill="#c4532d">bảng I/O thật</text>
+<line x1="375" y1="55" x2="394" y2="55" stroke="#333" marker-end="url(#a)"/>
+<rect x="395" y="20" width="110" height="70" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="450.0" y="42" text-anchor="middle" font-size="12" font-weight="bold">4. Lập trình</text><text x="450.0" y="62" text-anchor="middle" font-size="11">PLC, HMI</text><text x="450.0" y="79" text-anchor="middle" font-size="11" fill="#c4532d">thử offline</text>
+<line x1="505" y1="55" x2="524" y2="55" stroke="#333" marker-end="url(#a)"/>
+<rect x="525" y="20" width="110" height="70" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="580.0" y="42" text-anchor="middle" font-size="12" font-weight="bold">5. Chạy thử</text><text x="580.0" y="62" text-anchor="middle" font-size="11">kiểm, tối ưu</text><text x="580.0" y="79" text-anchor="middle" font-size="11" fill="#c4532d">biên bản</text>
+<text x="320" y="112" text-anchor="middle" font-size="11" fill="#666">kết quả bước trước là đầu vào bước sau</text></svg>

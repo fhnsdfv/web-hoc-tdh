@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="640" height="260" fill="#fff"/>
+<rect x="5" y="90" width="70" height="80" fill="#f4f4f4" stroke="#333"/><text x="40" y="125" text-anchor="middle" font-size="11">I/O</text><text x="40" y="141" text-anchor="middle" font-size="11">vật lý</text>
+<rect x="100" y="90" width="100" height="80" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="150.0" y="112" text-anchor="middle" font-weight="bold" font-size="12">1. IO</text><text x="150.0" y="130" text-anchor="middle" font-size="11">bit trung gian</text>
+<rect x="250" y="20" width="130" height="55" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="315.0" y="42" text-anchor="middle" font-weight="bold" font-size="12">2. State</text><text x="315.0" y="60" text-anchor="middle" font-size="11">trạng thái, chế độ</text>
+<rect x="250" y="100" width="130" height="55" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="315.0" y="122" text-anchor="middle" font-weight="bold" font-size="12">3. Units</text><text x="315.0" y="140" text-anchor="middle" font-size="11">trình tự, FB</text>
+<rect x="250" y="180" width="130" height="55" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="315.0" y="202" text-anchor="middle" font-weight="bold" font-size="12">4. Alarm</text><text x="315.0" y="220" text-anchor="middle" font-size="11">chốt, lỗi tổng</text>
+<rect x="430" y="60" width="100" height="55" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="480.0" y="82" text-anchor="middle" font-weight="bold" font-size="12">5. Data</text><text x="480.0" y="100" text-anchor="middle" font-size="11">đếm, chu kỳ</text>
+<rect x="430" y="150" width="100" height="55" rx="5" fill="#eef3fb" stroke="#1f62d0"/><text x="480.0" y="172" text-anchor="middle" font-weight="bold" font-size="12">6. Comm</text><text x="480.0" y="190" text-anchor="middle" font-size="11">HMI, Modbus</text>
+<rect x="560" y="100" width="70" height="60" fill="#f4f4f4" stroke="#333"/><text x="595" y="135" text-anchor="middle" font-size="11">HMI</text>
+<path d="M75,130 H98" fill="none" stroke="#333" marker-end="url(#a)"/>
+<path d="M200,120 L248,50" fill="none" stroke="#333" marker-end="url(#a)"/>
+<path d="M200,130 H248" fill="none" stroke="#333" marker-end="url(#a)"/>
+<path d="M200,140 L248,205" fill="none" stroke="#333" marker-end="url(#a)"/>
+<path d="M380,128 L428,90" fill="none" stroke="#333" marker-end="url(#a)"/>
+<path d="M380,205 L428,180" fill="none" stroke="#333" marker-end="url(#a)"/>
+<path d="M530,178 L558,140" fill="none" stroke="#333" marker-end="url(#a)"/>
+<path d="M315,175 V157" stroke="#c4532d" marker-end="url(#a)"/><text x="322" y="170" font-size="10" fill="#c4532d">lỗi tổng chặn</text>
+<path d="M315,77 V98" stroke="#1f62d0" marker-end="url(#a)"/><text x="322" y="92" font-size="10" fill="#1f62d0">cho phép chạy</text>
+</svg>

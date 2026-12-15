@@ -11,6 +11,7 @@ Nguồn dùng cho khóa (id trong `content/sources.json`), chia theo loại:
 - **Bài viết:**
   - **S11** `wiki-iec-61131-3`, **S12** `wiki-sfc`, **S13** `wiki-structured-text`, **S14** `wiki-function-block-diagram`
   - **S15** `wiki-finite-state-machine`, **S16** `wiki-alarm-management`
+  - **S17** `wiki-iec-81346`, **S18** `wiki-packml`
 
 Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi lập đề cương.
 
@@ -25,8 +26,8 @@ Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi l
 | Thiết kế FB dùng lại: giao diện lệnh/trạng thái/alarm, không dùng biến ngoài | S8, S2, S4 | `03-khoi-ham/02-thiet-ke-fb-xi-lanh-motor` |
 | Tín hiệu 4–20 mA, y = mx + b, dải số của mô-đun analog, phát hiện đứt dây, lệnh SCL | S1, S6, S7 | `04-analog-va-alarm/01-tin-hieu-analog-va-scaling` |
 | Alarm và cảnh báo: chốt, xác nhận, reset, mức lỗi, alarm flood | S10, S16, S4 | `04-analog-va-alarm/02-xu-ly-alarm` |
-| Quy trình làm máy 5 bước: yêu cầu, phần cứng, bản vẽ điện, lập trình, chạy thử | S8, S4, S9 | `05-cau-truc-chuong-trinh-may/01-quy-trinh-lam-may-5-buoc` |
-| Cấu trúc chương trình: ánh xạ I/O, trạng thái, cụm, alarm, dữ liệu, truyền thông; quy tắc PLCopen | S8, S4, S9 | `05-cau-truc-chuong-trinh-may/02-cau-truc-chuong-trinh-chuan` |
+| Quy trình làm máy 5 bước: yêu cầu, phần cứng, bản vẽ điện, lập trình, chạy thử | S8, S4, S17 | `05-cau-truc-chuong-trinh-may/01-quy-trinh-lam-may-5-buoc` |
+| Cấu trúc chương trình: ánh xạ I/O, trạng thái, cụm, alarm, dữ liệu, truyền thông; quy tắc PLCopen | S8, S4, S9, S18 | `05-cau-truc-chuong-trinh-may/02-cau-truc-chuong-trinh-chuan` |
 
 ## Ghi chú
 - Bản gốc IEC 61131-3 và ISA-18.1/18.2 phải mua. Phần tiêu chuẩn lấy qua Wikipedia, PLCopen, manual hãng; phần chuỗi xác nhận báo động lấy qua bài giảng Virtual Labs có trích ISA-18.1.
