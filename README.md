@@ -33,7 +33,7 @@ Khóa hoặc bài chưa có nội dung hiện mờ, không bấm vào được. 
 | C5 | Nhập môn xử lý ảnh | Cơ bản | Chờ duyệt |
 | T1 | Lập trình PLC trung cấp | Trung cấp | Chờ duyệt |
 | T2 | Điều khiển chuyển động | Trung cấp | Chờ duyệt |
-| T3 | Truyền thông công nghiệp và HMI/SCADA | Trung cấp | Chưa làm |
+| T3 | Truyền thông công nghiệp và HMI/SCADA | Trung cấp | Chờ duyệt |
 | T4 | Lập trình robot công nghiệp | Trung cấp | Chưa làm |
 | T5 | Xử lý ảnh ứng dụng | Trung cấp | Chưa làm |
 | T6 | Điều khiển quá trình và PID | Trung cấp | Chưa làm |
