@@ -9,6 +9,8 @@ Nguồn dùng cho khóa (id trong `content/sources.json`), chia theo loại:
   - **S6** `wiki-image-sensor`
   - **S7** `wiki-depth-of-field`
   - **S8** `wiki-image-resolution`
+  - **S10** `wiki-grayscale`
+  - **S11** `wiki-field-of-view`
 
 Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi lập đề cương.
 
@@ -16,8 +18,8 @@ Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi l
 |---|---|---|
 | Định nghĩa machine vision; ứng dụng: kiểm tra, đo, dẫn hướng robot, đọc mã; kết quả đạt/không đạt | S4, S1 | `01-he-thong-vision/01-vision-la-gi-va-ung-dung` |
 | Bốn thành phần: chiếu sáng, quang học, cảm biến ảnh, thuật toán; camera thông minh và hệ rời; kích chụp; trao đổi với PLC, robot | S1, S4, S9, S3 | `01-he-thong-vision/02-cac-thanh-phan-he-vision` |
-| Pixel, độ sâu bit, ảnh xám, ảnh màu RGB; CCD và CMOS | S5, S6, S1 | `02-anh-so/01-pixel-anh-xam-anh-mau` |
-| Số pixel và độ phân giải không gian; trường nhìn; mm trên pixel | S8, S1 | `02-anh-so/02-do-phan-giai-va-truong-nhin` |
+| Pixel, độ sâu bit, ảnh xám, ảnh màu RGB; CCD và CMOS; bộ lọc Bayer | S5, S10, S6, S1 | `02-anh-so/01-pixel-anh-xam-anh-mau` |
+| Số pixel và độ phân giải không gian; trường nhìn; mm trên pixel | S8, S11, S1 | `02-anh-so/02-do-phan-giai-va-truong-nhin` |
 | Chiếu sáng: nền, khuếch tán, trường sáng, trường tối; màu ánh sáng, lọc, phân cực | S2, S1 | `03-chieu-sang-va-ong-kinh/01-cac-kieu-chieu-sang` |
 | Tiêu cự, trường nhìn, khoảng cách làm việc; khẩu độ và độ sâu trường ảnh | S1, S7 | `03-chieu-sang-va-ong-kinh/02-ong-kinh-va-do-sau-truong-anh` |
 | Luồng xử lý: chụp, tiền xử lý, định vị, đo hoặc kiểm tra, quyết định, gửi kết quả | S4, S1 | `04-xu-ly-anh-co-ban/01-luong-xu-ly-cua-he-vision` |

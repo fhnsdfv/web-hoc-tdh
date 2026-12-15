@@ -927,5 +927,19 @@
     "type": "manual",
     "lang": "en",
     "note": "Kích chụp bằng phần cứng (đường vào) và phần mềm, chế độ free run, giới hạn tốc độ kích chụp."
+  },
+  {
+    "id": "wiki-grayscale",
+    "title": "Grayscale",
+    "url": "https://en.wikipedia.org/wiki/Grayscale",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-field-of-view",
+    "title": "Field of view",
+    "url": "https://en.wikipedia.org/wiki/Field_of_view",
+    "type": "bai-viet",
+    "lang": "en"
   }
 ]

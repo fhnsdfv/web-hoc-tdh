@@ -25,7 +25,9 @@
     "wiki-image-sensor",
     "wiki-depth-of-field",
     "wiki-image-resolution",
-    "emva-1288"
+    "emva-1288",
+    "wiki-grayscale",
+    "wiki-field-of-view"
   ],
   "chapters": [
     {

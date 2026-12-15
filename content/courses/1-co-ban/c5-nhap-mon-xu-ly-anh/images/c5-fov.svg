@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="sans-serif" font-size="13">
+<rect width="640" height="260" fill="#fff"/>
+<rect x="135" y="15" width="70" height="40" fill="#1f62d0"/>
+<text x="215" y="32" font-size="12">camera</text>
+<text x="215" y="48" font-size="12">(cảm biến N pixel ngang)</text>
+<rect x="150" y="55" width="40" height="22" fill="#555"/>
+<text x="198" y="71" font-size="12">ống kính</text>
+<path d="M170,77 L40,200 L300,200 Z" fill="#eef3fb" stroke="#1f62d0" stroke-dasharray="4 3"/>
+<rect x="20" y="200" width="300" height="12" fill="#999"/>
+<rect x="120" y="186" width="70" height="14" fill="#f4f4f4" stroke="#333"/>
+<text x="155" y="182" text-anchor="middle" font-size="11">vật</text>
+<line x1="40" y1="228" x2="300" y2="228" stroke="#c4532d"/>
+<path d="M40,222 v12 M300,222 v12" stroke="#c4532d"/>
+<text x="170" y="248" text-anchor="middle" fill="#c4532d">trường nhìn FOV (mm)</text>
+<line x1="315" y1="77" x2="315" y2="198" stroke="#333"/>
+<path d="M309,77 h12 M309,198 h12" stroke="#333"/>
+<text x="323" y="135" font-size="12">khoảng cách</text>
+<text x="323" y="151" font-size="12">làm việc</text>
+<rect x="420" y="40" width="200" height="150" rx="5" fill="#f4f4f4" stroke="#333"/>
+<text x="520" y="65" text-anchor="middle" font-weight="bold">mm trên 1 pixel</text>
+<text x="520" y="92" text-anchor="middle" fill="#c4532d">= FOV / N</text>
+<text x="520" y="122" text-anchor="middle" font-size="12">FOV 100 mm, N = 2448</text>
+<text x="520" y="140" text-anchor="middle" font-size="12">→ ≈ 0,041 mm/pixel</text>
+<text x="520" y="170" text-anchor="middle" font-size="12">FOV nhỏ hơn → chi tiết rõ hơn</text>
+</svg>
