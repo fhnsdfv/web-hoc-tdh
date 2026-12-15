@@ -2,7 +2,7 @@
   "code": "t2",
   "title": "Điều khiển chuyển động",
   "level": 2,
-  "status": "chua-lam",
+  "status": "dang-viet",
   "overview": "Điều khiển vị trí và tốc độ bằng step/servo, phần cốt lõi của máy chính xác.",
   "objectives": [
     "So sánh động cơ step và servo",
@@ -19,5 +19,41 @@
   ],
   "prerequisites": [
     "t1"
+  ],
+  "hours": 14,
+  "sources": [
+    "ad-motion-handbook",
+    "omron-w507-nj-nx-motion",
+    "abb-e530-pti-guide",
+    "inovance-h5u-guide",
+    "wiki-stepper-motor",
+    "wiki-servomotor",
+    "wiki-servo-drive",
+    "wiki-ethercat",
+    "wiki-rotary-encoder",
+    "wiki-incremental-encoder",
+    "posital-incremental-interface"
+  ],
+  "chapters": [
+    {
+      "dir": "01-dong-co-va-encoder",
+      "title": "Động cơ bước, servo và encoder"
+    },
+    {
+      "dir": "02-giao-tiep-voi-driver",
+      "title": "Điều khiển bằng xung và qua EtherCAT"
+    },
+    {
+      "dir": "03-don-vi-va-ti-so-truyen",
+      "title": "Đơn vị lệnh và tỉ số truyền"
+    },
+    {
+      "dir": "04-thao-tac-truc",
+      "title": "Các thao tác với trục"
+    },
+    {
+      "dir": "05-gioi-han-va-chuong-trinh-truc",
+      "title": "Giới hạn hành trình và chương trình trục"
+    }
   ]
 }

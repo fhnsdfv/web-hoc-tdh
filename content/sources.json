@@ -1050,5 +1050,57 @@
     "url": "https://plccom-coep.vlabs.ac.in/exp/alarm-annunciator/theory.html",
     "type": "bai-giang",
     "lang": "en"
+  },
+  {
+    "id": "ad-motion-handbook",
+    "title": "Motion Control Handbook – Practical Guide to Motion Control",
+    "author": "AutomationDirect",
+    "url": "https://cdn.automationdirect.com/static/catalog/images/product-pdf/motion_control_ebook.pdf",
+    "type": "sach",
+    "lang": "en"
+  },
+  {
+    "id": "omron-w507-nj-nx-motion",
+    "title": "NJ/NX-series CPU Unit Motion Control User's Manual (W507)",
+    "author": "OMRON",
+    "url": "https://files.omron.eu/downloads/latest/manual/en/w507_nj_nx-series_cpu_unit_motion_control_users_manual_en.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "abb-e530-pti-guide",
+    "title": "e530 PTI Servo Drives Getting Started Guide (AN301)",
+    "author": "ABB",
+    "url": "https://library.e.abb.com/public/63c0553d483f474888f6f340586b070b/AN301_E530_PTI_Servo_Drives_Getting_Started_Guide_Rev_A%20_EN.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-stepper-motor",
+    "title": "Stepper motor",
+    "url": "https://en.wikipedia.org/wiki/Stepper_motor",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-servomotor",
+    "title": "Servomotor",
+    "url": "https://en.wikipedia.org/wiki/Servomotor",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-servo-drive",
+    "title": "Servo drive",
+    "url": "https://en.wikipedia.org/wiki/Servo_drive",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-ethercat",
+    "title": "EtherCAT",
+    "url": "https://en.wikipedia.org/wiki/EtherCAT",
+    "type": "bai-viet",
+    "lang": "en"
   }
 ]
