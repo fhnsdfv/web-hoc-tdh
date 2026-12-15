@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="640" height="380" fill="#fff"/>
+<rect x="180" y="15" width="110" height="32" fill="#eef3fb" stroke="#1f62d0" stroke-width="2"/><text x="235" y="36" text-anchor="middle">Init</text>
+<line x1="235" y1="47" x2="235" y2="85" stroke="#333"/><line x1="220" y1="66" x2="250" y2="66" stroke="#333" stroke-width="3"/><text x="258" y="70" font-size="12" fill="#c4532d">Start AND PartIn</text>
+<rect x="180" y="85" width="110" height="32" fill="#eef3fb" stroke="#1f62d0" stroke-width="1"/><text x="235" y="106" text-anchor="middle">S1 Kẹp</text>
+<line x1="290" y1="101" x2="315" y2="101" stroke="#333"/><rect x="315" y="87" width="30" height="28" fill="#f4f4f4" stroke="#333"/><text x="330" y="106" text-anchor="middle" font-weight="bold" fill="#c4532d">S</text><rect x="345" y="87" width="100" height="28" fill="#f4f4f4" stroke="#333"/><text x="395" y="106" text-anchor="middle" font-size="12">Clamp</text>
+<line x1="235" y1="117" x2="235" y2="155" stroke="#333"/><line x1="220" y1="136" x2="250" y2="136" stroke="#333" stroke-width="3"/><text x="258" y="140" font-size="12" fill="#c4532d">ClampEnd</text>
+<rect x="180" y="155" width="110" height="32" fill="#eef3fb" stroke="#1f62d0" stroke-width="1"/><text x="235" y="176" text-anchor="middle">S2 Ép</text>
+<line x1="290" y1="171" x2="315" y2="171" stroke="#333"/><rect x="315" y="157" width="30" height="28" fill="#f4f4f4" stroke="#333"/><text x="330" y="176" text-anchor="middle" font-weight="bold" fill="#c4532d">N</text><rect x="345" y="157" width="100" height="28" fill="#f4f4f4" stroke="#333"/><text x="395" y="176" text-anchor="middle" font-size="12">PressDown</text>
+<line x1="235" y1="187" x2="235" y2="225" stroke="#333"/><line x1="220" y1="206" x2="250" y2="206" stroke="#333" stroke-width="3"/><text x="258" y="210" font-size="12" fill="#c4532d">PressEnd</text>
+<rect x="180" y="225" width="110" height="32" fill="#eef3fb" stroke="#1f62d0" stroke-width="1"/><text x="235" y="246" text-anchor="middle">S3 Nhả ép</text>
+<line x1="235" y1="257" x2="235" y2="295" stroke="#333"/><line x1="220" y1="276" x2="250" y2="276" stroke="#333" stroke-width="3"/><text x="258" y="280" font-size="12" fill="#c4532d">PressOrg</text>
+<rect x="180" y="295" width="110" height="32" fill="#eef3fb" stroke="#1f62d0" stroke-width="1"/><text x="235" y="316" text-anchor="middle">S4 Nhả kẹp</text>
+<line x1="290" y1="311" x2="315" y2="311" stroke="#333"/><rect x="315" y="297" width="30" height="28" fill="#f4f4f4" stroke="#333"/><text x="330" y="316" text-anchor="middle" font-weight="bold" fill="#c4532d">R</text><rect x="345" y="297" width="100" height="28" fill="#f4f4f4" stroke="#333"/><text x="395" y="316" text-anchor="middle" font-size="12">Clamp</text>
+<line x1="235" y1="327" x2="235" y2="365" stroke="#333"/><line x1="220" y1="346" x2="250" y2="346" stroke="#333" stroke-width="3"/><text x="258" y="350" font-size="12" fill="#c4532d">ClampOrg</text>
+<path d="M235,365 H140 V31 H178" fill="none" stroke="#333" marker-end="url(#a)"/><text x="60" y="200" font-size="11" fill="#666">nhảy về Init</text>
+<text x="470" y="105" font-size="11">S: đặt, giữ qua nhiều bước</text><text x="470" y="175" font-size="11">N: chỉ khi bước active</text><text x="470" y="315" font-size="11">R: xóa action đã đặt</text>
+</svg>
