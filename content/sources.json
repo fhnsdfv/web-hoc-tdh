@@ -1267,5 +1267,30 @@
     "url": "https://en.wikipedia.org/wiki/Barcode_reader",
     "type": "bai-viet",
     "lang": "en"
+  },
+  {
+    "id": "kuphaldt-lia-pid",
+    "title": "Lessons in Industrial Automation – Closed-loop Control; Process Dynamics and PID Controller Tuning",
+    "author": "Tony R. Kuphaldt",
+    "url": "https://control.com/textbook/closed-loop-control/",
+    "type": "sach",
+    "lang": "en",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "kuphaldt-lia-measurement",
+    "title": "Lessons in Industrial Automation – Continuous Temperature, Pressure, Level and Flow Measurement",
+    "author": "Tony R. Kuphaldt",
+    "url": "https://control.com/textbook/continuous-temperature-measurement/",
+    "type": "sach",
+    "lang": "en",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "wiki-pid-controller",
+    "title": "Proportional–integral–derivative controller",
+    "url": "https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller",
+    "type": "bai-viet",
+    "lang": "en"
   }
 ]

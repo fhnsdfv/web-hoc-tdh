@@ -2,7 +2,7 @@
   "code": "t6",
   "title": "Điều khiển quá trình và PID",
   "level": 2,
-  "status": "chua-lam",
+  "status": "cho-duyet",
   "overview": "Điều khiển các đại lượng liên tục như nhiệt độ, áp suất, lưu lượng.",
   "objectives": [
     "Điều khiển vòng hở và vòng kín",
@@ -17,5 +17,32 @@
   ],
   "prerequisites": [
     "c2"
+  ],
+  "hours": 12,
+  "sources": [
+    "kuphaldt-lia-pid",
+    "kuphaldt-lia-measurement",
+    "kuphaldt-lia",
+    "omron-w483-cp1e-instructions",
+    "omron-w479-cp1e-hardware",
+    "wiki-pid-controller"
+  ],
+  "chapters": [
+    {
+      "dir": "01-vong-dieu-khien",
+      "title": "Vòng điều khiển và đặc tính quá trình"
+    },
+    {
+      "dir": "02-do-luong-qua-trinh",
+      "title": "Đo nhiệt độ, áp suất, mức, lưu lượng"
+    },
+    {
+      "dir": "03-thuat-toan-pid",
+      "title": "Thuật toán PID"
+    },
+    {
+      "dir": "04-chinh-pid",
+      "title": "Chỉnh định PID"
+    }
   ]
 }
