@@ -274,5 +274,22 @@
   { "id": "force-set", "vi": "Ép bit (force)", "en": "Force-set/reset", "zh": "强制置位", "pinyin": "qiángzhì zhìwèi" },
   { "id": "mnemonic", "vi": "Mã lệnh dạng chữ", "en": "Mnemonic", "zh": "助记符", "pinyin": "zhùjìfú" },
   { "id": "rung", "vi": "Bậc thang (nhánh ladder)", "en": "Rung", "zh": "梯级", "pinyin": "tījí" },
-  { "id": "online-editing", "vi": "Sửa chương trình khi đang chạy", "en": "Online editing", "zh": "在线编辑", "pinyin": "zàixiàn biānjí" }
+  { "id": "online-editing", "vi": "Sửa chương trình khi đang chạy", "en": "Online editing", "zh": "在线编辑", "pinyin": "zàixiàn biānjí" },
+  { "id": "manipulator", "vi": "Tay máy", "en": "Manipulator", "zh": "机械臂", "pinyin": "jīxièbì" },
+  { "id": "robot-controller", "vi": "Tủ điều khiển robot", "en": "Robot controller", "zh": "机器人控制柜", "pinyin": "jīqìrén kòngzhìguì" },
+  { "id": "end-effector", "vi": "Dụng cụ cuối tay", "en": "End effector", "zh": "末端执行器", "pinyin": "mòduān zhíxíngqì" },
+  { "id": "gripper", "vi": "Tay kẹp", "en": "Gripper", "zh": "夹爪", "pinyin": "jiāzhuǎ" },
+  { "id": "articulated-robot", "vi": "Robot khớp nối (robot tay máy nhiều khớp)", "en": "Articulated robot", "zh": "关节型机器人", "pinyin": "guānjiéxíng jīqìrén" },
+  { "id": "scara-robot", "vi": "Robot SCARA", "en": "SCARA robot", "zh": "SCARA机器人", "pinyin": "SCARA jīqìrén" },
+  { "id": "delta-robot", "vi": "Robot delta", "en": "Delta robot", "zh": "并联机器人", "pinyin": "bìnglián jīqìrén" },
+  { "id": "cartesian-robot", "vi": "Robot tọa độ Descartes", "en": "Cartesian robot", "zh": "直角坐标机器人", "pinyin": "zhíjiǎo zuòbiāo jīqìrén" },
+  { "id": "collaborative-robot", "vi": "Robot cộng tác (cobot)", "en": "Collaborative robot (cobot)", "zh": "协作机器人", "pinyin": "xiézuò jīqìrén" },
+  { "id": "payload", "vi": "Tải trọng", "en": "Payload", "zh": "负载", "pinyin": "fùzài" },
+  { "id": "enabling-device", "vi": "Nút cho phép 3 vị trí", "en": "Three-position enabling device", "zh": "三位使能开关", "pinyin": "sān wèi shǐnéng kāiguān" },
+  { "id": "manual-reduced-speed", "vi": "Chế độ chạy tay tốc độ giảm", "en": "Manual reduced speed", "zh": "手动减速模式", "pinyin": "shǒudòng jiǎnsù móshì" },
+  { "id": "automatic-mode", "vi": "Chế độ tự động", "en": "Automatic mode", "zh": "自动模式", "pinyin": "zìdòng móshì" },
+  { "id": "safeguarded-space", "vi": "Vùng được rào bảo vệ", "en": "Safeguarded space", "zh": "安全防护区", "pinyin": "ānquán fánghùqū" },
+  { "id": "palletizing", "vi": "Xếp hàng lên pallet", "en": "Palletizing", "zh": "码垛", "pinyin": "mǎduǒ" },
+  { "id": "arc-welding", "vi": "Hàn hồ quang", "en": "Arc welding", "zh": "弧焊", "pinyin": "húhàn" },
+  { "id": "pick-and-place", "vi": "Gắp – đặt", "en": "Pick and place", "zh": "取放", "pinyin": "qǔfàng" }
 ]

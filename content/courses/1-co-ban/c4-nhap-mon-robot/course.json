@@ -2,7 +2,7 @@
   "code": "c4",
   "title": "Nhập môn robot công nghiệp",
   "level": 1,
-  "status": "chua-lam",
+  "status": "dang-viet",
   "overview": "Tổng quan về robot công nghiệp: cấu tạo, các loại robot và nơi chúng được dùng.",
   "objectives": [
     "Cấu tạo: tay máy, bộ điều khiển, teach pendant, dụng cụ cuối tay",
@@ -14,5 +14,37 @@
     "Chọn được loại robot cho gắp–đặt, hàn, lắp ráp",
     "Nêu được nguyên tắc an toàn khi làm việc gần robot"
   ],
-  "prerequisites": []
+  "prerequisites": [],
+  "hours": 10,
+  "sources": [
+    "ifr-industrial-robots",
+    "wiki-industrial-robot",
+    "wiki-scara",
+    "wiki-delta-robot",
+    "wiki-cobot",
+    "wiki-end-effector",
+    "abb-s4cplus-spec",
+    "abb-irb120-product-manual",
+    "lynch-park-modern-robotics",
+    "iso-9283",
+    "schmalz-vacuum-knowledge"
+  ],
+  "chapters": [
+    {
+      "dir": "01-robot-cong-nghiep-la-gi",
+      "title": "Robot công nghiệp là gì"
+    },
+    {
+      "dir": "02-cac-loai-robot",
+      "title": "Các loại robot công nghiệp"
+    },
+    {
+      "dir": "03-dung-cu-va-ung-dung",
+      "title": "Dụng cụ cuối tay và ứng dụng"
+    },
+    {
+      "dir": "04-an-toan-va-cobot",
+      "title": "An toàn và robot cộng tác"
+    }
+  ]
 }

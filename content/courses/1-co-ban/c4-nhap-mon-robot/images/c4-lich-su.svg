@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" font-family="sans-serif" font-size="13">
+<rect width="640" height="170" fill="#fff"/>
+<line x1="30" y1="95" x2="610" y2="95" stroke="#333" stroke-width="2"/>
+<circle cx="85" cy="95" r="5" fill="#1f62d0"/>
+<line x1="85" y1="95" x2="85" y2="78" stroke="#999"/>
+<text x="85" y="38" text-anchor="middle" font-weight="bold" font-size="12">1954</text><text x="85" y="53" text-anchor="middle" font-size="11">Devol nộp</text>
+<text x="85" y="67" text-anchor="middle" font-size="10">sáng chế</text>
+<circle cx="107" cy="95" r="5" fill="#1f62d0"/>
+<line x1="107" y1="95" x2="107" y2="112" stroke="#999"/>
+<text x="107" y="128" text-anchor="middle" font-weight="bold" font-size="12">1956</text><text x="107" y="143" text-anchor="middle" font-size="11">Unimation</text>
+<circle cx="298" cy="95" r="5" fill="#1f62d0"/>
+<line x1="298" y1="95" x2="298" y2="78" stroke="#999"/>
+<text x="298" y="38" text-anchor="middle" font-weight="bold" font-size="12">1973</text><text x="298" y="53" text-anchor="middle" font-size="11">KUKA FAMULUS</text>
+<text x="298" y="67" text-anchor="middle" font-size="10">6 trục điện</text>
+<circle cx="387" cy="95" r="5" fill="#1f62d0"/>
+<line x1="387" y1="95" x2="387" y2="112" stroke="#999"/>
+<text x="387" y="128" text-anchor="middle" font-weight="bold" font-size="12">1981</text><text x="387" y="143" text-anchor="middle" font-size="11">SCARA</text>
+<circle cx="410" cy="95" r="5" fill="#1f62d0"/>
+<line x1="410" y1="95" x2="410" y2="78" stroke="#999"/>
+<text x="410" y="38" text-anchor="middle" font-weight="bold" font-size="12">~1983</text><text x="410" y="53" text-anchor="middle" font-size="11">delta</text>
+<text x="410" y="67" text-anchor="middle" font-size="10">(đầu 1980s)</text>
+<circle cx="555" cy="95" r="5" fill="#1f62d0"/>
+<line x1="555" y1="95" x2="555" y2="112" stroke="#999"/>
+<text x="555" y="128" text-anchor="middle" font-weight="bold" font-size="12">1996</text><text x="555" y="143" text-anchor="middle" font-size="11">cobot</text>
+</svg>

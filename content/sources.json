@@ -823,5 +823,57 @@
     "url": "https://files.omron.eu/downloads/latest/manual/en/w479_cp1e_cpu_unit_hardware_users_manual_en.pdf",
     "type": "manual",
     "lang": "en"
+  },
+  {
+    "id": "ifr-industrial-robots",
+    "title": "Industrial Robots – Definition and Classification",
+    "author": "International Federation of Robotics (IFR)",
+    "url": "https://ifr.org/industrial-robots",
+    "type": "tieu-chuan",
+    "lang": "en",
+    "note": "Trích định nghĩa và phân loại theo ISO 8373:2021"
+  },
+  {
+    "id": "wiki-industrial-robot",
+    "title": "Industrial robot",
+    "url": "https://en.wikipedia.org/wiki/Industrial_robot",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-scara",
+    "title": "SCARA",
+    "url": "https://en.wikipedia.org/wiki/SCARA",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-delta-robot",
+    "title": "Delta robot",
+    "url": "https://en.wikipedia.org/wiki/Delta_robot",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-cobot",
+    "title": "Cobot",
+    "url": "https://en.wikipedia.org/wiki/Cobot",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-end-effector",
+    "title": "Robot end effector",
+    "url": "https://en.wikipedia.org/wiki/Robot_end_effector",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "abb-s4cplus-spec",
+    "title": "Product Specification – Robot Controller S4Cplus Automotive M2000 (3HAC 17710-1 Rev.3)",
+    "author": "ABB",
+    "url": "https://library.e.abb.com/public/90cbf8987abdc5bcc12576cb00528dcf/3HAC17710-1_rev3_en_library.pdf",
+    "type": "manual",
+    "lang": "en"
   }
 ]
