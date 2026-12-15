@@ -948,5 +948,33 @@
     "url": "https://en.wikipedia.org/wiki/Angle_of_view",
     "type": "bai-viet",
     "lang": "en"
+  },
+  {
+    "id": "wiki-thresholding",
+    "title": "Thresholding (image processing)",
+    "url": "https://en.wikipedia.org/wiki/Thresholding_(image_processing)",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-template-matching",
+    "title": "Template matching",
+    "url": "https://en.wikipedia.org/wiki/Template_matching",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-edge-detection",
+    "title": "Edge detection",
+    "url": "https://en.wikipedia.org/wiki/Edge_detection",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-blob-detection",
+    "title": "Blob detection",
+    "url": "https://en.wikipedia.org/wiki/Blob_detection",
+    "type": "bai-viet",
+    "lang": "en"
   }
 ]

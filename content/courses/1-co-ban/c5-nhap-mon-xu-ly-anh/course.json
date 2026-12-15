@@ -28,7 +28,11 @@
     "emva-1288",
     "wiki-grayscale",
     "wiki-field-of-view",
-    "wiki-angle-of-view"
+    "wiki-angle-of-view",
+    "wiki-thresholding",
+    "wiki-blob-detection",
+    "wiki-edge-detection",
+    "wiki-template-matching"
   ],
   "chapters": [
     {

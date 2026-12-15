@@ -12,6 +12,7 @@ Nguồn dùng cho khóa (id trong `content/sources.json`), chia theo loại:
   - **S10** `wiki-grayscale`
   - **S11** `wiki-field-of-view`
   - **S12** `wiki-angle-of-view`
+  - **S13** `wiki-thresholding`, **S14** `wiki-blob-detection`, **S15** `wiki-edge-detection`, **S16** `wiki-template-matching`
 
 Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi lập đề cương.
 
@@ -23,8 +24,8 @@ Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi l
 | Số pixel và độ phân giải không gian; trường nhìn; mm trên pixel | S8, S11, S1 | `02-anh-so/02-do-phan-giai-va-truong-nhin` |
 | Chiếu sáng: nền, khuếch tán, trường sáng, trường tối; màu ánh sáng, lọc, phân cực | S2, S1 | `03-chieu-sang-va-ong-kinh/01-cac-kieu-chieu-sang` |
 | Tiêu cự, trường nhìn, khoảng cách làm việc; góc nhìn; khẩu độ, số f và độ sâu trường ảnh | S1, S11, S12, S7 | `03-chieu-sang-va-ong-kinh/02-ong-kinh-va-do-sau-truong-anh` |
-| Luồng xử lý: chụp, tiền xử lý, định vị, đo hoặc kiểm tra, quyết định, gửi kết quả | S4, S1 | `04-xu-ly-anh-co-ban/01-luong-xu-ly-cua-he-vision` |
-| Phân ngưỡng, blob, tìm cạnh, so khớp mẫu, đọc mã, OCR | S4, S1 | `04-xu-ly-anh-co-ban/02-cac-cong-cu-xu-ly-co-ban` |
+| Luồng xử lý: chụp, tiền xử lý, định vị, đo hoặc kiểm tra, quyết định, gửi kết quả | S4, S1, S9 | `04-xu-ly-anh-co-ban/01-luong-xu-ly-cua-he-vision` |
+| Phân ngưỡng, blob, tìm cạnh, so khớp mẫu, đọc mã, OCR | S4, S13, S14, S15, S16, S1 | `04-xu-ly-anh-co-ban/02-cac-cong-cu-xu-ly-co-ban` |
 
 ## Ghi chú
 - Trang của Teledyne và Edmund Optics chặn tải tự động khi soạn khóa; sách Szeliski cần đăng ký mới tải được. Khóa này dựa trên tài liệu của Keyence, NI, tiêu chuẩn EMVA 1288 và các bài viết công khai.

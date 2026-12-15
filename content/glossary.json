@@ -321,5 +321,7 @@
   { "id": "bright-field", "vi": "Chiếu sáng trường sáng", "en": "Bright field lighting", "zh": "明场照明", "pinyin": "míngchǎng zhàomíng" },
   { "id": "optical-filter", "vi": "Kính lọc", "en": "Optical filter", "zh": "滤光片", "pinyin": "lǜguāngpiàn" },
   { "id": "polarizer", "vi": "Kính phân cực", "en": "Polarizer", "zh": "偏振片", "pinyin": "piānzhènpiàn" },
-  { "id": "f-number", "vi": "Số f", "en": "f-number", "zh": "光圈值", "pinyin": "guāngquānzhí" }
+  { "id": "f-number", "vi": "Số f", "en": "f-number", "zh": "光圈值", "pinyin": "guāngquānzhí" },
+  { "id": "image-segmentation", "vi": "Phân vùng ảnh", "en": "Image segmentation", "zh": "图像分割", "pinyin": "túxiàng fēngē" },
+  { "id": "pixel-counting", "vi": "Đếm pixel", "en": "Pixel counting", "zh": "像素计数", "pinyin": "xiàngsù jìshù" }
 ]
