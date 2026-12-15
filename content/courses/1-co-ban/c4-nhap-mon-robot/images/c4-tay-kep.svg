@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" font-family="sans-serif" font-size="13">
+<rect width="640" height="200" fill="#fff"/>
+<rect x="20" y="30" width="140" height="130" rx="8" fill="#eef3fb" stroke="#333"/><text x="90" y="55" text-anchor="middle" font-weight="bold">Va chạm</text>
+<text x="90" y="125" text-anchor="middle" font-size="11">hàm, móng ôm vật</text><text x="90" y="143" text-anchor="middle" font-size="11">hai ngón, ba ngón</text>
+<rect x="175" y="30" width="140" height="130" rx="8" fill="#f4f4f4" stroke="#333"/><text x="245" y="55" text-anchor="middle" font-weight="bold">Xuyên</text>
+<text x="245" y="125" text-anchor="middle" font-size="11">kim, móc đâm vào</text><text x="245" y="143" text-anchor="middle" font-size="11">vải, sợi carbon</text>
+<rect x="330" y="30" width="140" height="130" rx="8" fill="#eef3fb" stroke="#333"/><text x="400" y="55" text-anchor="middle" font-weight="bold">Hút</text>
+<text x="400" y="125" text-anchor="middle" font-size="11">chân không, từ,</text><text x="400" y="143" text-anchor="middle" font-size="11">giác hút, nam châm</text>
+<rect x="485" y="30" width="140" height="130" rx="8" fill="#f4f4f4" stroke="#333"/><text x="555" y="55" text-anchor="middle" font-weight="bold">Dính</text>
+<text x="555" y="125" text-anchor="middle" font-size="11">keo, đóng băng</text><text x="555" y="143" text-anchor="middle" font-size="11">thực phẩm</text>
+<path d="M60,75 v30 h20 M120,75 v30 h-20" stroke="#333" stroke-width="3" fill="none"/><rect x="80" y="90" width="20" height="18" fill="#c4532d"/>
+<path d="M215,75 l0,25 M235,75 l0,25 M255,75 l0,25" stroke="#333" stroke-width="2"/><rect x="200" y="100" width="70" height="8" fill="#c4532d"/>
+<path d="M375,80 L430,80 L420,98 L385,98 Z" fill="#fff" stroke="#333"/><rect x="370" y="98" width="70" height="8" fill="#c4532d"/>
+<rect x="530" y="80" width="40" height="15" fill="#99c" /><rect x="520" y="95" width="60" height="10" fill="#c4532d"/>
+<text x="320" y="190" text-anchor="middle" font-size="12">tay kẹp công nghiệp thường dùng: cơ khí (va chạm), giác hút, nam châm</text>
+</svg>

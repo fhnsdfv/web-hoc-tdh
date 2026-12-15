@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 228" font-family="sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<rect width="640" height="228" fill="#fff"/>
+<rect x="20" y="25" width="330" height="34" rx="6" fill="#f4f4f4" stroke="#333"/><text x="35" y="47" font-size="12">Cần hướng dụng cụ bất kỳ (hàn, sơn)?</text>
+<line x1="350" y1="42" x2="410" y2="42" stroke="#333" marker-end="url(#a)"/><rect x="412" y="25" width="200" height="34" rx="6" fill="#eef3fb" stroke="#1f62d0"/><text x="512" y="47" text-anchor="middle" font-size="12" font-weight="bold">Khớp nối 6 trục</text>
+<rect x="20" y="70" width="330" height="34" rx="6" fill="#f4f4f4" stroke="#333"/><text x="35" y="92" font-size="12">Lắp ráp từ trên xuống, cần cứng theo Z?</text>
+<line x1="350" y1="87" x2="410" y2="87" stroke="#333" marker-end="url(#a)"/><rect x="412" y="70" width="200" height="34" rx="6" fill="#eef3fb" stroke="#1f62d0"/><text x="512" y="92" text-anchor="middle" font-size="12" font-weight="bold">SCARA</text>
+<rect x="20" y="115" width="330" height="34" rx="6" fill="#f4f4f4" stroke="#333"/><text x="35" y="137" font-size="12">Vật nhẹ, cần rất nhanh?</text>
+<line x1="350" y1="132" x2="410" y2="132" stroke="#333" marker-end="url(#a)"/><rect x="412" y="115" width="200" height="34" rx="6" fill="#eef3fb" stroke="#1f62d0"/><text x="512" y="137" text-anchor="middle" font-size="12" font-weight="bold">Delta</text>
+<rect x="20" y="160" width="330" height="34" rx="6" fill="#f4f4f4" stroke="#333"/><text x="35" y="182" font-size="12">Tải nặng, chạy dọc nhiều máy?</text>
+<line x1="350" y1="177" x2="410" y2="177" stroke="#333" marker-end="url(#a)"/><rect x="412" y="160" width="200" height="34" rx="6" fill="#eef3fb" stroke="#1f62d0"/><text x="512" y="182" text-anchor="middle" font-size="12" font-weight="bold">Gantry (Descartes)</text>
+<text x="320" y="220" text-anchor="middle" font-size="11">sau đó kiểm tra tải trọng (cả tay kẹp), tầm với, độ lặp lại, chu kỳ</text>
+</svg>
