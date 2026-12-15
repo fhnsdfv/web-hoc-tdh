@@ -30,7 +30,7 @@ Khóa hoặc bài chưa có nội dung hiện mờ, không bấm vào được. 
 | C2 | Cảm biến và cơ cấu chấp hành | Cơ bản | Chờ duyệt |
 | C3 | PLC cơ bản | Cơ bản | Chờ duyệt |
 | C4 | Nhập môn robot công nghiệp | Cơ bản | Chờ duyệt |
-| C5 | Nhập môn xử lý ảnh | Cơ bản | Chưa làm |
+| C5 | Nhập môn xử lý ảnh | Cơ bản | Chờ duyệt |
 | T1 | Lập trình PLC trung cấp | Trung cấp | Chưa làm |
 | T2 | Điều khiển chuyển động | Trung cấp | Chưa làm |
 | T3 | Truyền thông công nghiệp và HMI/SCADA | Trung cấp | Chưa làm |
