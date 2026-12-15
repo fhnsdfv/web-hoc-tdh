@@ -401,5 +401,17 @@
   { "id": "circular-motion", "vi": "Chuyển động tròn", "en": "Circular motion", "zh": "圆弧运动", "pinyin": "yuánhú yùndòng" },
   { "id": "fly-by-point", "vi": "Điểm bay (zone)", "en": "Fly-by point", "zh": "过渡点", "pinyin": "guòdùdiǎn" },
   { "id": "motors-on", "vi": "Bật động cơ robot (motors on)", "en": "Motors on", "zh": "伺服上电", "pinyin": "cìfú shàngdiàn" },
-  { "id": "program-number", "vi": "Số chương trình", "en": "Program number", "zh": "程序号", "pinyin": "chéngxùhào" }
+  { "id": "program-number", "vi": "Số chương trình", "en": "Program number", "zh": "程序号", "pinyin": "chéngxùhào" },
+  { "id": "global-shutter", "vi": "Màn trập toàn cục", "en": "Global shutter", "zh": "全局快门", "pinyin": "quánjú kuàimén" },
+  { "id": "rolling-shutter", "vi": "Màn trập cuốn", "en": "Rolling shutter", "zh": "卷帘快门", "pinyin": "juǎnlián kuàimén" },
+  { "id": "exposure-time", "vi": "Thời gian phơi sáng", "en": "Exposure time", "zh": "曝光时间", "pinyin": "bàoguāng shíjiān" },
+  { "id": "motion-blur", "vi": "Nhòe do chuyển động", "en": "Motion blur", "zh": "运动模糊", "pinyin": "yùndòng móhu" },
+  { "id": "strobe-lighting", "vi": "Đèn chớp", "en": "Strobe (flash) lighting", "zh": "频闪照明", "pinyin": "pínshǎn zhàomíng" },
+  { "id": "lens-distortion", "vi": "Méo ảnh do ống kính", "en": "Lens distortion", "zh": "镜头畸变", "pinyin": "jìngtóu jībiàn" },
+  { "id": "telecentric-lens", "vi": "Ống kính telecentric", "en": "Telecentric lens", "zh": "远心镜头", "pinyin": "yuǎnxīn jìngtóu" },
+  { "id": "camera-calibration", "vi": "Hiệu chuẩn camera", "en": "Camera calibration", "zh": "相机标定", "pinyin": "xiàngjī biāodìng" },
+  { "id": "calibration-target", "vi": "Tấm hiệu chuẩn", "en": "Calibration target", "zh": "标定板", "pinyin": "biāodìngbǎn" },
+  { "id": "subpixel", "vi": "Dưới pixel (subpixel)", "en": "Subpixel", "zh": "亚像素", "pinyin": "yàxiàngsù" },
+  { "id": "data-matrix", "vi": "Mã Data Matrix", "en": "Data Matrix", "zh": "DM 码", "pinyin": "DM mǎ" },
+  { "id": "region-of-interest", "vi": "Vùng quan tâm (ROI)", "en": "Region of interest (ROI)", "zh": "感兴趣区域", "pinyin": "gǎnxìngqù qūyù" }
 ]

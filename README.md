@@ -35,7 +35,7 @@ Khóa hoặc bài chưa có nội dung hiện mờ, không bấm vào được. 
 | T2 | Điều khiển chuyển động | Trung cấp | Chờ duyệt |
 | T3 | Truyền thông công nghiệp và HMI/SCADA | Trung cấp | Chờ duyệt |
 | T4 | Lập trình robot công nghiệp | Trung cấp | Chờ duyệt |
-| T5 | Xử lý ảnh ứng dụng | Trung cấp | Chưa làm |
+| T5 | Xử lý ảnh ứng dụng | Trung cấp | Chờ duyệt |
 | T6 | Điều khiển quá trình và PID | Trung cấp | Chưa làm |
 | N1 | PLC nâng cao | Nâng cao | Chờ duyệt |
 | N2 | Chuyển động nâng cao | Nâng cao | Chưa làm |

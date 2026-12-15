@@ -2,7 +2,7 @@
   "code": "t5",
   "title": "Xử lý ảnh ứng dụng",
   "level": 2,
-  "status": "chua-lam",
+  "status": "cho-duyet",
   "overview": "Thiết kế một hệ vision chạy ổn định trên dây chuyền.",
   "objectives": [
     "Chọn camera (độ phân giải, tốc độ, màn trập) và ống kính (tiêu cự, FOV, độ sâu trường)",
@@ -18,5 +18,45 @@
   ],
   "prerequisites": [
     "c5"
+  ],
+  "hours": 12,
+  "sources": [
+    "ni-mv-lighting",
+    "keyence-what-is-mv",
+    "basler-shutter-types",
+    "basler-exposure-time",
+    "basler-triggered-acquisition",
+    "emva-1288",
+    "wiki-angle-of-view",
+    "wiki-depth-of-field",
+    "wiki-distortion-optics",
+    "wiki-telecentric-lens",
+    "wiki-camera-resectioning",
+    "wiki-machine-vision",
+    "wiki-thresholding",
+    "wiki-blob-detection",
+    "wiki-edge-detection",
+    "wiki-template-matching",
+    "wiki-data-matrix",
+    "wiki-ocr",
+    "wiki-barcode-reader"
+  ],
+  "chapters": [
+    {
+      "dir": "01-chon-camera",
+      "title": "Chọn camera"
+    },
+    {
+      "dir": "02-chon-ong-kinh",
+      "title": "Chọn ống kính"
+    },
+    {
+      "dir": "03-chieu-sang-theo-be-mat",
+      "title": "Chiếu sáng theo bề mặt vật"
+    },
+    {
+      "dir": "04-thuat-toan-va-hieu-chuan",
+      "title": "Thuật toán, đọc mã và hiệu chuẩn"
+    }
   ]
 }

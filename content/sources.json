@@ -1209,5 +1209,63 @@
     "url": "https://en.wikipedia.org/wiki/Teach_pendant",
     "type": "bai-viet",
     "lang": "en"
+  },
+  {
+    "id": "basler-shutter-types",
+    "title": "Electronic Shutter Types (Basler Product Documentation)",
+    "author": "Basler AG",
+    "url": "https://docs.baslerweb.com/electronic-shutter-types",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "basler-exposure-time",
+    "title": "Exposure Time (Basler Product Documentation)",
+    "author": "Basler AG",
+    "url": "https://docs.baslerweb.com/exposure-time",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-camera-resectioning",
+    "title": "Camera resectioning",
+    "url": "https://en.wikipedia.org/wiki/Camera_resectioning",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-distortion-optics",
+    "title": "Distortion (optics)",
+    "url": "https://en.wikipedia.org/wiki/Distortion_(optics)",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-telecentric-lens",
+    "title": "Telecentric lens",
+    "url": "https://en.wikipedia.org/wiki/Telecentric_lens",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-data-matrix",
+    "title": "Data Matrix",
+    "url": "https://en.wikipedia.org/wiki/Data_Matrix",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-ocr",
+    "title": "Optical character recognition",
+    "url": "https://en.wikipedia.org/wiki/Optical_character_recognition",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-barcode-reader",
+    "title": "Barcode reader",
+    "url": "https://en.wikipedia.org/wiki/Barcode_reader",
+    "type": "bai-viet",
+    "lang": "en"
   }
 ]
