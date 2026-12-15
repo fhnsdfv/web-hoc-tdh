@@ -1102,5 +1102,97 @@
     "url": "https://en.wikipedia.org/wiki/EtherCAT",
     "type": "bai-viet",
     "lang": "en"
+  },
+  {
+    "id": "kuphaldt-lia-networks",
+    "title": "Lessons in Industrial Automation – Digital Data Acquisition and Networks (Digital Data Communication Theory; EIA/TIA-232, 422, 485; Introduction to Modbus)",
+    "author": "Tony R. Kuphaldt",
+    "url": "https://control.com/textbook/digital-data-acquisition-and-networks/modbus/",
+    "type": "sach",
+    "lang": "en",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "kuphaldt-lia-hmi",
+    "title": "Lessons in Industrial Automation – Human-Machine Interfaces (HMIs)",
+    "author": "Tony R. Kuphaldt",
+    "url": "https://control.com/textbook/programmable-logic-controllers/human-machine-interfaces/",
+    "type": "sach",
+    "lang": "en",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "wiki-modbus",
+    "title": "Modbus",
+    "url": "https://en.wikipedia.org/wiki/Modbus",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-rs-485",
+    "title": "RS-485",
+    "url": "https://en.wikipedia.org/wiki/RS-485",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-ethernet-ip",
+    "title": "EtherNet/IP",
+    "url": "https://en.wikipedia.org/wiki/EtherNet/IP",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-profinet",
+    "title": "PROFINET",
+    "url": "https://en.wikipedia.org/wiki/PROFINET",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-cc-link",
+    "title": "CC-Link Industrial Networks",
+    "url": "https://en.wikipedia.org/wiki/CC-Link_Industrial_Networks",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-scada",
+    "title": "SCADA",
+    "url": "https://en.wikipedia.org/wiki/SCADA",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "isa-high-performance-hmi",
+    "title": "The High Performance HMI (Bill R. Hollifield)",
+    "author": "ISA – International Society of Automation",
+    "url": "https://www.isa.org/web/acom/article/the-high-performance-hmi",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "controlcom-going-gray",
+    "title": "Going Gray: A New HMI Standard",
+    "author": "control.com",
+    "url": "https://control.com/technical-articles/going-gray/",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "siemens-recipe-sync",
+    "title": "Synchronizing recipe data (Application Example 109736272)",
+    "author": "Siemens AG",
+    "url": "https://cache.industry.siemens.com/dl/files/272/109736272/att_885980/v1/109736272_DOKU_v10_en.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "maple-ebpro-recipe",
+    "title": "EBPro Recipes (Maple Systems)",
+    "author": "Maple Systems",
+    "url": "https://maplesystems.com/?p=4056",
+    "type": "manual",
+    "lang": "en"
   }
 ]

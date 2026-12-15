@@ -2,7 +2,7 @@
   "code": "t3",
   "title": "Truyền thông công nghiệp và HMI/SCADA",
   "level": 2,
-  "status": "chua-lam",
+  "status": "dang-viet",
   "overview": "Cách các thiết bị trong nhà máy trao đổi dữ liệu với nhau và với người vận hành.",
   "objectives": [
     "RS232, RS485",
@@ -19,5 +19,44 @@
   ],
   "prerequisites": [
     "c3"
+  ],
+  "hours": 12,
+  "sources": [
+    "kuphaldt-lia-networks",
+    "kuphaldt-lia-hmi",
+    "wiki-modbus",
+    "wiki-rs-485",
+    "wiki-ethernet-ip",
+    "wiki-profinet",
+    "wiki-cc-link",
+    "wiki-ethercat",
+    "wiki-scada",
+    "isa-high-performance-hmi",
+    "controlcom-going-gray",
+    "siemens-recipe-sync",
+    "maple-ebpro-recipe",
+    "ad-motion-handbook"
+  ],
+  "chapters": [
+    {
+      "dir": "01-truyen-thong-noi-tiep",
+      "title": "Truyền thông nối tiếp RS-232, RS-485"
+    },
+    {
+      "dir": "02-modbus",
+      "title": "Modbus RTU và Modbus TCP"
+    },
+    {
+      "dir": "03-ethernet-cong-nghiep",
+      "title": "Ethernet công nghiệp"
+    },
+    {
+      "dir": "04-thiet-ke-hmi",
+      "title": "Thiết kế HMI"
+    },
+    {
+      "dir": "05-scada",
+      "title": "SCADA"
+    }
   ]
 }

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-family="sans-serif" font-size="12">
+<rect width="640" height="230" fill="#fff"/>
+<text x="10" y="20" font-weight="bold" font-size="13">RS-232: điểm – điểm, đơn cực</text>
+<rect x="20" y="35" width="80" height="60" rx="4" fill="#f4f4f4" stroke="#333"/><text x="60" y="70" text-anchor="middle">Thiết bị 1</text>
+<rect x="240" y="35" width="80" height="60" rx="4" fill="#f4f4f4" stroke="#333"/><text x="280" y="70" text-anchor="middle">Thiết bị 2</text>
+<path d="M100,48 L240,82 M100,82 L240,48" stroke="#1f62d0"/><path d="M100,90 H240" stroke="#333" stroke-dasharray="3 2"/>
+<text x="170" y="40" text-anchor="middle" font-size="10">TD ↔ RD (đảo chân)</text><text x="170" y="104" text-anchor="middle" font-size="10">mass chung</text>
+<text x="340" y="20" font-weight="bold" font-size="13">RS-485: nhiều trạm, vi sai</text>
+<line x1="350" y1="60" x2="630" y2="60" stroke="#1f62d0" stroke-width="2"/><line x1="350" y1="70" x2="630" y2="70" stroke="#c4532d" stroke-width="2"/>
+<text x="356" y="54" font-size="10" fill="#1f62d0">A (−)</text><text x="356" y="84" font-size="10" fill="#c4532d">B (+)</text>
+<g>
+<rect x="400" y="95" width="60" height="36" rx="4" fill="#eef3fb" stroke="#1f62d0"/><text x="430" y="117" text-anchor="middle" font-size="11">Master</text>
+<rect x="480" y="95" width="60" height="36" rx="4" fill="#eef3fb" stroke="#1f62d0"/><text x="510" y="117" text-anchor="middle" font-size="11">Slave 1</text>
+<rect x="560" y="95" width="60" height="36" rx="4" fill="#eef3fb" stroke="#1f62d0"/><text x="590" y="117" text-anchor="middle" font-size="11">Slave 2</text>
+<path d="M425,60 V95 M435,70 V95 M505,60 V95 M515,70 V95 M585,60 V95 M595,70 V95" stroke="#666"/>
+</g>
+<rect x="350" y="56" width="8" height="18" fill="#999"/><rect x="622" y="56" width="8" height="18" fill="#999"/>
+<text x="490" y="160" text-anchor="middle" font-size="10">điện trở đầu cuối ở hai đầu cáp (cáp dài, tốc độ cao)</text>
+<text x="170" y="150" text-anchor="middle" font-size="11">−3 V trở xuống = 1; +3 V trở lên = 0</text>
+<text x="170" y="168" text-anchor="middle" font-size="11">khoảng cách ngắn</text>
+<text x="490" y="190" text-anchor="middle" font-size="11">chênh A–B: −200 mV = 1; +200 mV = 0</text>
+<text x="490" y="208" text-anchor="middle" font-size="11">tới 1200 m; nối tiếp từng trạm, không đi hình sao</text>
+</svg>
