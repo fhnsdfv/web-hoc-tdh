@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" font-family="sans-serif" font-size="12">
+<rect width="640" height="170" fill="#fff"/>
+<line x1="20" y1="90" x2="620" y2="90" stroke="#333" stroke-width="2"/>
+<rect x="20" y="60" width="14" height="60" fill="#555"/><rect x="606" y="60" width="14" height="60" fill="#555"/>
+<text x="27" y="140" text-anchor="middle" font-size="11">chặn</text><text x="27" y="154" text-anchor="middle" font-size="11">cơ khí</text>
+<text x="613" y="140" text-anchor="middle" font-size="11">chặn</text><text x="613" y="154" text-anchor="middle" font-size="11">cơ khí</text>
+<rect x="60" y="72" width="16" height="16" fill="#c4532d"/><rect x="564" y="72" width="16" height="16" fill="#c4532d"/>
+<text x="68" y="62" text-anchor="middle" fill="#c4532d" font-size="11">giới hạn cứng</text><text x="572" y="62" text-anchor="middle" fill="#c4532d" font-size="11">giới hạn cứng</text>
+<line x1="110" y1="70" x2="110" y2="110" stroke="#1f62d0" stroke-dasharray="4 3" stroke-width="2"/><line x1="530" y1="70" x2="530" y2="110" stroke="#1f62d0" stroke-dasharray="4 3" stroke-width="2"/>
+<text x="110" y="125" text-anchor="middle" fill="#1f62d0" font-size="11">giới hạn mềm</text><text x="530" y="125" text-anchor="middle" fill="#1f62d0" font-size="11">giới hạn mềm</text>
+<rect x="120" y="82" width="400" height="16" fill="#eef3fb"/><text x="320" y="94" text-anchor="middle" font-size="11">vùng làm việc</text>
+<text x="320" y="25" text-anchor="middle" font-size="12">giới hạn mềm chỉ có tác dụng khi đã có gốc (W507)</text>
+</svg>

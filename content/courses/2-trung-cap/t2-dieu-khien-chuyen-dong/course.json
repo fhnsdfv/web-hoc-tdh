@@ -2,7 +2,7 @@
   "code": "t2",
   "title": "Điều khiển chuyển động",
   "level": 2,
-  "status": "dang-viet",
+  "status": "cho-duyet",
   "overview": "Điều khiển vị trí và tốc độ bằng step/servo, phần cốt lõi của máy chính xác.",
   "objectives": [
     "So sánh động cơ step và servo",
