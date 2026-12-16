@@ -1292,5 +1292,85 @@
     "url": "https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller",
     "type": "bai-viet",
     "lang": "en"
+  },
+  {
+    "id": "pilz-functional-safety-poster",
+    "title": "Standards Functional Safety and Risk Assessment – EN ISO 12100, ISO 13849 and EN IEC 62061 (poster 1003920-EN-06)",
+    "author": "Pilz GmbH & Co. KG",
+    "url": "https://www.pilz.com/download/open/Pos_Functional_safety_1003920-EN-06.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "ur-collaborative-safety-functions",
+    "title": "UR e-Series – Safety functions and collaborative operation (User Manual, SW 10.11)",
+    "author": "Universal Robots",
+    "url": "https://www.universal-robots.com/manuals/EN/HTML/SW10_11/Content/prod-usr-man/complianceUR5e/safetyFunctionsAndinterfaces/safety_functions_table2.htm",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "digikey-safety-relay-vs-plc",
+    "title": "Safety Relay or Safety PLC? A System-Level Comparison",
+    "author": "DigiKey TechForum",
+    "url": "https://forum.digikey.com/t/safety-relay-or-safety-plc-a-system-level-comparison/67835",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-opc-ua",
+    "title": "OPC Unified Architecture",
+    "url": "https://en.wikipedia.org/wiki/OPC_Unified_Architecture",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-mes",
+    "title": "Manufacturing execution system",
+    "url": "https://en.wikipedia.org/wiki/Manufacturing_execution_system",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-isa-95",
+    "title": "ANSI/ISA-95",
+    "url": "https://en.wikipedia.org/wiki/ANSI/ISA-95",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-iiot",
+    "title": "Industrial internet of things",
+    "url": "https://en.wikipedia.org/wiki/Industrial_internet_of_things",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-iec-62443",
+    "title": "IEC 62443",
+    "url": "https://en.wikipedia.org/wiki/IEC_62443",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-iso-13849",
+    "title": "ISO 13849",
+    "url": "https://en.wikipedia.org/wiki/ISO_13849",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-iso-10218",
+    "title": "ISO 10218",
+    "url": "https://en.wikipedia.org/wiki/ISO_10218",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-safety-relay",
+    "title": "Safety relay",
+    "url": "https://en.wikipedia.org/wiki/Safety_relay",
+    "type": "bai-viet",
+    "lang": "en"
   }
 ]

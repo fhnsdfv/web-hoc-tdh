@@ -41,7 +41,7 @@ Khóa hoặc bài chưa có nội dung hiện mờ, không bấm vào được. 
 | N2 | Chuyển động nâng cao | Nâng cao | Chưa làm |
 | N3 | Robot nâng cao | Nâng cao | Chờ duyệt |
 | N4 | Xử lý ảnh nâng cao | Nâng cao | Chưa làm |
-| N5 | Hệ thống và an toàn máy | Nâng cao | Chưa làm |
+| N5 | Hệ thống và an toàn máy | Nâng cao | Chờ duyệt |
 
 Trạng thái đi theo thứ tự: Chưa làm → Đề cương → Đang viết → Chờ duyệt → Đã duyệt. Tiến độ các phần xem ở [docs/lo-trinh.md](docs/lo-trinh.md).
 

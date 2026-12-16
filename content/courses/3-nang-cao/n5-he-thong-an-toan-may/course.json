@@ -2,7 +2,7 @@
   "code": "n5",
   "title": "Hệ thống và an toàn máy",
   "level": 3,
-  "status": "chua-lam",
+  "status": "cho-duyet",
   "overview": "Kết nối máy với hệ thống của nhà máy và bảo đảm an toàn theo tiêu chuẩn.",
   "objectives": [
     "OPC UA",
@@ -20,5 +20,47 @@
   ],
   "prerequisites": [
     "t3"
+  ],
+  "hours": 14,
+  "sources": [
+    "pilz-functional-safety-poster",
+    "ur-collaborative-safety-functions",
+    "opc-30050-packml",
+    "isa-tr88-00-02",
+    "lenze-stop-categories",
+    "abb-s4cplus-spec",
+    "digikey-safety-relay-vs-plc",
+    "wiki-opc-ua",
+    "wiki-mes",
+    "wiki-isa-95",
+    "wiki-iiot",
+    "wiki-iec-62443",
+    "wiki-iso-13849",
+    "wiki-iso-10218",
+    "wiki-safety-relay",
+    "wiki-cobot",
+    "wiki-scada"
+  ],
+  "chapters": [
+    {
+      "dir": "01-ket-noi-he-thong",
+      "title": "Kết nối máy với hệ thống nhà máy"
+    },
+    {
+      "dir": "02-an-ninh-mang",
+      "title": "An ninh mạng công nghiệp"
+    },
+    {
+      "dir": "03-danh-gia-rui-ro",
+      "title": "Đánh giá rủi ro và PL yêu cầu"
+    },
+    {
+      "dir": "04-iso-13849-va-thiet-bi-an-toan",
+      "title": "ISO 13849 và thiết bị an toàn"
+    },
+    {
+      "dir": "05-an-toan-robot",
+      "title": "An toàn cell robot và cobot"
+    }
   ]
 }
