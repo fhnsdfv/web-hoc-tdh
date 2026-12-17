@@ -1452,5 +1452,83 @@
     "url": "https://docs.baslerweb.com/blaze-101",
     "type": "manual",
     "lang": "en"
+  },
+  {
+    "id": "codesys-sm3-moveabsolute",
+    "title": "CODESYS SoftMotion SM3_Basic Library – MC_MoveAbsolute (FB)",
+    "author": "CODESYS GmbH",
+    "url": "https://content.helpme-codesys.com/en/libs/SM3_Basic/4.17.0.0/SM3_Basic/POUs/Movement/MC_MoveAbsolute.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "codesys-sm3-gearin",
+    "title": "CODESYS SoftMotion SM3_Basic Library – MC_GearIn (FB)",
+    "author": "CODESYS GmbH",
+    "url": "https://content.helpme-codesys.com/en/libs/SM3_Basic/4.17.0.0/SM3_Basic/POUs/Movement/MasterSlave/MC_GearIn.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "codesys-sm3-camin",
+    "title": "CODESYS SoftMotion SM3_Basic Library – MC_CamIn (FB)",
+    "author": "CODESYS GmbH",
+    "url": "https://content.helpme-codesys.com/en/libs/SM3_Basic/4.17.0.0/SM3_Basic/POUs/Movement/MasterSlave/MC_CamIn.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "codesys-sm3-phasing",
+    "title": "CODESYS SoftMotion SM3_Basic Library – MC_Phasing (FB)",
+    "author": "CODESYS GmbH",
+    "url": "https://content.helpme-codesys.com/en/libs/SM3_Basic/4.17.0.0/SM3_Basic/POUs/Movement/MasterSlave/MC_Phasing.html",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "beckhoff-nc-camming",
+    "title": "TwinCAT 2 NC Camming – Manual (Version 1.0)",
+    "author": "Beckhoff Automation",
+    "url": "https://download.beckhoff.com/download/document/automation/twincat2/legacy/NC_CAMMING_EN.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "omron-i586-1s-servo",
+    "title": "AC Servomotors/Servo Drives 1S-series with Built-in EtherCAT Communications User's Manual (I586)",
+    "author": "OMRON",
+    "url": "https://files.omron.eu/downloads/latest/manual/en/i586_1s_series_users_manual_en.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "ad-sureservo2-tuning",
+    "title": "SureServo2 User Manual – Chapter 5: Tuning",
+    "author": "AutomationDirect",
+    "url": "https://cdn.automationdirect.com/static/manuals/sureservo2manual/ch5.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-cam-mechanism",
+    "title": "Cam (mechanism)",
+    "url": "https://en.wikipedia.org/wiki/Cam_(mechanism)",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-feed-forward",
+    "title": "Feed forward (control)",
+    "url": "https://en.wikipedia.org/wiki/Feed_forward_(control)",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "omron-w508-nj-nx-motion-instructions",
+    "title": "NJ/NX-series Motion Control Instructions Reference Manual (W508)",
+    "author": "OMRON",
+    "url": "https://files.omron.eu/downloads/latest/manual/en/w508_nj_nx-series_motion_control_instructions_reference_manual_en.pdf",
+    "type": "manual",
+    "lang": "en"
   }
 ]

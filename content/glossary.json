@@ -488,5 +488,21 @@
   { "id": "inference", "vi": "Suy luận (chạy mô hình)", "en": "Inference", "zh": "推理", "pinyin": "tuīlǐ" },
   { "id": "training-data", "vi": "Dữ liệu huấn luyện", "en": "Training data", "zh": "训练数据", "pinyin": "xùnliàn shùjù" },
   { "id": "anomaly-detection", "vi": "Phát hiện bất thường", "en": "Anomaly detection", "zh": "异常检测", "pinyin": "yìcháng jiǎncè" },
-  { "id": "cnn", "vi": "Mạng nơ-ron tích chập (CNN)", "en": "Convolutional neural network (CNN)", "zh": "卷积神经网络", "pinyin": "juǎnjī shénjīng wǎngluò" }
+  { "id": "cnn", "vi": "Mạng nơ-ron tích chập (CNN)", "en": "Convolutional neural network (CNN)", "zh": "卷积神经网络", "pinyin": "juǎnjī shénjīng wǎngluò" },
+  { "id": "buffer-mode", "vi": "Chế độ đệm lệnh (Buffer Mode)", "en": "Buffer mode", "zh": "缓冲模式", "pinyin": "huǎnchōng móshì" },
+  { "id": "plcopen-motion", "vi": "Khối hàm chuyển động PLCopen", "en": "PLCopen Motion Control function blocks", "zh": "PLCopen运动控制功能块", "pinyin": "PLCopen yùndòng kòngzhì gōngnéngkuài" },
+  { "id": "velocity-override", "vi": "Hệ số ghi đè tốc độ (override)", "en": "Velocity override", "zh": "速度倍率", "pinyin": "sùdù bèilǜ" },
+  { "id": "axes-group", "vi": "Nhóm trục", "en": "Axes group", "zh": "轴组", "pinyin": "zhóuzǔ" },
+  { "id": "master-axis", "vi": "Trục chủ", "en": "Master axis", "zh": "主轴", "pinyin": "zhǔzhóu" },
+  { "id": "slave-axis", "vi": "Trục tớ", "en": "Slave axis", "zh": "从轴", "pinyin": "cóngzhóu" },
+  { "id": "electronic-gearing", "vi": "Gear điện tử (đồng bộ tỉ số)", "en": "Electronic gearing", "zh": "电子齿轮同步", "pinyin": "diànzǐ chǐlún tóngbù" },
+  { "id": "virtual-axis", "vi": "Trục ảo", "en": "Virtual axis", "zh": "虚拟轴", "pinyin": "xūnǐzhóu" },
+  { "id": "electronic-cam", "vi": "Cam điện tử", "en": "Electronic cam", "zh": "电子凸轮", "pinyin": "diànzǐ tūlún" },
+  { "id": "cam-table", "vi": "Bảng cam", "en": "Cam table", "zh": "凸轮表", "pinyin": "tūlúnbiǎo" },
+  { "id": "motion-law", "vi": "Quy luật chuyển động (biên dạng cam)", "en": "Motion law", "zh": "运动规律", "pinyin": "yùndòng guīlǜ" },
+  { "id": "phase-shift", "vi": "Dời pha", "en": "Phase shift", "zh": "相位偏移", "pinyin": "xiàngwèi piānyí" },
+  { "id": "servo-bandwidth", "vi": "Băng thông đáp ứng servo", "en": "Servo bandwidth", "zh": "伺服响应带宽", "pinyin": "sìfú xiǎngyìng dàikuān" },
+  { "id": "feedforward", "vi": "Điều khiển bù trước (feed-forward)", "en": "Feed-forward", "zh": "前馈", "pinyin": "qiánkuì" },
+  { "id": "resonance", "vi": "Cộng hưởng cơ khí", "en": "Mechanical resonance", "zh": "机械共振", "pinyin": "jīxiè gòngzhèn" },
+  { "id": "notch-filter", "vi": "Bộ lọc chặn dải (notch)", "en": "Notch filter", "zh": "陷波滤波器", "pinyin": "xiànbō lǜbōqì" }
 ]

@@ -2,7 +2,7 @@
   "code": "n2",
   "title": "Chuyển động nâng cao",
   "level": 3,
-  "status": "chua-lam",
+  "status": "cho-duyet",
   "overview": "Phối hợp nhiều trục cho máy tốc độ cao và chính xác cao.",
   "objectives": [
     "Khối hàm PLCopen Motion",
@@ -18,5 +18,42 @@
   ],
   "prerequisites": [
     "t2"
+  ],
+  "hours": 12,
+  "sources": [
+    "omron-w507-nj-nx-motion",
+    "omron-w508-nj-nx-motion-instructions",
+    "codesys-sm3-moveabsolute",
+    "codesys-sm3-gearin",
+    "codesys-sm3-camin",
+    "codesys-sm3-phasing",
+    "beckhoff-nc-camming",
+    "omron-i586-1s-servo",
+    "ad-sureservo2-tuning",
+    "ad-motion-handbook",
+    "wiki-cam-mechanism",
+    "wiki-feed-forward"
+  ],
+  "chapters": [
+    {
+      "dir": "01-noi-lenh-chuyen-dong",
+      "title": "Nối lệnh chuyển động: Buffer Mode, jerk, override"
+    },
+    {
+      "dir": "02-noi-suy-nhieu-truc",
+      "title": "Nhóm trục và nội suy"
+    },
+    {
+      "dir": "03-gear-dien-tu",
+      "title": "Gear điện tử"
+    },
+    {
+      "dir": "04-cam-va-dong-bo",
+      "title": "Cam điện tử và đồng bộ trục"
+    },
+    {
+      "dir": "05-chinh-gain-servo",
+      "title": "Chỉnh gain servo"
+    }
   ]
 }

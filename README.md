@@ -38,7 +38,7 @@ Khóa hoặc bài chưa có nội dung hiện mờ, không bấm vào được. 
 | T5 | Xử lý ảnh ứng dụng | Trung cấp | Chờ duyệt |
 | T6 | Điều khiển quá trình và PID | Trung cấp | Chờ duyệt |
 | N1 | PLC nâng cao | Nâng cao | Chờ duyệt |
-| N2 | Chuyển động nâng cao | Nâng cao | Chưa làm |
+| N2 | Chuyển động nâng cao | Nâng cao | Chờ duyệt |
 | N3 | Robot nâng cao | Nâng cao | Chờ duyệt |
 | N4 | Xử lý ảnh nâng cao | Nâng cao | Chờ duyệt |
 | N5 | Hệ thống và an toàn máy | Nâng cao | Chờ duyệt |
