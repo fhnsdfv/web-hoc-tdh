@@ -76,3 +76,9 @@ Cách đọc bảng:
 - **Khớp 2 và 3** có a khác 0: đó là chiều dài cánh tay trên và cẳng tay (425 mm và 392,2 mm).
 - **Trục 2, 3, 4 song song** với nhau, nên α_2 = α_3 = 0.
 - **Các d** là độ lệch ngang giữa các khớp. Riêng d_1 là chiều cao vai.
+
+## Lưu ý theo hãng
+- Bảng DH lấy từ tài liệu hãng: UR công bố bảng DH cho từng model (ví dụ UR5e ở trên). Hãng dùng DH chuẩn hay DH cải tiến thì công thức khác nhau; đọc kỹ quy ước trước khi dùng.
+- Bộ điều khiển robot tự làm động học; bảng DH cần khi mô phỏng, lập trình offline, kiểm tra tính toán.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

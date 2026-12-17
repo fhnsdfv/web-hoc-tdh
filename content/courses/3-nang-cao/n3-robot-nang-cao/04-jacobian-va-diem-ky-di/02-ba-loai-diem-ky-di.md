@@ -53,3 +53,5 @@ Liên hệ với các bài trước:
 ## Lưu ý theo hãng
 - **ABB:** `ConfL \On` kiểm tra để trục 1, 4, 6 không quay quá 180° trong một chuyển động thẳng. Đây là một cách phát hiện sớm việc đi qua điểm kỳ dị hoặc đổi cấu hình (manual RAPID, `confdata`).
 - **Beckhoff (TF5240):** gọi tên 3 loại là wrist singularity, elbow singularity, shoulder singularity. Định nghĩa đúng như bảng trên.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

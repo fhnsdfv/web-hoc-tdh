@@ -66,3 +66,8 @@ Dùng bảng DH chuẩn của UR5e (bài 2.2), tính tư thế mặt bích ở h
 - z = d1 + 0,425 + 0,3922 + d5 = **1,0794 m**
 
 Mẹo dùng khi làm thực tế: nhập bảng DH vào bảng tính hoặc phần mềm, cho mọi khớp bằng 0 rồi so với hình vẽ kích thước của hãng. Nếu sai dấu hoặc lệch đúng một chiều dài khâu, thường là do nhầm DH chuẩn với DH cải tiến, hoặc do vị trí 0 của hãng khác vị trí 0 trong bảng DH.
+
+## Lưu ý theo hãng
+- Kích thước dùng trong ví dụ là của UR5e; model khác (UR3e, UR10e…) hoặc hãng khác có bảng DH riêng, tra tài liệu hãng.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

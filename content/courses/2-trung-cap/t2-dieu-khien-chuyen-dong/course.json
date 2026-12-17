@@ -33,7 +33,9 @@
     "wiki-rotary-encoder",
     "wiki-incremental-encoder",
     "posital-incremental-interface",
-    "inovance-h5u-app-guidance"
+    "inovance-h5u-app-guidance",
+    "omron-w501-nj-nx-software",
+    "plcopen-coding-guidelines"
   ],
   "chapters": [
     {

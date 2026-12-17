@@ -52,7 +52,7 @@ Manual lưu ý về **thời gian tăng tốc**: phải giới hạn tốc độ
 ## Ví dụ trên máy thực tế
 **Băng tải chạy bằng MD200: nút Start/Stop nối vào đầu vào số, tốc độ đặt bằng biến trở 0–10 V từ PLC:**
 1. Nhập thông số nhãn động cơ vào F1-01 đến F1-05, chạy dò thông số động cơ nếu tải cho phép.
-2. F0-01 = 0 (SVC) nếu một biến tần chạy một động cơ và cần điều khiển chất lượng cao; hoặc 2 (V/f) cho tải đơn giản.
+2. F0-01 = 0 (SVC) nếu một biến tần chạy một động cơ và cần điều khiển chất lượng cao (SVC chỉ có ở model MD200 ba pha); hoặc 2 (V/f) cho tải đơn giản hoặc khi một biến tần chạy nhiều động cơ.
 3. F0-02 = **1** (lệnh từ đầu nối).
 4. F0-03 = **2** (tần số từ AI1).
 5. F0-10 = 50 Hz; F0-14 = tần số nhỏ nhất mà băng tải được phép chạy.

@@ -64,3 +64,5 @@ Nếu viết toàn bộ bằng đường thẳng, chương trình chậm hơn v�
   - `MoveL`: thẳng.
   - `MoveC`: cung tròn.
   - `MoveAbsJ`: chuyển động tới bộ góc khớp tuyệt đối.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

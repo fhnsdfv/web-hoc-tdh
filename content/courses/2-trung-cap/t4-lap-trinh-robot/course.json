@@ -38,7 +38,9 @@
     "controlcom-robot-plc-handshake",
     "ur-what-is-singularity",
     "robodk-robomath",
-    "abb-irb120-product-manual"
+    "abb-irb120-product-manual",
+    "robodk-collision-avoidance",
+    "wiki-cobot"
   ],
   "chapters": [
     {

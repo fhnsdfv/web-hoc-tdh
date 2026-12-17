@@ -76,3 +76,8 @@ Bố trí một cell gắp–đặt dùng cobot:
 - Không đặt điểm gắp ngay phía trên đế robot.
 - Nếu buộc phải làm việc gần cột giữa, dùng chuyển động khớp (MoveJ theo góc khớp) thay cho đường thẳng. Chuyển động khớp không phải đổi tọa độ qua động học nghịch nên không bị ảnh hưởng bởi điểm kỳ dị.
 - UR còn gợi ý đổi cách lắp robot để cột giữa nằm ngang, ra xa vùng làm việc.
+
+## Lưu ý theo hãng
+- Tầm với, vùng làm việc và vùng nên tránh (gần cột giữa) lấy theo tài liệu của từng model robot; UR có hướng dẫn riêng về vùng gần đế (nguồn UR ở trên).
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

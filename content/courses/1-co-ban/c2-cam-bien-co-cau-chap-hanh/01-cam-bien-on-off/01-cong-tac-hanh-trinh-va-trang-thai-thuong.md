@@ -51,4 +51,8 @@ Cảm biến tiệm cận (bài 2) phát hiện vật không cần chạm, nên 
 
 **Đọc bản vẽ:** công tắc áp suất khí ghi "NO, tác động ở 4 bar". Khi chưa có khí (0 bar), tiếp điểm mở. Khi áp suất vượt 4 bar, tiếp điểm đóng. Lúc máy chạy bình thường với 6 bar, tiếp điểm này **đang đóng**, dù trên bản vẽ nó được vẽ mở.
 
+## Lưu ý theo hãng
+- Số tiếp điểm, dòng và điện áp định mức của tiếp điểm, hành trình tác động của công tắc hành trình tra datasheet của hãng.
+- Ở PLC, tiếp điểm thường đóng của công tắc vẫn đọc vào một đầu vào số; lệnh tiếp điểm trong chương trình xem khóa C3.
+
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

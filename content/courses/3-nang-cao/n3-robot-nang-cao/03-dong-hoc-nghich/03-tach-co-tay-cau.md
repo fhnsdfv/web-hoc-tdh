@@ -57,3 +57,8 @@ Robot cần đặt TCP tại p = (600, 200, 300) mm, dụng cụ chĩa thẳng x
 - **θ4, θ5, θ6:** giải từ hướng còn thiếu.
 
 Bộ điều khiển làm đúng chuỗi phép tính này cho mọi điểm theo hệ Đề-các, hàng trăm lần mỗi giây khi chạy đường thẳng.
+
+## Lưu ý theo hãng
+- ABB RAPID lưu cấu hình robot của mỗi điểm trong dữ liệu `confdata` của `robtarget` để bộ điều khiển chọn đúng nghiệm động học nghịch (nguồn ABB ở trên).
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

@@ -64,3 +64,8 @@ Cho L1 = 400 mm, L2 = 300 mm, điểm cần tới (346,4; 500) mm. Đây là đi
 Thay (80,57°; −60°) vào động học thuận cũng ra đúng (346,4; 500): cả hai nghiệm đều đúng.
 
 Trên robot SCARA, hai nghiệm này gọi là "tay trái" và "tay phải". Khi lập trình gắp–đặt phải giữ một cấu hình xuyên suốt. Đổi cấu hình giữa chừng làm cánh tay quét một vòng lớn, dễ va vào đồ gá.
+
+## Lưu ý theo hãng
+- Robot SCARA ghi cấu hình tay trái/tay phải bằng dữ liệu cấu hình trong điểm dạy; cách ghi và lệnh đổi cấu hình khác nhau theo hãng, tra manual lập trình robot.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

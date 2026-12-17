@@ -8,7 +8,7 @@ Web được làm **từng phần một**. Mỗi phần có một nhánh và m�
 |---|---|---|---|
 | 0 | Khởi tạo repo: README, `docs/`, `templates/`, `CLAUDE.md`, CI, script kiểm tra nội dung | Repo đúng bố cục, CI chạy được | Chờ merge |
 | 1 | Khung toàn bộ web: trang Lộ trình, Khóa học, Bài học, Tìm kiếm, lưu tiến độ; khung 16 khóa (giới thiệu, mục tiêu, kết quả; chưa có chương và bài) | Web chạy được với đủ 16 khóa, có test | Chờ merge |
-| 2 trở đi | Nội dung theo thứ tự anh chỉ định. Mỗi khóa đi qua: đề cương (chương, tên bài, `coverage.md`) → viết từng bài | Mỗi phần một PR | Đang làm (Phần 2: N3, Phần 3: N1, Phần 5: C1, Phần 6: C2, Phần 7: C3, Phần 8: C4, Phần 9: C5, Phần 10: T1, Phần 11: T2, Phần 12: T3, Phần 13: T4, Phần 14: T5, Phần 15: T6, Phần 16: N5, Phần 17: N4, Phần 18: N2, Phần 19: bổ sung Inovance) |
+| 2 trở đi | Nội dung theo thứ tự anh chỉ định. Mỗi khóa đi qua: đề cương (chương, tên bài, `coverage.md`) → viết từng bài | Mỗi phần một PR | Đang làm (Phần 2: N3, Phần 3: N1, Phần 5: C1, Phần 6: C2, Phần 7: C3, Phần 8: C4, Phần 9: C5, Phần 10: T1, Phần 11: T2, Phần 12: T3, Phần 13: T4, Phần 14: T5, Phần 15: T6, Phần 16: N5, Phần 17: N4, Phần 18: N2, Phần 19: bổ sung Inovance, Phần 20: rà soát) |
 | 4 | Web một file `web-hoc-tdh.html`: tải repo về, nhấp đúp là mở; khóa, bài chưa có nội dung không bấm vào được | Mở được bằng `file://`, có test | Chờ anh duyệt |
 | Cuối | Bật PWA và deploy | Web app cài được lên điện thoại | Chưa làm |
 
@@ -34,6 +34,7 @@ Ghi lại theo thứ tự anh chỉ định, ví dụ: `Phần 2 – Đề cươ
 | 17 | N4 Xử lý ảnh nâng cao: đề cương (5 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
 | 18 | N2 Chuyển động nâng cao: đề cương (5 chương, 10 bài, `coverage.md`), viết đủ 10 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
 | 19 | Bổ sung lưu ý Inovance H5U cho T2, T6, N2 (trục, nội suy, gear, cam, PID), code ST mẫu gear và cam ở N2 | Chờ anh duyệt |
+| 20 | Rà soát toàn bộ nội dung: kiểm tự động cấu trúc, markdown, phép tính, tên lệnh hãng; bổ sung mục "Lưu ý theo hãng" cho 11 bài, chú thích cuối cho N3, khai báo nguồn còn thiếu | Chờ anh duyệt |
 
 ## Quy trình mỗi phần
 1. Tạo nhánh `phan-<số>/<mô-tả>` từ `main` mới nhất.

@@ -91,3 +91,5 @@ TCP đi thẳng 500 mm với v = 0,25 m/s và a = 1,2 m/s². Đây là giá tr�
 - **ABB:** lệnh `AccSet Acc, Ramp` giảm gia tốc khi chở tải dễ vỡ hoặc cần giảm rung.
   - `Acc` là phần trăm gia tốc.
   - `Ramp` là phần trăm tốc độ tăng của gia tốc. Giảm `Ramp` là giới hạn độ giật. Ví dụ `AccSet 100, 50;` làm thời gian để đạt gia tốc dài gấp đôi.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

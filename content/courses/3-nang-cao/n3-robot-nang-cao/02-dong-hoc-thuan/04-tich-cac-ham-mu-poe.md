@@ -69,3 +69,8 @@ Với robot 6 trục như UR5e, viết PoE chỉ cần bản vẽ kích thước
 - Ghi tư thế M của mặt bích khi mọi khớp bằng 0. Với UR5e, theo kết quả bài 2.3, mặt bích ở (−0,8172; −0,2329; 0,0628) m.
 
 Nhờ vậy, khi robot được hiệu chuẩn và trục khớp lệch đi một chút, chỉ cần sửa ω và q của khớp đó. Bộ tham số thay đổi rất nhỏ, không "nhảy" như d trong bảng DH.
+
+## Lưu ý theo hãng
+- Hãng robot thường công bố kích thước theo bảng DH; muốn dùng PoE thì tự lập ω, q, M từ bản vẽ kích thước ở vị trí không.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

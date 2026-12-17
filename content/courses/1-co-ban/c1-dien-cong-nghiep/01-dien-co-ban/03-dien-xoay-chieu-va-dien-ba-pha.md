@@ -66,4 +66,8 @@ P = √3 · U_dây · I_dây · cos φ      (công suất tác dụng, W)
 - Pha–N bằng khoảng điện áp dây chia √3.
 - Nếu một cặp lệch hẳn, nghi ngờ mất pha hoặc lỏng đầu cốt trước khi cấp điện cho động cơ.
 
+## Lưu ý theo hãng
+- Dòng định mức của động cơ luôn lấy theo **nhãn động cơ** của hãng; bảng dòng của ABB chỉ để tham khảo (như đã nêu ở trên).
+- Điện áp, tần số danh định của lưới theo quy định quốc gia; thiết bị nhập khẩu phải kiểm điện áp định mức trên nhãn trước khi đấu.
+
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

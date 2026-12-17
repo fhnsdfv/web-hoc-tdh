@@ -66,3 +66,5 @@ Kết luận thực tế:
 ## Lưu ý theo hãng
 - **ABB:** manual RAPID ghi rằng một số loại robot dùng phương pháp số lặp để tính góc khớp. Với các robot này, dữ liệu cấu hình `confdata` được dùng làm giá trị khởi đầu tốt cho vòng lặp.
 - **Universal Robots:** `get_inverse_kin(x, qnear, maxPositionError, maxOrientationError)` có tham số sai số vị trí và sai số hướng cho phép. Đây là dung sai dừng vòng lặp. `qnear` quyết định nghiệm trả về là nghiệm gần bộ góc nào.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

@@ -79,3 +79,5 @@ Robot dùng đúng phép tính này để biết lỗ đó nằm ở đâu so v�
 - **ABB:**
   - `tooldata` chứa T_FT: vị trí TCP (mm) và hướng của dụng cụ, tính theo hệ mặt bích `tool0`.
   - `wobjdata` là chuỗi 2 bước: `uframe` (bàn, đồ gá) rồi đến `oframe` (phôi).
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

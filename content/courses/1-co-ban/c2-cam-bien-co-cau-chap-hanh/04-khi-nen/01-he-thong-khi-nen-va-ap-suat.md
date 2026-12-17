@@ -64,4 +64,8 @@ Lưu ý: xi lanh vẫn có thể chuyển động khi đã ngắt điện van, n
 3. Kiểm tra đồng hồ về 0. Đẩy thử xi lanh bằng tay (nếu an toàn) để chắc không còn khí.
 4. Ngắt và khóa cả nguồn điện cho van điện từ.
 
+## Lưu ý theo hãng
+- Áp suất làm việc tối đa của xi lanh, van, bộ FRL khác nhau theo hãng và model; tra catalog trước khi đặt áp suất nguồn.
+- Ký hiệu van khí nén trên bản vẽ xem bài van đảo chiều (bài 3 chương này).
+
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

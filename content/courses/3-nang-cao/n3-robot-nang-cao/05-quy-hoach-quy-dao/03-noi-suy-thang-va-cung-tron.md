@@ -53,3 +53,5 @@ Robot dán keo quanh một nắp hộp chữ nhật có 4 góc bo tròn R20:
 - **Universal Robots:**
   - `movec(pose_via, pose_to, a, v, r, mode)`: với `mode = 1`, hướng được giữ cố định so với tiếp tuyến của cung.
   - `movep` chạy với tốc độ dụng cụ không đổi, các góc được nối bằng cung tròn. Hay dùng cho dán keo và hàn.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

@@ -62,3 +62,5 @@ Bộ điều khiển chọn nghiệm theo một trong hai cách:
 - **Universal Robots:**
   - `get_inverse_kin(x, qnear)` trả về nghiệm gần bộ góc `qnear` nhất. Nếu không có `qnear`, hàm trả về nghiệm gần vị trí khớp hiện tại nhất.
   - `get_inverse_kin_has_solution()` kiểm tra xem tư thế có nghiệm hay không.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

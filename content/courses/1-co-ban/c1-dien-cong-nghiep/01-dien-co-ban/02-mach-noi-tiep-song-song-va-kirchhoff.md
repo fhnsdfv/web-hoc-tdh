@@ -51,4 +51,8 @@ Theo phần phân tích hỏng mạch trong sách của Kuphaldt:
 
 **2. Kiểm tra dòng tổng.** Ba cuộn rơ-le mắc song song lấy 25 mA, 25 mA và 40 mA. Theo KCL, dây chung về nguồn mang 25 + 25 + 40 = 90 mA.
 
+## Lưu ý theo hãng
+- Định luật Kirchhoff, mạch nối tiếp và song song là kiến thức chung, không khác nhau theo hãng thiết bị.
+- Dòng tiêu thụ của cuộn rơ-le, cuộn contactor, van điện từ lấy theo datasheet của hãng khi cộng dòng tổng cho nguồn 24 V.
+
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

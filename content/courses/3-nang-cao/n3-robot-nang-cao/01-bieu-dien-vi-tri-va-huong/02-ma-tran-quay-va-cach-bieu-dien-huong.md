@@ -99,3 +99,5 @@ Bài học rút ra:
 - **KUKA, FANUC:**
   - Theo tài liệu RoboDK, KUKA ghi tư thế dạng X, Y, Z, A, B, C, còn FANUC ghi dạng X, Y, Z, W, P, R. Cả hai đều dùng 3 góc.
   - Thứ tự trục quay của từng hãng phải đối chiếu manual chính hãng trước khi đổi số bằng tay.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

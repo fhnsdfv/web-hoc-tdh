@@ -62,3 +62,8 @@ J = ⎡ −L1·sin θ1 − L2·sin(θ1+θ2)   −L2·sin(θ1+θ2) ⎤  =  ⎡ �
 - Khớp 2 không phải gánh mô-men vì khâu 2 chĩa đúng phương của lực: lực đi thẳng qua trục khớp 2.
 
 **Kiểm tra kỳ dị:** định thức det J = L1·L2·sin θ2 bằng 0 khi θ2 = 0° hoặc 180°, tức tay duỗi thẳng hoặc gập hẳn. Đó là hai điểm kỳ dị của tay máy này.
+
+## Lưu ý theo hãng
+- Bộ điều khiển robot tự tính Jacobian khi chạy đường thẳng; cảnh báo hay lỗi khi gần điểm kỳ dị có tên khác nhau theo hãng (xem bài xử lý điểm kỳ dị).
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

@@ -53,3 +53,5 @@ Các điểm gắp và đặt vẫn giữ dừng chính xác để không lệch
 - **Universal Robots (`r`, bán kính bo, đơn vị m):**
   - Các lệnh `movej`, `movel`, `movep` đều có tham số `r`. Đặt `r` khác 0 thì robot không dừng ở điểm đó.
   - Với Motion Version 1, nếu vùng bo của một lệnh chồng lên vùng bo của điểm trước hoặc sau, lệnh đó bị **bỏ qua** và robot báo cảnh báo "Overlapping Blends".
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

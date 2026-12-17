@@ -57,3 +57,5 @@ Robot gắp chi tiết từ một khay đặt trên bàn:
   - TCP khai báo trong `tooldata` (trường `tframe`, tính theo hệ mặt bích `tool0`).
   - Hệ phôi khai báo trong `wobjdata`, gồm 2 lớp: `uframe` (bàn, đồ gá) và `oframe` (phôi đặt trên đồ gá).
 - **Universal Robots:** tư thế ghi là `p[x, y, z, ax, ay, az]`. Vị trí tính bằng mét, 3 số sau là hướng dạng trục–góc (radian). TCP khai báo bằng `set_tcp(pose)`.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

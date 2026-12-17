@@ -51,3 +51,5 @@ Một cell dán keo viền cửa kính có robot báo lỗi giữa đường:
   - `SingArea \LockAxis4;` khóa trục 4 ở 0° hoặc ±180° để tránh vấn đề khi trục 5 gần 0. Điểm đích nếu không được dạy với trục 4 ở các góc đó sẽ đạt được với hướng dụng cụ khác đi. Nếu trục 4 lúc bắt đầu lệch hơn 2° so với góc khóa, chuyển động đầu tiên chạy như `\Wrist`.
   - `SingArea \Off;` không cho hướng dụng cụ lệch. Khi đi qua điểm kỳ dị, một hoặc nhiều trục có thể quay quét, làm giảm tốc độ TCP.
 - **Universal Robots:** bài viết hướng dẫn của UR khuyên dùng MoveJ với tùy chọn "Use joint angles" thay cho MoveL khi phải làm việc gần cột quanh trục đế.
+
+<!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->
