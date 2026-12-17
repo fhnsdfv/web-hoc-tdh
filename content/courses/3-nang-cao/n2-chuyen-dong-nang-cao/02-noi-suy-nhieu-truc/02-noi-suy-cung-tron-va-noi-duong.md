@@ -1,6 +1,6 @@
 ---
 title: "Nội suy cung tròn và nối nhiều đoạn đường"
-sources: [omron-w507-nj-nx-motion, ad-motion-handbook, omron-w508-nj-nx-motion-instructions]
+sources: [omron-w507-nj-nx-motion, ad-motion-handbook, omron-w508-nj-nx-motion-instructions, inovance-h5u-app-guidance]
 terms: [circular-interpolation, axes-group, buffer-mode, blending]
 verified: false
 ---
@@ -54,5 +54,11 @@ Nếu đường đi không phải đoạn thẳng hay cung (ví dụ đường c
 ## Lưu ý theo hãng
 - Lệnh cung tròn trên Omron là **MC_MoveCircular2D** (W508): `CircAxes` chọn hai trục, `CircMode` = `_mcBorder`, `_mcCenter` hoặc `_mcRadius`, `AuxPoint` là điểm đi qua, tâm hoặc bán kính (bán kính đặt ở phần tử đầu), `EndPoint` là điểm cuối, `PathChoice` = `_mcCW` hoặc `_mcCCW`.
 - Giới hạn 7 lệnh đệm, Transition Mode số 10, Correction Allowance Ratio là của Omron NJ/NX (W507). Hãng khác có số ô đệm và kiểu chuyển tiếp riêng.
+- **Inovance H5U, MC_MoveCircular** (H5U Application Guidance):
+  - `CircAxes`: 0 = mặt XY, 1 = YZ, 2 = XZ; các trục còn lại chạy thẳng như trục phụ.
+  - `CircMode`: 0 = ba điểm (đầu, điểm đi qua, cuối; nếu đầu trùng cuối thì thành **vòng tròn** đường kính là khoảng đầu – điểm đi qua; ba điểm thẳng hàng thì không tạo được cung), 1 = tâm (nếu R đầu ≠ R cuối thì lấy R trung bình, chọn tâm mới gần tâm đặt, nằm trong dung sai `AuxPoint[3]`), 2 = bán kính (âm → cung dài, dương → cung ngắn, giống Omron).
+  - `PathChoice`: 0 = CW, 1 = CCW.
+  - `BufferMode` của MC_MoveLinear/MC_MoveCircular: 0 = hủy, không chuyển tiếp; 1 = đệm, không chuyển tiếp; 2 = giữ tốc độ lệnh trước (tốc độ từng trục vẫn có thể nhảy, ví dụ sau cung tròn); 3 = chuyển tiếp góc: lệnh sau chạy ngay khi lệnh trước bắt đầu giảm tốc, tốc độ mỗi trục bằng tổng hai thành phần nên liên tục.
+  - Mỗi nhóm trục đệm được tới **8** đường.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

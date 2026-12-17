@@ -32,7 +32,8 @@
     "wiki-ethercat",
     "wiki-rotary-encoder",
     "wiki-incremental-encoder",
-    "posital-incremental-interface"
+    "posital-incremental-interface",
+    "inovance-h5u-app-guidance"
   ],
   "chapters": [
     {

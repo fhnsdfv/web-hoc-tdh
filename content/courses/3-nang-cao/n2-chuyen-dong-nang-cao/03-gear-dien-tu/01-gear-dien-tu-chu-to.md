@@ -1,6 +1,6 @@
 ---
 title: "Gear điện tử: trục chủ, trục tớ và tỉ số"
-sources: [omron-w507-nj-nx-motion, omron-w508-nj-nx-motion-instructions, codesys-sm3-gearin, ad-motion-handbook]
+sources: [omron-w507-nj-nx-motion, omron-w508-nj-nx-motion-instructions, codesys-sm3-gearin, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [master-axis, slave-axis, electronic-gearing, virtual-axis]
 verified: false
 ---
@@ -57,8 +57,35 @@ Dùng khi vị trí tương đối giữa hai trục quan trọng (dao cắt ph�
 - Băng nhận không cần khớp vị trí → MC_GearIn đủ. Nếu sau này cần đặt sản phẩm đúng vào khay đã chia sẵn → chuyển sang MC_GearInPos hoặc cam (chương 4).
 - Trục chủ là servo thì chọn được vị trí lệnh hoặc vị trí thực. Nếu băng cấp do biến tần chạy, có gắn encoder, thì khai báo trục encoder và lấy **vị trí thực** của nó làm trục chủ (AutomationDirect gọi là *encoder following*).
 
+**Code ST mẫu (Omron NJ/NX, tên biến theo W508):**
+```
+(* Băng nhận chạy theo băng cấp, nhanh hơn 5 % *)
+GearIn_Nhan(Master := Axis_BangCap, Slave := Axis_BangNhan,
+            Execute := bChayDongBo,
+            RatioNumerator := 105, RatioDenominator := 100,
+            ReferenceType := _mcCommand,      (* vị trí lệnh của trục chủ *)
+            Acceleration := 2000.0, Deceleration := 2000.0, Jerk := 0.0,
+            BufferMode := _mcAborting);
+
+GearOut_Nhan(Slave := Axis_BangNhan, Execute := bDungDongBo,
+             Deceleration := 2000.0);
+
+IF GearIn_Nhan.Error OR GearOut_Nhan.Error THEN
+    bLoiDongBo := TRUE;       (* xử lý lỗi, báo HMI *)
+END_IF;
+(* Chỉ cho băng cấp xả sản phẩm khi GearIn_Nhan.InGear = TRUE *)
+```
+- Đổi tỉ số khi đang chạy: đổi RatioNumerator rồi tạo sườn lên mới cho Execute.
+- Theo CODESYS, gọi FB của trục chủ trước GearIn_Nhan trong cùng chu kỳ.
+
 ## Lưu ý theo hãng
 - Omron: MC_GearIn, MC_GearInPos, MC_GearOut; tên biến (ReferenceType, RatioNumerator, RatioDenominator) theo W507, W508. 
 - CODESYS: MC_GearIn chỉ nhận BufferMode Aborting, Buffered, BlendingPrevious; đầu ra InGear báo đã khớp tỉ số.
+- **Inovance H5U, MC_GearIn** (H5U Application Guidance):
+  - Trục chủ: trục EtherCAT, trục xung, trục encoder bus hoặc encoder nội. Trục tớ: trục EtherCAT hoặc trục xung.
+  - `ReferenceType`: 0 = vị trí đặt chu kỳ trước, 1 = vị trí đặt chu kỳ này, 2 = vị trí phản hồi chu kỳ này.
+  - Chạy lại MC_GearIn để đổi tỉ số.
+  - Có **bộ lọc tốc độ trục chủ**: tốc độ lọc = trung bình có trọng số của 3 chu kỳ gần nhất với hệ số `<Trục>.fFilter[0..2]`, tổng ba hệ số phải bằng 1. Dùng khi tốc độ trục tớ không ổn định (ví dụ trục chủ là encoder).
+  - **MC_GearOut:** Deceleration, `OutMode` 0 = giảm tốc dừng.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

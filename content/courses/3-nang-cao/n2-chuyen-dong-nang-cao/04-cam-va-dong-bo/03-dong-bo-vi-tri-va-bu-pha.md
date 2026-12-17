@@ -1,6 +1,6 @@
 ---
 title: "Định vị đồng bộ, ghép trục và bù pha"
-sources: [omron-w507-nj-nx-motion, codesys-sm3-phasing, ad-motion-handbook]
+sources: [omron-w507-nj-nx-motion, codesys-sm3-phasing, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [master-axis, slave-axis, phase-shift, electronic-cam]
 verified: false
 ---
@@ -60,5 +60,9 @@ Trục chủ và trục tớ khác task chuyển động thì báo lỗi; trục
 ## Lưu ý theo hãng
 - MC_MoveLink, MC_CombineAxes, MC_SyncOffsetPosition, MC_OffsetPosition, MC_PeriodicSyncVariables là lệnh Omron NJ/NX (W507). Tên biến vào chi tiết tra W508.
 - Quy ước dấu của PhaseShift (tớ − chủ) là của CODESYS; hãng khác có thể ngược dấu, tra manual.
+- **Inovance H5U** (H5U Application Guidance):
+  - **MC_Phasing** dời pha trục chủ cho cam hoặc gear; không đổi vị trí trục chủ, chỉ đổi vị trí trục tớ. Nếu chạy trước khi MC_CamIn báo InSync thì lệnh chờ tới InSync. `Mode` = 1: ngừng dời khi tốc độ trục chủ bằng 0.
+  - **MC_MoveSuperImposed:** chồng thêm một quãng lên chuyển động đang chạy (chỉ ở chế độ CSP), dùng được cho bù vị trí.
+  - **MC_TouchProbe:** chụp vị trí theo tín hiệu ngoài (latch) cho bài toán registration.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

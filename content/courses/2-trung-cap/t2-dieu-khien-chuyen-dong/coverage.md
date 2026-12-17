@@ -27,3 +27,4 @@ Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi l
 - Tài liệu PLCopen Motion Control Part 1 trên trang PLCopen không tải được khi soạn khóa. Các lệnh MC_ trong khóa lấy theo manual Omron W507; W501 ghi tập lệnh chuyển động của Omron dựa trên chuẩn PLCopen.
 - Manual tham số servo Inovance không tải được; ví dụ tỉ số bánh răng điện tử dùng app note driver xung ABB e530.
 - Nội suy, cam, gear điện tử nhiều trục, chỉnh gain học ở N2.
+- Bổ sung sau: lưu ý Inovance H5U lấy từ `inovance-h5u-app-guidance` (H5U Application Guidance V1.0, 2021, bản đăng trên trang nhà phân phối).

@@ -1,6 +1,6 @@
 ---
 title: "Điều khiển servo qua EtherCAT"
-sources: [wiki-ethercat, ad-motion-handbook, omron-w507-nj-nx-motion, inovance-h5u-guide]
+sources: [wiki-ethercat, ad-motion-handbook, omron-w507-nj-nx-motion, inovance-h5u-guide, inovance-h5u-app-guidance]
 terms: [ethercat, servo-drive, closed-loop, servo-on, command-unit]
 verified: false
 ---
@@ -47,6 +47,6 @@ W507 lưu ý: nếu truyền thông EtherCAT không ở trạng thái Operationa
 
 ## Lưu ý theo hãng
 - **Omron NJ/NX:** trục EtherCAT cấu hình trong Sysmac Studio; lệnh MC theo W507/W508.
-- **Inovance H5U:** hỗ trợ bus EtherCAT ngoài các trục xung (H5U user guide); số trục EtherCAT và lệnh trục tra manual của H5U.
+- **Inovance H5U:** hỗ trợ bus EtherCAT ngoài các trục xung; H5U-1614MTD tối đa 32 trục bus (H5U user guide). Lệnh trục theo PLCopen: MC_Power, MC_Home, MC_MoveAbsolute, MC_MoveRelative, MC_Jog, MC_Stop, MC_Reset…; cấu hình trục và EtherCAT trong AutoShop (H5U Application Guidance).
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

@@ -1,6 +1,6 @@
 ---
 title: "Tỉ số bánh răng điện tử và đơn vị lệnh"
-sources: [omron-w507-nj-nx-motion, abb-e530-pti-guide]
+sources: [omron-w507-nj-nx-motion, abb-e530-pti-guide, inovance-h5u-app-guidance]
 terms: [electronic-gear-ratio, command-unit, pulses-per-revolution, ball-screw, absolute-encoder]
 verified: false
 ---
@@ -64,5 +64,6 @@ Nếu đặt nhầm driver 10 000 xung/vòng mà PLC vẫn tính 5000: trục ch
 ## Lưu ý theo hãng
 - **Omron NJ/NX:** thông số đổi đơn vị trong Axis Parameters, mục Unit Conversion Settings (W507 5-2-3). Vị trí lệnh sau khi đổi ra xung vượt dải cho phép thì lệnh báo lỗi.
 - **Driver xung:** tên và số hiệu thông số khác nhau theo hãng (e530: P04.14–P04.16); tra manual driver đang dùng.
+- **Inovance H5U:** cấu hình trục có số xung mỗi vòng (`dPulsePreCycle`), quãng bàn máy mỗi vòng (`fDistancePreCycle`), tử số và mẫu số tỉ số (`dNumerator`, `dDenominator`). Đổi khi chạy bằng MC_SetAxisConfigPara (ParameterIndex 100), chỉ khi trục Disabled; đổi xong nên về gốc lại vì vị trí có thể nhảy (H5U Application Guidance).
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

@@ -1,6 +1,6 @@
 ---
 title: "Cam điện tử: bảng cam và lệnh MC_CamIn"
-sources: [omron-w507-nj-nx-motion, codesys-sm3-camin, ad-motion-handbook]
+sources: [omron-w507-nj-nx-motion, omron-w508-nj-nx-motion-instructions, codesys-sm3-camin, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [electronic-cam, cam-table, master-axis, slave-axis]
 verified: false
 ---
@@ -60,9 +60,38 @@ Omron có khái niệm tương tự: **khoảng chạy theo của trục chủ**
 - Khởi động: dùng chế độ vào đồng bộ có đuổi, tránh trục tớ nhảy vị trí khi máy đang ở giữa nhịp.
 - Đoạn chuyển giữa đứng yên và đẩy ra phải chọn **đường cong cam** phù hợp, nếu không sẽ giật (bài sau).
 
+**Code ST mẫu (Omron NJ/NX, tên biến theo W508):**
+```
+(* Trục ảo chạy liên tục làm nhịp máy *)
+MoveVel_Ao(Axis := Axis_Ao, Execute := bChayMay, Velocity := fTocDoNhip,
+           Acceleration := 720.0, Deceleration := 720.0);
+
+(* Trục đẩy chạy cam tuần hoàn theo trục ảo *)
+CamIn_Day(Master := Axis_Ao, Slave := Axis_Day, CamTable := CamDay,
+          Execute := bChayMay AND MoveVel_Ao.InVelocity,
+          Periodic := TRUE,
+          StartMode := _mcRelativePosition,
+          StartPosition := 0.0, MasterStartDistance := 0.0,
+          MasterScaling := 1.0, SlaveScaling := 1.0,
+          MasterOffset := 0.0, SlaveOffset := 0.0,
+          ReferenceType := _mcCommand,
+          BufferMode := _mcAborting);
+
+IF CamIn_Day.InSync THEN
+    bDayDongBo := TRUE;       (* cho phép cấp sản phẩm *)
+END_IF;
+```
+- `CamDay` là biến dữ liệu cam (mảng `_sMC_CAM_REF`) tạo bằng Cam Editor.
+- Các biến tùy chọn khác của MC_CamIn (Direction, CamTransition) để mặc định, chi tiết tra W508; giá trị số trong ví dụ chỉ để minh họa.
+
 ## Lưu ý theo hãng
 - Tên cấu trúc `_sMC_CAM_REF`, các lệnh MC_GenerateCamTable, MC_SaveCamTable, MC_CamMonitor, giới hạn số điểm và số bảng: Omron NJ/NX (W507, W508).
 - Tên `StartMode`, `CamTableID`, `InSync`, `EndOfProfile`, `MC_CamTableSelect`: CODESYS SoftMotion. Hãng khác truyền bảng cam vào MC_CamIn theo cách riêng; tra manual.
 - CODESYS khuyên gọi MC_CamIn **sau** FB điều khiển trục chủ trong cùng chu kỳ.
+- **Inovance H5U** (H5U Application Guidance):
+  - Bảng cam tạo trong cấu hình AutoShop (ElectricCam): tối đa **16 bảng**, H5U chạy đồng thời tối đa **8 cam**, mỗi bảng **361 điểm**; nhập/xuất file CSV. Sửa khi chạy bằng **MC_GenerateCamTable**, lưu bằng **MC_SaveCamTable**.
+  - **MC_CamIn:** `Periodic` 0 = tuần hoàn, khác 0 = chạy số chu kỳ chỉ định; `StartMode` 0 = tuyệt đối, 1 = tương đối, 2 = vào ngay; `StartPosition`, `MasterStartDistance`, hệ số và offset chủ/tớ, `ReferenceType` như MC_GearIn.
+  - Hai mức đồng bộ: **InCam** (trục chủ tới StartPosition, đã lập quan hệ cam nhưng trục tớ chưa chắc chạy) rồi **InSync** (trục chủ tới vị trí bắt đầu, trục tớ bắt đầu bám bảng cam).
+  - Đọc pha, dịch chuyển hiện tại: MC_GetCamTablePhase, MC_GetCamTableDistance.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

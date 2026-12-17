@@ -1,6 +1,6 @@
 ---
 title: "PID trong PLC: dạng phương trình và tính năng thực tế"
-sources: [kuphaldt-lia-pid, omron-w483-cp1e-instructions]
+sources: [kuphaldt-lia-pid, omron-w483-cp1e-instructions, inovance-h5u-app-guidance]
 terms: [pid-control, autotuning, operating-mode, integral-windup, controller-output]
 verified: false
 ---
@@ -52,5 +52,7 @@ Tự chỉnh định của PIDAT dùng phương pháp **chu trình giới hạn*
 
 ## Lưu ý theo hãng
 - Tên lệnh, dạng phương trình, đơn vị thông số khác nhau theo hãng và đời PLC; luôn tra manual lệnh PID trước khi nhập số.
+- **Inovance H5U:** lệnh **PID** dạng FB, vào giá trị đặt và giá trị phản hồi, ra giá trị điều khiển; một vùng thông số bắt đầu từ địa chỉ S4. Chọn chế độ: 0 = PID gia số (incremental), 1 = PID vị trí, 2 = PID chuyên dụng, 3 = PID nhiệt độ, 4 = MPC (máy nén khí), 5 = nhiệt độ quán tính lớn. Thông số mỗi chế độ khác nhau; H5U dùng FB còn H3U dùng lệnh ladder, ngoài ra cách cài gần như giống nhau (H5U Application Guidance).
+- **H5U, chế độ 0:** thời gian lấy mẫu TS 1–32767 ms (phải lớn hơn chu kỳ quét); chiều tác động (thuận/nghịch) ở bit 0 của ACT; lọc đầu vào α 0–99 %; Kp 1–32767 %; thời gian tích phân TI tính theo 100 ms (0 = bỏ I); hệ số vi phân KD 0–100 %, thời gian vi phân tính theo 10 ms; giới hạn trên/dưới đầu ra bật bằng bit 5 của ACT. Phải xóa vùng nội bộ S4+7 … S4+19 trước lần chạy đầu.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

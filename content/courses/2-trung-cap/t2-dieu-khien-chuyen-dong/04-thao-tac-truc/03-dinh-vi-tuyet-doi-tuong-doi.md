@@ -1,6 +1,6 @@
 ---
 title: "Định vị tuyệt đối và tương đối"
-sources: [omron-w507-nj-nx-motion, ad-motion-handbook]
+sources: [omron-w507-nj-nx-motion, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [absolute-positioning, relative-positioning, trapezoidal-profile, in-position, command-unit]
 verified: false
 ---
@@ -47,6 +47,6 @@ Trình tự cần trục đứng yên chính xác trước khi gắp thì không
 
 ## Lưu ý theo hãng
 - **Omron NJ/NX:** MC_MoveAbsolute, MC_MoveRelative, MC_Move (W507 mục 9-1, chi tiết biến vào ở W508).
-- Hệ xung (H5U…): lệnh định vị tuyệt đối, tương đối có tên riêng theo hãng; tra manual lệnh.
+- **Inovance H5U:** MC_MoveAbsolute, MC_MoveRelative dùng cho cả trục xung và trục EtherCAT; `CurveType` 0 = đường T, 1 = đường S; `Direction` (chỉ ở chế độ quay) 0 = dương, 1 = âm, 2 = ngắn nhất, 3 = chiều hiện tại (H5U Application Guidance).
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

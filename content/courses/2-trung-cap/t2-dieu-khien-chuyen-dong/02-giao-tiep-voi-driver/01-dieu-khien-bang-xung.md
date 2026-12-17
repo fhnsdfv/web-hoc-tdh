@@ -1,6 +1,6 @@
 ---
 title: "Điều khiển bằng chuỗi xung"
-sources: [ad-motion-handbook, abb-e530-pti-guide, inovance-h5u-guide]
+sources: [ad-motion-handbook, abb-e530-pti-guide, inovance-h5u-guide, inovance-h5u-app-guidance]
 terms: [pulse-train, pulse-direction, servo-drive, stepper-motor, servo-on]
 verified: false
 ---
@@ -61,7 +61,7 @@ Ngoài đường xung, driver còn cần các tín hiệu I/O: **bật servo** (
 - Đặt 2000 xung/vòng: cần 100 kHz → đạt. Mỗi xung ứng với 10 / 2000 = 0,005 mm, đủ mịn cho phần lớn ứng dụng gắp đặt.
 
 ## Lưu ý theo hãng
-- **Inovance H5U:** 4 trục xung 200 kHz (H5U user guide); lệnh định vị và cách cài trục tra manual lập trình của H5U.
+- **Inovance H5U:** 4 trục xung 200 kHz (H5U user guide). Trục xung nội cài trong AutoShop và điều khiển bằng **cùng bộ FB MC_** như trục EtherCAT (MC_Power, MC_Home, MC_MoveAbsolute…); dạng xung ra là một thông số cấu hình trục, đổi được bằng MC_SetAxisConfigPara (H5U Application Guidance).
 - Kiểu đầu ra (NPN, PNP, vi sai) của PLC phải khớp đầu vào xung của driver; tra sơ đồ đấu dây của cả hai.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

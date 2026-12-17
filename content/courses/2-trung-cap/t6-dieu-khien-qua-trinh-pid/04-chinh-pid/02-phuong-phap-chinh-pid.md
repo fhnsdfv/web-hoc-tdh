@@ -1,6 +1,6 @@
 ---
 title: "Các phương pháp chỉnh PID"
-sources: [kuphaldt-lia-pid, wiki-pid-controller, omron-w483-cp1e-instructions]
+sources: [kuphaldt-lia-pid, wiki-pid-controller, omron-w483-cp1e-instructions, inovance-h5u-app-guidance]
 terms: [pid-tuning, ultimate-gain, autotuning, self-regulating-process, integrating-process, dead-time]
 verified: false
 ---
@@ -57,5 +57,6 @@ Nhiều PLC, bộ điều khiển có **tự chỉnh định**. Ví dụ PIDAT c
 
 ## Lưu ý theo hãng
 - Công thức Ziegler–Nichols cho Kp, τi, τd; nếu bộ điều khiển dùng dải tỉ lệ hoặc lặp lại mỗi phút thì phải đổi đơn vị (PB = 100/Kp; lặp/phút = 1/τi).
+- **Inovance H5U, PID nhiệt độ (chế độ 3):** có **tự chỉnh** (bit 4 của thông số chế độ điều khiển, tự xóa khi xong), tạo ra dải tỉ lệ, thời gian tích phân, vi phân; chọn kiểu: thường (vọt lố vừa phải), chậm (vọt lố nhỏ nhưng tăng nhiệt chậm), nhanh (tăng nhiệt nhanh nhưng vọt lố lớn). Chế độ 0 có bit tự chỉnh nhưng tài liệu ghi hiện chưa hỗ trợ (H5U Application Guidance).
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

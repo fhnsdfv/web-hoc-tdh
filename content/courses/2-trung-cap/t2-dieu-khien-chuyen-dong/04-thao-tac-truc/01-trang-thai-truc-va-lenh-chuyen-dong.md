@@ -1,6 +1,6 @@
 ---
 title: "Trạng thái trục và cách dùng lệnh chuyển động"
-sources: [omron-w507-nj-nx-motion, omron-w501-nj-nx-software]
+sources: [omron-w507-nj-nx-motion, omron-w501-nj-nx-software, inovance-h5u-app-guidance]
 terms: [servo-on, function-block, instance, rising-edge, in-position]
 verified: false
 ---
@@ -77,5 +77,6 @@ END_CASE;
 
 ## Lưu ý theo hãng
 - Tên biến vào/ra của MC_ trên Omron NJ/NX theo W507, W508. Hãng khác theo PLCopen có tên tương tự nhưng có thể khác chi tiết; tra manual của hãng.
+- **Inovance H5U:** quản lý trục theo máy trạng thái PLCopen: MC_Power Enable và Status cùng ON thì trục sẵn sàng; có lỗi → ErrorStop; MC_Reset đưa về Standstill (nếu Status ON) hoặc Disabled; MC_Stop xong (Done ON) và Execute OFF thì về Standstill (H5U Application Guidance).
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

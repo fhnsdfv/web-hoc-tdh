@@ -1,6 +1,6 @@
 ---
 title: "Quy trình chỉnh gain và chống rung cộng hưởng"
-sources: [omron-i586-1s-servo, ad-sureservo2-tuning, ad-motion-handbook]
+sources: [omron-i586-1s-servo, ad-sureservo2-tuning, ad-motion-handbook, inovance-sv660n-flyer]
 terms: [autotuning, inertia-ratio, resonance, notch-filter, stiffness]
 verified: false
 ---
@@ -69,5 +69,6 @@ SureServo2: khi chưa biết tần số cộng hưởng, có thể tăng dần g
 ## Lưu ý theo hãng
 - Tên chức năng (Easy, Advanced, Manual Tuning, Damping Control), số notch filter, dải damping là của Omron 1S (I586); thao tác chi tiết theo I589.
 - Mức băng thông, ngưỡng 200 vòng/phút, 50 : 1 là khuyến nghị SureServo2; hãng khác có ngưỡng riêng.
+- **Inovance SV660N** (brochure SV660N): chỉnh tinh bằng **STune** (tính gain theo mức độ cứng đặt) và **ETune** (tự động chỉnh gain). Thông số chi tiết em chưa có manual để đối chiếu; tra Advanced User Guide SV660N trên trang Inovance.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

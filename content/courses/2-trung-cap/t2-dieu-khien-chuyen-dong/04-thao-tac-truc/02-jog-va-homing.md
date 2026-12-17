@@ -1,6 +1,6 @@
 ---
 title: "JOG và về gốc (homing)"
-sources: [ad-motion-handbook, omron-w507-nj-nx-motion]
+sources: [ad-motion-handbook, omron-w507-nj-nx-motion, inovance-h5u-app-guidance]
 terms: [jog, homing, home-proximity-sensor, z-phase, limit-switch, incremental-encoder, absolute-encoder, home-position]
 verified: false
 ---
@@ -60,5 +60,6 @@ W507 lưu ý gốc đã xác định bị **mất** khi:
 ## Lưu ý theo hãng
 - Số hiệu, tên kiểu homing khác nhau theo hãng và theo driver; tra manual (W507 mục 5-2-9, chương 8 cho Omron).
 - Servo tuyệt đối Omron 1S: gốc xác định lại khi MC_Power bật, sau lần về gốc đầu tiên (W507 mục 8-4).
+- **Inovance H5U:** MC_Home chỉ chạy khi trục Standstill, biến `Position` là offset gốc; kiểu về gốc đặt trong cấu hình trục (trục ảo dùng kiểu CiA 402 số 35). MC_Jog có `JogForward`, `JogBackward`; bật cả hai cùng lúc thì FB báo lỗi nhưng trục không vào ErrorStop (H5U Application Guidance).
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

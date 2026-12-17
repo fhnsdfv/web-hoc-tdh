@@ -1,6 +1,6 @@
 ---
 title: "Đọc hiểu chương trình điều khiển trục"
-sources: [omron-w507-nj-nx-motion, ad-motion-handbook, plcopen-coding-guidelines]
+sources: [omron-w507-nj-nx-motion, ad-motion-handbook, plcopen-coding-guidelines, inovance-h5u-app-guidance]
 terms: [servo-on, homing, jog, absolute-positioning, alarm, function-block, instance, operating-mode]
 verified: false
 ---
@@ -63,6 +63,7 @@ Các số tốc độ, thời gian là minh họa.
 
 ## Lưu ý theo hãng
 - **Omron NJ/NX:** biến trục chứa trạng thái, lỗi và cờ `Homed` (W507). Thư viện FB trục của dự án nên dựng trên các lệnh MC chuẩn.
-- **Hệ xung (H5U…):** lỗi driver thường đọc qua đầu vào số của PLC (chương 2); cách PLC quản lý trạng thái gốc của trục xung tra manual của hãng.
+- **Hệ xung không có bus:** lỗi driver thường đọc qua đầu vào số của PLC (chương 2); cách PLC quản lý trạng thái gốc của trục xung tra manual của hãng.
+- **Inovance H5U:** đọc trạng thái, lỗi trục bằng MC_ReadStatus, MC_ReadAxisError; reset bằng MC_Reset (H5U Application Guidance).
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

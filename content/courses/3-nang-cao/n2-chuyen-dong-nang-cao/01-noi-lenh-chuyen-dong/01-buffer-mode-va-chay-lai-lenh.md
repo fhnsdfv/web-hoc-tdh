@@ -1,6 +1,6 @@
 ---
 title: "Buffer Mode và chạy lại lệnh chuyển động"
-sources: [omron-w507-nj-nx-motion, omron-w508-nj-nx-motion-instructions, codesys-sm3-moveabsolute, ad-motion-handbook]
+sources: [omron-w507-nj-nx-motion, omron-w508-nj-nx-motion-instructions, codesys-sm3-moveabsolute, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [buffer-mode, blending, function-block, plcopen-motion]
 verified: false
 ---
@@ -67,5 +67,6 @@ AutomationDirect: một profile chuyển động có thể tự định nghĩa, 
 ## Lưu ý theo hãng
 - Giá trị Buffer Mode trên Omron (W508): `_mcAborting`, `_mcBuffered`, `_mcBlendingLow`, `_mcBlendingPrevious`, `_mcBlendingNext`, `_mcBlendingHigh`. Danh sách biến được phép đổi khi chạy lại: tra từng lệnh trong W508.
 - CODESYS: instance đang Busy chỉ nhận Aborting. Omron: lệnh nhóm trục không có biến BufferMode chạy như Aborting (W507).
+- **Inovance H5U** (H5U Application Guidance): bảng thông số MC_MoveAbsolute trong tài liệu **không** có BufferMode. Chạy chuỗi điểm dùng **MC_MoveBuffer**: tối đa **16 đoạn**, Position/Velocity/Direction là mảng; `VelocityMode` = 0 thì giảm về 0 rồi mới sang đoạn kế, = 1 thì giữ tốc độ sang đoạn kế; `AbsRelMode` chọn tuyệt đối hay tương đối; đầu ra `Index` cho biết đang ở đoạn nào. Lệnh này có thể bị lệnh chuyển động khác hủy theo máy trạng thái PLCopen.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

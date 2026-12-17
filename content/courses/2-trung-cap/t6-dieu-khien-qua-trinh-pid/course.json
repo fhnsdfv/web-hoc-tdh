@@ -25,7 +25,8 @@
     "kuphaldt-lia",
     "omron-w483-cp1e-instructions",
     "omron-w479-cp1e-hardware",
-    "wiki-pid-controller"
+    "wiki-pid-controller",
+    "inovance-h5u-app-guidance"
   ],
   "chapters": [
     {

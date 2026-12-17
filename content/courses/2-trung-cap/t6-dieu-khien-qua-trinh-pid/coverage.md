@@ -22,3 +22,4 @@ Cột "Nguồn" ghi các nguồn em đã mở và đọc phần liên quan khi l
 ## Ghi chú
 - Kuphaldt (CC BY 4.0) là nguồn chính; số liệu Ziegler–Nichols lấy theo bảng của Kuphaldt.
 - Điều khiển cascade, feedforward, điều khiển quá trình nhiều vòng nằm ngoài phạm vi khóa trung cấp.
+- Bổ sung sau: lưu ý Inovance H5U lấy từ `inovance-h5u-app-guidance` (H5U Application Guidance V1.0, 2021, bản đăng trên trang nhà phân phối).

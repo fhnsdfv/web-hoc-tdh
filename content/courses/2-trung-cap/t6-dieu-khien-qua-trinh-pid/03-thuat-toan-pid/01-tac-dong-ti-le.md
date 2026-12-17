@@ -1,6 +1,6 @@
 ---
 title: "Tác động tỉ lệ (P) và sai lệch tĩnh"
-sources: [kuphaldt-lia-pid, wiki-pid-controller]
+sources: [kuphaldt-lia-pid, wiki-pid-controller, inovance-h5u-app-guidance]
 terms: [pid-control, proportional-gain, proportional-band, offset-error, process-load, setpoint]
 verified: false
 ---
@@ -48,5 +48,6 @@ Số liệu minh họa; sai lệch thực phụ thuộc quá trình.
 
 ## Lưu ý theo hãng
 - Có bộ điều khiển nhập Kp, có bộ nhập PB (%); đổi bằng PB = 100 / Kp. Xem manual lệnh PID của PLC đang dùng.
+- **Inovance H5U:** chế độ 0 nhập Kp theo %; chế độ 3 (nhiệt độ) nhập **dải tỉ lệ**: dải càng nhỏ thì tác động tỉ lệ càng mạnh (H5U Application Guidance).
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

@@ -1,6 +1,6 @@
 ---
 title: "Giới hạn hành trình và sai lệch bám"
-sources: [ad-motion-handbook, omron-w507-nj-nx-motion]
+sources: [ad-motion-handbook, omron-w507-nj-nx-motion, inovance-h5u-app-guidance]
 terms: [overtravel, software-limit, limit-switch, following-error, homing]
 verified: false
 ---
@@ -60,5 +60,6 @@ Các con số trên là minh họa; vị trí thực lấy theo bản vẽ cơ k
 ## Lưu ý theo hãng
 - **Omron NJ/NX:** Limit Settings (W507 5-2-6); đầu vào giới hạn có thể lấy từ đầu vào của driver (drive prohibit).
 - Dừng khẩn cấp, cửa an toàn của trục phải theo yêu cầu an toàn của máy (khóa C1, N5), không dựa vào giới hạn mềm.
+- **Inovance H5U:** giới hạn mềm trong cấu hình trục: `bSoftLimitEnable`, `fPLimit`, `fNLimit` (chế độ thẳng); đổi bằng MC_SetAxisConfigPara (ParameterIndex 200) khi trục Disabled hoặc Standstill (H5U Application Guidance).
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

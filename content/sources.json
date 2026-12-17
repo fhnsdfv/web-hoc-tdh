@@ -1530,5 +1530,21 @@
     "url": "https://files.omron.eu/downloads/latest/manual/en/w508_nj_nx-series_motion_control_instructions_reference_manual_en.pdf",
     "type": "manual",
     "lang": "en"
+  },
+  {
+    "id": "inovance-h5u-app-guidance",
+    "title": "H5U Application Guidance V1.0 (Nov 2021) – Inovance PMTS (bản đăng trên trang nhà phân phối)",
+    "author": "Inovance",
+    "url": "https://operamuhendislik.com/storage/presentable_files/qdw2oomTuZOe9RRHpyqoZo6hoWvansMHYyAjAyPX.pdf",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "inovance-sv660n-flyer",
+    "title": "SV660N Series Servo Drive – Flyer (V0.6)",
+    "author": "Inovance",
+    "url": "https://www.inovance.eu/fileadmin/downloads/Brochures/EN/New_Update-2026/SV660N_FIyer_Spreads_Web_EN_v0.6.pdf",
+    "type": "manual",
+    "lang": "en"
   }
 ]

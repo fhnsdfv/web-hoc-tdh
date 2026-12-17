@@ -1,6 +1,6 @@
 ---
 title: "Nhóm trục và nội suy đường thẳng"
-sources: [omron-w507-nj-nx-motion, ad-motion-handbook]
+sources: [omron-w507-nj-nx-motion, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [axes-group, interpolation, linear-interpolation, jerk]
 verified: false
 ---
@@ -72,5 +72,12 @@ Tham số nhóm trục liên quan: Maximum Interpolation Velocity, Maximum Inter
 ## Lưu ý theo hãng
 - Giới hạn 4 trục mỗi nhóm, tên trạng thái, tên lệnh MC_Group…: theo Omron NJ/NX (W507). Số nhóm tối đa từng CPU tra W507.
 - PLCopen định nghĩa MC_MoveLinearAbsolute, MC_MoveLinearRelative; MC_MoveLinear có MoveMode là lệnh riêng của Omron.
+- **Inovance H5U** (H5U Application Guidance):
+  - Tối đa **8 nhóm trục**; mỗi nhóm 2–4 trục: X, Y, Z (trục tọa độ) và A (trục phụ); trục EtherCAT hoặc trục xung nội.
+  - Không có lệnh bật nhóm riêng: tạo nhóm trong cấu hình AutoShop, bật servo các trục bằng MC_Power rồi chạy lệnh nội suy.
+  - Trục trong nhóm vẫn chạy lệnh đơn trục được, nhưng lệnh đơn trục và lệnh nội suy **loại trừ nhau, không hủy được nhau**.
+  - **MC_MoveLinear** chỉ chạy khi mọi trục trong nhóm Standstill; `AbsRelMode` 0 = tuyệt đối, 1 = tương đối; `Position` là mảng (X, Y, Z, A). Trục A đi thẳng từ đầu tới cuối và tới đích cùng lúc với X/Y/Z.
+  - Chạy lại khi đang Busy → lỗi 9421. Dừng nhóm: **MC_GroupStop** (StopMode 0 = giảm tốc dừng, 1 = dừng ngay), tạm dừng: **MC_GroupPause**.
+  - Trạng thái nhóm đọc ở biến hệ thống `_sMC_GroupInfo` (wState: 1 Disabled, 5 Error Stop, 6 Standstill, 7 Stopping, 8 Synchronous Motion…). Reset lỗi bằng MC_Reset từng trục.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

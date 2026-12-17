@@ -1,6 +1,6 @@
 ---
 title: "Jerk, S-curve và hệ số override"
-sources: [omron-w507-nj-nx-motion, ad-motion-handbook, codesys-sm3-moveabsolute]
+sources: [omron-w507-nj-nx-motion, ad-motion-handbook, codesys-sm3-moveabsolute, inovance-h5u-app-guidance]
 terms: [jerk, s-curve, velocity-override, plcopen-motion]
 verified: false
 ---
@@ -51,5 +51,6 @@ Override hợp cho núm chỉnh tốc độ trên HMI hoặc chạy chậm khi t
 ## Lưu ý theo hãng
 - Dải override 0–500 % và cách xử lý khi tắt override là của Omron NJ/NX (W507). Hãng khác có dải và tên lệnh riêng; tra manual.
 - Biến vào Jerk của Omron dùng chung cho tăng và giảm tốc; CODESYS mô tả Jerk là độ lớn tối đa. Chi tiết profile theo manual từng hãng.
+- **Inovance H5U:** lệnh trục đơn có biến `CurveType`: 0 = đường T (hình thang), 1 = đường S. Tài liệu H5U Application Guidance không mô tả biến đặt jerk bằng số như Omron; chi tiết đường S tra manual H5U.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->
