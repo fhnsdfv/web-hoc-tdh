@@ -11,7 +11,7 @@
   - đầu vào reset đưa PV về SV;
   - CNT đếm 0–9 999 (BCD), CNTX đếm 0–65 535. CNTR đếm lên xuống.
 - **Giữ giá trị:**
-  - giá trị counter giữ qua mất điện (cần pin); muốn đếm lại từ đầu mỗi lần cấp điện thì OR cờ chu kỳ đầu `A200.11` vào đầu vào reset;
+  - giá trị counter giữ qua mất điện khi có pin (chỉ CPU loại N/NA lắp được pin); muốn đếm lại từ đầu mỗi lần cấp điện thì OR cờ chu kỳ đầu `A200.11` vào đầu vào reset;
   - timer bị xóa khi đổi chế độ.
 
 ## Công thức cần nhớ

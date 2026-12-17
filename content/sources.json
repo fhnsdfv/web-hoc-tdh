@@ -1546,5 +1546,21 @@
     "url": "https://www.inovance.eu/fileadmin/downloads/Brochures/EN/New_Update-2026/SV660N_FIyer_Spreads_Web_EN_v0.6.pdf",
     "type": "manual",
     "lang": "en"
+  },
+  {
+    "id": "schmalz-suction-cup-design",
+    "title": "Design of the Suction Cup (Vacuum Knowledge)",
+    "author": "J. Schmalz GmbH",
+    "url": "https://www.schmalz.com/en/support/know-how/vacuum-knowledge/the-vacuum-system-and-its-components/vacuum-suction-cups/design-of-the-suction-cup",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "schmalz-holding-force",
+    "title": "Theoretical Holding Force of a Suction Cup (Vacuum Knowledge)",
+    "author": "J. Schmalz GmbH",
+    "url": "https://www.schmalz.com/en/support/know-how/vacuum-knowledge/the-vacuum-system-and-its-components/system-design-calculation-example/theoretical-holding-force-of-a-suction-cup",
+    "type": "manual",
+    "lang": "en"
   }
 ]

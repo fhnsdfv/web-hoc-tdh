@@ -33,7 +33,9 @@
     "wiki-rotary-encoder",
     "wiki-incremental-encoder",
     "controlcom-dcv",
-    "tameson-52-valve"
+    "tameson-52-valve",
+    "schmalz-suction-cup-design",
+    "schmalz-holding-force"
   ],
   "chapters": [
     {

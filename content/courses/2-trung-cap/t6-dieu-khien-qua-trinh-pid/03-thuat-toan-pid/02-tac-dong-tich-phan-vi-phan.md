@@ -39,7 +39,7 @@ Không phải lúc nào cũng cần đủ ba: Wikipedia ghi nhiều ứng dụng
 
 ## Ví dụ trên máy thực tế
 **Bể gia nhiệt dùng PI:**
-- Thêm I khử sai lệch tĩnh 1 °C của bài trước: nhiệt độ về đúng 60 °C.
+- Thêm I khử sai lệch tĩnh 3 °C của bài trước: nhiệt độ về đúng 60 °C.
 - Lần khởi động sáng, nước nguội, van mở 100 % suốt 20 phút: nếu không chống windup, I tích lũy lớn → nhiệt độ vọt lên quá 60 °C nhiều trước khi ổn định.
 
 ## Lưu ý theo hãng

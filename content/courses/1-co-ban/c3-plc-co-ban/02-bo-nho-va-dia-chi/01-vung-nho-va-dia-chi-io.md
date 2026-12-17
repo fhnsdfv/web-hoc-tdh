@@ -49,7 +49,7 @@ Manual W480 phân biệt rõ khi **đổi chế độ** (ví dụ từ RUN sang 
 | Giá trị hiện tại và cờ của timer | Vùng D (DM) |
 | | Giá trị hiện tại và cờ của counter |
 
-Khi **mất điện**: vùng H và giá trị counter có thể bị **mất ổn định nếu không lắp pin**. Một số word vùng D có thể sao lưu vào EEPROM bên trong bằng một bit ở vùng Auxiliary.
+Khi **mất điện**: vùng D (trừ các word đã sao lưu EEPROM), vùng H và giá trị counter có thể bị **mất ổn định nếu không lắp pin**; pin chỉ lắp được cho CPU loại N/NA, CPU loại E thì không. Một số word vùng D có thể sao lưu vào EEPROM bên trong bằng một bit ở vùng Auxiliary.
 
 Quy tắc chọn vùng nhớ:
 - trạng thái **phải nhớ** qua lần mất điện (ví dụ tổng số sản phẩm trong ca) → vùng giữ (H, D, counter) và kiểm tra pin hoặc sao lưu;

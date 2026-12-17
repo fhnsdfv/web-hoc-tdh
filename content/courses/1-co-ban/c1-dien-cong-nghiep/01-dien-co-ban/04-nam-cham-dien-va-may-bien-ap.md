@@ -40,7 +40,7 @@ Các loại bộ dập trong bảng so sánh của Siemens:
 | Varistor | AC và DC | Rất ít | Hấp thụ năng lượng lớn; không dập phần điện áp dưới ngưỡng varistor |
 | Mạch RC (điện trở nối tiếp tụ) | AC và DC | Rất ít | Lọc nhiễu tần số cao, rất hợp với AC; phải tính đúng giá trị, đắt hơn |
 
-Siemens cũng ghi: cuộn hút DC của một số phiên bản contactor được gắn sẵn diode triệt áp, nên thời gian nhả chậm hơn contactor thường khoảng 2 đến 5 ms.
+Siemens cũng ghi: cuộn hút DC của phiên bản contactor có điện trở nối tiếp (mã có đuôi -0LA0) được gắn sẵn diode triệt áp, nên thời gian nhả chậm hơn contactor thường khoảng 2 đến 5 ms.
 
 ### Máy biến áp
 Máy biến áp gồm hai cuộn dây quấn chung một lõi sắt, chỉ làm việc với điện xoay chiều. Tỉ số điện áp bằng tỉ số số vòng dây, dòng điện thì theo tỉ lệ ngược lại:

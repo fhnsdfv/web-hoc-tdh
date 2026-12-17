@@ -15,7 +15,7 @@ PB = 100 / Kp        lặp/phút = 1 / τi
 
 ## Tự kiểm tra
 1. Kp = 4 tương ứng PB bao nhiêu?
-2. Bộ điều khiển P giữ nhiệt độ lệch SP 1 °C khi tải tăng. Thêm gì để hết lệch?
+2. Bộ điều khiển P giữ nhiệt độ lệch SP 3 °C khi tải tăng. Thêm gì để hết lệch?
 3. Vì sao không dùng D cho vòng lưu lượng nhiễu nhiều?
 4. Chép bộ số PID từ máy A sang máy B khác hãng, đáp ứng khác hẳn. Nguyên nhân có thể?
 

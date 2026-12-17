@@ -42,7 +42,8 @@ Bộ điều khiển phải chọn đúng **chiều**: PV tăng thì đầu ra t
 ## Ví dụ trên máy thực tế
 **Bể gia nhiệt, Kp = 5, bias 40 %:**
 - SP 60 °C, PV 58 °C → e = 2 % thang đo (giả sử thang 0–100 °C) → đầu ra = 5 × 2 + 40 = 50 %.
-- Bổ sung nước lạnh liên tục → cần đầu ra 55 % để giữ nhiệt; với P thuần, PV sẽ ổn định ở khoảng 59 °C (e = 1 %) → sai lệch tĩnh 1 °C.
+- Bổ sung nước lạnh liên tục → cần đầu ra 55 % để giữ nhiệt. Với P thuần, đầu ra 55 % chỉ có khi 5 × e + 40 = 55, tức e = 3 % → PV ổn định ở khoảng 57 °C, **sai lệch tĩnh 3 °C**.
+- Tăng Kp lên 10 thì e = (55 − 40) / 10 = 1,5 % → sai lệch còn 1,5 °C: Kp lớn giảm sai lệch tĩnh nhưng không khử hết, và dễ dao động hơn.
 
 Số liệu minh họa; sai lệch thực phụ thuộc quá trình.
 

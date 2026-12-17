@@ -1,6 +1,6 @@
 ---
 title: "Bốn ngôn ngữ lập trình"
-sources: [wiki-iec-61131-3, kuphaldt-lia, wiki-structured-text, wiki-function-block-diagram, omron-w501-nj-nx-software, inovance-h5u-guide]
+sources: [wiki-iec-61131-3, kuphaldt-lia, wiki-structured-text, wiki-function-block-diagram, omron-w501-nj-nx-software, inovance-h5u-guide, inovance-h5u-app-guidance]
 terms: [ladder-diagram, function-block-diagram, structured-text, sequential-function-chart, iec-61131-3]
 verified: false
 ---
@@ -62,7 +62,7 @@ Một chương trình thường **trộn** nhiều ngôn ngữ: mỗi POU viết
 
 ## Lưu ý theo hãng
 - **Omron NJ/NX:** chỉ có **LD và ST**; ladder có thể chèn đoạn ST trực tiếp (inline ST) (W501).
-- **Inovance H5U:** ngôn ngữ **LD và SFC**, FB/FC viết bằng LD (H5U user guide).
+- **Inovance H5U:** ngôn ngữ **LD và SFC**, FB/FC viết bằng LD (H5U user guide 2025). Tài liệu H5U Application Guidance (2021) có trang tính năng ghi "FBD + LD Programming"; hai tài liệu không khớp, nên kiểm tra lại trong phiên bản AutoShop đang dùng.
 - Ngôn ngữ hỗ trợ khác nhau theo hãng và đời PLC; kiểm tra trước khi chọn PLC cho dự án.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->

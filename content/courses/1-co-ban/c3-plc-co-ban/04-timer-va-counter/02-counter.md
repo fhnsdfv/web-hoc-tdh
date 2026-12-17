@@ -32,7 +32,7 @@ Counter chỉ đếm ở **sườn lên** của đầu vào đếm, nên không 
 ### Counter giữ giá trị khi mất điện
 Manual W483 nhấn mạnh: giá trị hiện tại của counter được **giữ qua lần mất điện**. Theo W480:
 - khi đổi chế độ, giá trị và cờ counter cũng được giữ;
-- nhưng không có pin thì giá trị counter có thể mất ổn định sau mất điện.
+- nhưng không có pin thì giá trị counter có thể mất ổn định sau mất điện. Pin CP1W-BAT01 chỉ lắp được cho CPU loại N/NA; CPU loại E **không** lắp được pin, nên đừng dựa vào counter để nhớ số đếm qua mất điện trên CPU loại E.
 
 Nếu muốn counter **bắt đầu lại từ SV** mỗi lần cấp điện, manual gợi ý OR thêm **cờ chu kỳ đầu** `A200.11` vào đầu vào reset. Cờ này chỉ ON trong chu kỳ đầu tiên sau khi PLC bắt đầu chạy.
 
@@ -51,7 +51,7 @@ Nếu muốn counter **bắt đầu lại từ SV** mỗi lần cấp điện, m
 **Đếm sản phẩm cả ca (lớn hơn 9 999):** dùng `CNTX` (đến 65 535) hoặc lệnh cộng vào một word vùng D.
 
 ## Lưu ý theo hãng
-- **Omron CP1E:** 256 counter C0–C255; CNT đếm lùi, CNTR đếm lên xuống; giá trị counter giữ qua mất điện (cần pin).
+- **Omron CP1E:** 256 counter C0–C255; CNT đếm lùi, CNTR đếm lên xuống; giá trị counter giữ qua mất điện chỉ khi CPU loại N/NA có lắp pin; CPU loại E không lắp được pin (W480).
 - **IEC 61131-3:** có các khối counter CTU (đếm lên), CTD (đếm xuống), CTUD (lên xuống), học ở khóa T1.
 
 <!-- Bảng từ vựng và danh sách nguồn do app tự sinh từ `terms` và `sources`, không viết tay. -->
