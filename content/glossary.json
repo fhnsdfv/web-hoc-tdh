@@ -471,5 +471,22 @@
   { "id": "power-force-limiting", "vi": "Giới hạn công suất và lực (PFL)", "en": "Power and force limiting", "zh": "功率和力限制", "pinyin": "gōnglǜ hé lì xiànzhì" },
   { "id": "speed-separation-monitoring", "vi": "Giám sát tốc độ và khoảng cách (SSM)", "en": "Speed and separation monitoring", "zh": "速度和分离监控", "pinyin": "sùdù hé fēnlí jiānkòng" },
   { "id": "safety-rated-monitored-stop", "vi": "Dừng có giám sát an toàn", "en": "Safety-rated monitored stop", "zh": "安全级监控停止", "pinyin": "ānquánjí jiānkòng tíngzhǐ" },
-  { "id": "hand-guiding", "vi": "Dẫn hướng bằng tay", "en": "Hand guiding", "zh": "手动引导", "pinyin": "shǒudòng yǐndǎo" }
+  { "id": "hand-guiding", "vi": "Dẫn hướng bằng tay", "en": "Hand guiding", "zh": "手动引导", "pinyin": "shǒudòng yǐndǎo" },
+  { "id": "hand-eye-calibration", "vi": "Hiệu chuẩn tay – mắt", "en": "Hand–eye calibration", "zh": "手眼标定", "pinyin": "shǒuyǎn biāodìng" },
+  { "id": "eye-in-hand", "vi": "Camera gắn trên robot (eye-in-hand)", "en": "Eye-in-hand", "zh": "眼在手上", "pinyin": "yǎn zài shǒushang" },
+  { "id": "eye-to-hand", "vi": "Camera cố định (eye-to-hand)", "en": "Eye-to-hand", "zh": "眼在手外", "pinyin": "yǎn zài shǒuwài" },
+  { "id": "vision-guided-robot", "vi": "Robot dẫn hướng bằng vision", "en": "Vision-guided robot", "zh": "视觉引导机器人", "pinyin": "shìjué yǐndǎo jīqìrén" },
+  { "id": "laser-triangulation", "vi": "Tam giác laser", "en": "Laser triangulation", "zh": "激光三角测量", "pinyin": "jīguāng sānjiǎo cèliáng" },
+  { "id": "structured-light", "vi": "Ánh sáng cấu trúc", "en": "Structured light", "zh": "结构光", "pinyin": "jiégòuguāng" },
+  { "id": "stereo-vision", "vi": "Thị giác stereo", "en": "Stereo vision", "zh": "立体视觉", "pinyin": "lìtǐ shìjué" },
+  { "id": "disparity", "vi": "Độ lệch ảnh (disparity)", "en": "Disparity", "zh": "视差", "pinyin": "shìchā" },
+  { "id": "time-of-flight", "vi": "Đo thời gian bay (ToF)", "en": "Time of flight (ToF)", "zh": "飞行时间", "pinyin": "fēixíng shíjiān" },
+  { "id": "point-cloud", "vi": "Đám mây điểm", "en": "Point cloud", "zh": "点云", "pinyin": "diǎnyún" },
+  { "id": "line-scan-camera", "vi": "Camera quét dòng (line-scan)", "en": "Line-scan camera", "zh": "线阵相机", "pinyin": "xiànzhèn xiàngjī" },
+  { "id": "line-rate", "vi": "Tần số dòng", "en": "Line rate", "zh": "行频", "pinyin": "hángpín" },
+  { "id": "deep-learning", "vi": "Học sâu", "en": "Deep learning", "zh": "深度学习", "pinyin": "shēndù xuéxí" },
+  { "id": "inference", "vi": "Suy luận (chạy mô hình)", "en": "Inference", "zh": "推理", "pinyin": "tuīlǐ" },
+  { "id": "training-data", "vi": "Dữ liệu huấn luyện", "en": "Training data", "zh": "训练数据", "pinyin": "xùnliàn shùjù" },
+  { "id": "anomaly-detection", "vi": "Phát hiện bất thường", "en": "Anomaly detection", "zh": "异常检测", "pinyin": "yìcháng jiǎncè" },
+  { "id": "cnn", "vi": "Mạng nơ-ron tích chập (CNN)", "en": "Convolutional neural network (CNN)", "zh": "卷积神经网络", "pinyin": "juǎnjī shénjīng wǎngluò" }
 ]

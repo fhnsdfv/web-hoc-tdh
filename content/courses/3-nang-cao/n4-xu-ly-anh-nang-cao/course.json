@@ -2,7 +2,7 @@
   "code": "n4",
   "title": "Xử lý ảnh nâng cao",
   "level": 3,
-  "status": "chua-lam",
+  "status": "cho-duyet",
   "overview": "Vision dẫn đường cho robot và các bài toán kiểm tra khó.",
   "objectives": [
     "Hiệu chuẩn tay–mắt và vision dẫn robot",
@@ -19,5 +19,48 @@
   "prerequisites": [
     "t4",
     "t5"
+  ],
+  "hours": 12,
+  "sources": [
+    "wiki-hand-eye-calibration",
+    "wiki-camera-resectioning",
+    "robodk-general",
+    "wiki-3d-scanning",
+    "wiki-structured-light-scanner",
+    "wiki-computer-stereo-vision",
+    "wiki-tof-camera",
+    "basler-blaze-101",
+    "wiki-telecentric-lens",
+    "ni-mv-lighting",
+    "wiki-line-scan-camera",
+    "basler-acquisition-line-rate",
+    "basler-frequency-converter",
+    "basler-triggered-acquisition",
+    "wiki-machine-vision",
+    "wiki-anomaly-detection",
+    "wiki-cnn",
+    "emva-1288"
+  ],
+  "chapters": [
+    {
+      "dir": "01-vision-dan-robot",
+      "title": "Vision dẫn robot và hiệu chuẩn tay – mắt"
+    },
+    {
+      "dir": "02-3d-vision",
+      "title": "3D vision"
+    },
+    {
+      "dir": "03-ong-kinh-telecentric",
+      "title": "Ống kính telecentric cho đo lường"
+    },
+    {
+      "dir": "04-camera-line-scan",
+      "title": "Camera line-scan"
+    },
+    {
+      "dir": "05-deep-learning",
+      "title": "Deep learning trong kiểm tra"
+    }
   ]
 }

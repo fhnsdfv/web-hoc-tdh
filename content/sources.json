@@ -1372,5 +1372,85 @@
     "url": "https://en.wikipedia.org/wiki/Safety_relay",
     "type": "bai-viet",
     "lang": "en"
+  },
+  {
+    "id": "wiki-hand-eye-calibration",
+    "title": "Hand eye calibration problem",
+    "url": "https://en.wikipedia.org/wiki/Hand_eye_calibration_problem",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-structured-light-scanner",
+    "title": "Structured-light 3D scanner",
+    "url": "https://en.wikipedia.org/wiki/Structured-light_3D_scanner",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-computer-stereo-vision",
+    "title": "Computer stereo vision",
+    "url": "https://en.wikipedia.org/wiki/Computer_stereo_vision",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-tof-camera",
+    "title": "Time-of-flight camera",
+    "url": "https://en.wikipedia.org/wiki/Time-of-flight_camera",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-3d-scanning",
+    "title": "3D scanning",
+    "url": "https://en.wikipedia.org/wiki/3D_scanning",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-line-scan-camera",
+    "title": "Line-scan camera",
+    "url": "https://en.wikipedia.org/wiki/Line-scan_camera",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-anomaly-detection",
+    "title": "Anomaly detection",
+    "url": "https://en.wikipedia.org/wiki/Anomaly_detection",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "wiki-cnn",
+    "title": "Convolutional neural network",
+    "url": "https://en.wikipedia.org/wiki/Convolutional_neural_network",
+    "type": "bai-viet",
+    "lang": "en"
+  },
+  {
+    "id": "basler-acquisition-line-rate",
+    "title": "Acquisition Line Rate (Basler Product Documentation)",
+    "author": "Basler AG",
+    "url": "https://docs.baslerweb.com/acquisition-line-rate",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "basler-frequency-converter",
+    "title": "Frequency Converter (Basler Product Documentation)",
+    "author": "Basler AG",
+    "url": "https://docs.baslerweb.com/frequency-converter",
+    "type": "manual",
+    "lang": "en"
+  },
+  {
+    "id": "basler-blaze-101",
+    "title": "blaze-101 3D Time-of-Flight camera (Basler Product Documentation)",
+    "author": "Basler AG",
+    "url": "https://docs.baslerweb.com/blaze-101",
+    "type": "manual",
+    "lang": "en"
   }
 ]
