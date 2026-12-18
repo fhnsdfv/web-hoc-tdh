@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Layout } from './components/Layout';
 import { routeKey, useRoute, type Route } from './lib/router';
+import { SidebarProvider } from './lib/sidebar';
 import { CoursePage } from './pages/CoursePage';
 import { LessonPage } from './pages/LessonPage';
 import { NotFoundPage } from './pages/NotFoundPage';
@@ -34,5 +35,9 @@ export function App() {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [key]);
-  return <Layout>{renderPage(route)}</Layout>;
+  return (
+    <SidebarProvider route={route}>
+      <Layout route={route}>{renderPage(route)}</Layout>
+    </SidebarProvider>
+  );
 }

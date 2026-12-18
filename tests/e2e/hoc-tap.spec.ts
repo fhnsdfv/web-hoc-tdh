@@ -84,3 +84,23 @@ test('tìm kiếm không dấu, Hán tự, pinyin', async ({ page }) => {
   await page.reload();
   await expect(box).toHaveValue('dingshiqi');
 });
+
+test('nút thanh bên: ấn hiện, ấn lần nữa thì ẩn', async ({ page }) => {
+  await page.goto('./');
+  const tree = page.getByRole('navigation', { name: 'Khóa học và bài học' });
+  const toggle = page.getByRole('button', { name: 'Khóa học' });
+  await expect(tree).toHaveCount(0);
+  await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+  await expect(tree.getByText('Khóa mẫu cơ bản')).toBeVisible();
+  await toggle.click();
+  await expect(tree).toHaveCount(0);
+
+  await page.goto('./#/khoa/c1/bai/bai-mot');
+  const list = page.getByRole('navigation', { name: 'Bài trong khóa' });
+  await expect(list).toHaveCount(0);
+  await page.getByRole('button', { name: 'Bài học' }).click();
+  await expect(list.getByRole('link', { name: 'Bài hai' })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(list).toHaveCount(0);
+});
