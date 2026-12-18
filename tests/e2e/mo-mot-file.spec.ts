@@ -18,7 +18,7 @@ test('mở file trực tiếp: học bài, ảnh hiện, tiến độ còn sau k
   // Khóa chưa có nội dung hiện mờ và không phải link (không phụ thuộc khóa nào còn trống).
   await expect(page.locator('a.card.disabled')).toHaveCount(0);
 
-  await page.getByRole('link', { name: /PLC nâng cao/ }).click();
+  await page.getByRole('region', { name: 'Cấp 3: Nâng cao' }).getByRole('link', { name: /PLC nâng cao/ }).click();
   await page.getByRole('link', { name: 'Bắt đầu' }).click();
   await expect(page.locator('.prose img').first()).toHaveJSProperty('complete', true);
   expect(await page.locator('.prose img').first().evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);

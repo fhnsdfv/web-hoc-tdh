@@ -36,6 +36,7 @@ Ghi lại theo thứ tự anh chỉ định, ví dụ: `Phần 2 – Đề cươ
 | 19 | Bổ sung lưu ý Inovance H5U cho T2, T6, N2 (trục, nội suy, gear, cam, PID), code ST mẫu gear và cam ở N2 | Đã duyệt |
 | 20 | Rà soát toàn bộ nội dung: kiểm tự động cấu trúc, markdown, phép tính, tên lệnh hãng; bổ sung mục "Lưu ý theo hãng" cho 11 bài, chú thích cuối cho N3, khai báo nguồn còn thiếu | Đã duyệt |
 | 21 | Giao diện mới theo demo đã duyệt: thanh bên ẩn/hiện bằng nút (cây khóa học ở trang chủ, danh sách bài ở trang bài), trang chủ có hình động và hàng khóa lướt ngang, trang khóa có banner theo cấp, trang bài có khung mục tiêu/lưu ý hãng, mục lục "Trong bài này", thanh chuyển bài dính đáy trên điện thoại | Đã duyệt |
+| 22 | Trang chủ thêm "Con đường học gợi ý" (5 chuỗi khóa theo khóa học trước), "Sơ đồ lộ trình" (16 khóa, mũi tên học trước), bỏ thanh trượt ngang, kéo chuột để lướt | Đã duyệt |
 | 23 | Sửa lỗi khung code ở bài C1 "Điện áp, dòng điện, điện trở và định luật Ohm" làm mất mục "Ví dụ trên máy thực tế" và "Lưu ý theo hãng" | Đã duyệt |
 | 24 | Anh duyệt toàn bộ: 187 bài `verified: true`, 16 khóa `da-duyet`; bỏ nhãn "Chưa kiểm" và "Chờ duyệt" trên web | Đã duyệt |
 
