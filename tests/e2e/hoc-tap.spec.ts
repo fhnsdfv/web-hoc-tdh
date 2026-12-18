@@ -9,12 +9,14 @@ test('học bài, lưu tiến độ và học tiếp', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Lộ trình học' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Cấp 1: Cơ bản' })).toBeVisible();
   await expect(page.getByRole('link', { name: /Học tiếp/ })).toHaveCount(0);
-  // Khóa chưa có bài: hiện nhưng không bấm vào được.
-  await expect(page.getByText('Khóa mẫu chưa làm')).toBeVisible();
+  // Khóa chưa có bài: hiện nhưng không bấm vào được (ở hàng khóa lẫn sơ đồ lộ trình).
+  const level1 = page.getByRole('region', { name: 'Cấp 1: Cơ bản' });
+  await expect(level1.getByText('Khóa mẫu chưa làm')).toBeVisible();
   await expect(page.getByRole('link', { name: /Khóa mẫu chưa làm/ })).toHaveCount(0);
+  await expect(page.getByRole('region', { name: 'Sơ đồ lộ trình' }).getByRole('link', { name: /Khóa mẫu cơ bản/ })).toBeVisible();
   await shot(page, '1-lo-trinh');
 
-  await page.getByRole('link', { name: /Khóa mẫu cơ bản/ }).click();
+  await level1.getByRole('link', { name: /Khóa mẫu cơ bản/ }).click();
   for (const heading of ['Giới thiệu tổng quát', 'Mục tiêu', 'Kết quả đạt được', 'Nội dung khóa', 'Nguồn tham khảo']) {
     await expect(page.getByRole('heading', { name: heading })).toBeVisible();
   }

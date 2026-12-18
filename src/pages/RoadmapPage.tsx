@@ -1,10 +1,14 @@
 import { HeroArt } from '../components/Art';
 import { CourseCard } from '../components/CourseCard';
+import { CourseMap } from '../components/CourseMap';
+import { DragScroll } from '../components/DragScroll';
+import { PathCard } from '../components/PathCard';
 import { CourseTree } from '../components/CourseTree';
 import { Icon } from '../components/Icon';
 import { ProgressBar } from '../components/ProgressBar';
 import type { Catalog, Course, Lesson } from '../lib/content';
 import { catalog } from '../lib/content-source';
+import { availablePaths } from '../lib/learning-paths';
 import { continueLesson, courseStats, lessonStats, type Progress } from '../lib/progress';
 import { routes, useDocumentTitle } from '../lib/router';
 import { SidePanel, useSidebar } from '../lib/sidebar';
@@ -31,6 +35,7 @@ export function RoadmapPage() {
   const overall = lessonStats(allLessons, done);
   const pending = catalog.courses.filter((c) => c.status === 'cho-duyet').length;
   const resume = inProgress(catalog, progress);
+  const paths = availablePaths(catalog);
 
   return (
     <div className={open ? 'with-side open' : 'with-side'}>
@@ -66,7 +71,7 @@ export function RoadmapPage() {
         {resume.length > 0 && (
           <section className="shelf rv">
             <h2>Đang học</h2>
-            <div className="row">
+            <DragScroll className="row">
               {resume.map(({ course, lesson }) => (
                 <a key={course.code} className={`resume lv-${course.level}`} href={routes.lesson(course.code, lesson.slug)}>
                   <span className="resume-icon">
@@ -81,29 +86,53 @@ export function RoadmapPage() {
                   </span>
                 </a>
               ))}
+            </DragScroll>
+          </section>
+        )}
+
+        {paths.length > 0 && (
+          <section className="shelf rv" aria-labelledby="con-duong">
+            <div className="shelf-head">
+              <h2 id="con-duong">Con đường học gợi ý</h2>
+              <p className="muted small">Chọn theo mục tiêu công việc; thứ tự khóa xếp theo khóa cần học trước.</p>
             </div>
+            <DragScroll className="row">
+              {paths.map(({ path, courses }) => (
+                <PathCard key={path.title} path={path} courses={courses} done={done} />
+              ))}
+            </DragScroll>
+          </section>
+        )}
+
+        {catalog.courses.length > 0 && (
+          <section className="shelf rv" aria-labelledby="so-do">
+            <div className="shelf-head">
+              <h2 id="so-do">Sơ đồ lộ trình</h2>
+              <p className="muted small">Mũi tên chỉ khóa cần học trước. Bấm vào khóa để mở.</p>
+            </div>
+            <CourseMap courses={catalog.courses} />
           </section>
         )}
 
         {catalog.levels.map((level) => (
-          <section key={level.level} className={`shelf rv lv-${level.level}`}>
+          <section key={level.level} className={`shelf rv lv-${level.level}`} aria-labelledby={`cap-${level.level}`}>
             <div className="level-head">
               <span className="level-num" aria-hidden="true">
                 {level.level}
               </span>
               <div className="grow">
-                <h2>
+                <h2 id={`cap-${level.level}`}>
                   Cấp {level.level}: {level.title}
                 </h2>
                 <p className="muted small">{LEVEL_BLURB[level.level]}</p>
               </div>
             </div>
             {level.courses.length > 0 ? (
-              <div className="row">
+              <DragScroll className="row">
                 {level.courses.map((course) => (
                   <CourseCard key={course.code} course={course} done={done} />
                 ))}
-              </div>
+              </DragScroll>
             ) : (
               <p className="muted">Chưa có khóa.</p>
             )}

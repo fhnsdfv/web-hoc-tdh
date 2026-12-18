@@ -36,6 +36,7 @@ Ghi lại theo thứ tự anh chỉ định, ví dụ: `Phần 2 – Đề cươ
 | 19 | Bổ sung lưu ý Inovance H5U cho T2, T6, N2 (trục, nội suy, gear, cam, PID), code ST mẫu gear và cam ở N2 | Chờ anh duyệt |
 | 20 | Rà soát toàn bộ nội dung: kiểm tự động cấu trúc, markdown, phép tính, tên lệnh hãng; bổ sung mục "Lưu ý theo hãng" cho 11 bài, chú thích cuối cho N3, khai báo nguồn còn thiếu | Chờ anh duyệt |
 | 21 | Giao diện mới theo demo đã duyệt: thanh bên ẩn/hiện bằng nút (cây khóa học ở trang chủ, danh sách bài ở trang bài), trang chủ có hình động và hàng khóa lướt ngang, trang khóa có banner theo cấp, trang bài có khung mục tiêu/lưu ý hãng, mục lục "Trong bài này", thanh chuyển bài dính đáy trên điện thoại | Chờ anh duyệt |
+| 22 | Trang chủ thêm "Con đường học gợi ý" (5 chuỗi khóa theo khóa học trước), "Sơ đồ lộ trình" (16 khóa, mũi tên học trước), bỏ thanh trượt ngang, kéo chuột để lướt | Chờ anh duyệt |
 
 ## Quy trình mỗi phần
 1. Tạo nhánh `phan-<số>/<mô-tả>` từ `main` mới nhất.
