@@ -53,7 +53,9 @@ Dây đồng cũng có điện trở, tỉ lệ với chiều dài và tỉ lệ
 
 ```
 R_dây = ρ · l / A
-``` Dây dài, tiết diện nhỏ, dòng lớn thì **sụt áp trên dây** đáng kể, tải cuối dây nhận ít điện áp hơn nguồn.
+```
+
+Dây dài, tiết diện nhỏ, dòng lớn thì **sụt áp trên dây** đáng kể, tải cuối dây nhận ít điện áp hơn nguồn.
 
 ## Ví dụ trên máy thực tế
 **1. Tính dòng qua cuộn van điện từ.** Giả sử cuộn van ghi 24 VDC, 4,8 W:
