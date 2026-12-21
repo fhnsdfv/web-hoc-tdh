@@ -53,8 +53,8 @@ export function RoadmapPage() {
                 {overall.done > 0 && ` · đã học ${overall.percent}%`}
               </p>
               <h1 id="tieu-de">
-                Từ rơ-le <br />
-                đến robot
+                Lộ trình <br />
+                <span className="hero-accent">Tự động hóa</span>
               </h1>
               <p className="lead">
                 Lộ trình tự động hóa cho kỹ sư: điện, cảm biến, PLC, chuyển động, truyền thông, robot, xử lý ảnh và an toàn máy. Thứ tự chỉ là

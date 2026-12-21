@@ -40,7 +40,7 @@ Ghi lại theo thứ tự anh chỉ định, ví dụ: `Phần 2 – Đề cươ
 | 23 | Sửa lỗi khung code ở bài C1 "Điện áp, dòng điện, điện trở và định luật Ohm" làm mất mục "Ví dụ trên máy thực tế" và "Lưu ý theo hãng" | Đã duyệt |
 | 24 | Anh duyệt toàn bộ: 187 bài `verified: true`, 16 khóa `da-duyet`; bỏ nhãn "Chưa kiểm" và "Chờ duyệt" trên web | Đã duyệt |
 | 25 | Sửa giao diện sau khi xem bản chạy thật: bảng không gãy chữ giữa từ; chế độ tối dịu màu banner, hình động, biểu tượng; máy tính hiện đủ thẻ mỗi cấp trên một hàng; "Đang học" và nút "Bắt đầu học" lên đầu trang; chữ phụ to, rõ hơn; sơ đồ hiện tiến độ từng khóa | Đã duyệt |
-| 26 | Đầu trang chủ mới: khối tối kiểu tủ điện, tiêu đề "Từ rơ-le đến robot" phông Be Vietnam Pro (nhúng sẵn), hình động cell sản xuất (PLC, HMI, tháp đèn, robot, băng tải, camera vision); logo ký hiệu ladder kèm dòng "PLC · Robot · Vision" | Đã duyệt |
+| 26 | Đầu trang chủ mới: khối tối kiểu tủ điện, tiêu đề "Lộ trình Tự động hóa" (dòng 2 màu nhấn) phông Be Vietnam Pro (nhúng sẵn), hình động cell sản xuất (PLC, HMI, tháp đèn, robot, băng tải, camera vision); logo ký hiệu ladder kèm dòng "PLC · Robot · Vision" | Đã duyệt |
 
 ## Quy trình mỗi phần
 1. Tạo nhánh `phan-<số>/<mô-tả>` từ `main` mới nhất.

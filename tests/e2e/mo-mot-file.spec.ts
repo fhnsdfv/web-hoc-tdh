@@ -13,7 +13,7 @@ test('mở file trực tiếp: học bài, ảnh hiện, tiến độ còn sau k
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await page.goto(url);
-  await expect(page.getByRole('heading', { level: 1, name: /Từ rơ-le\s*đến robot/ })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: /Lộ trình\s*Tự động hóa/ })).toBeVisible();
 
   // Khóa chưa có nội dung hiện mờ và không phải link (không phụ thuộc khóa nào còn trống).
   await expect(page.locator('a.card.disabled')).toHaveCount(0);

@@ -6,7 +6,7 @@ const lessonTitle = (page: Page) => page.getByRole('heading', { level: 1 });
 
 test('học bài, lưu tiến độ và học tiếp', async ({ page }) => {
   await page.goto('./');
-  await expect(page.getByRole('heading', { level: 1, name: /Từ rơ-le\s*đến robot/ })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: /Lộ trình\s*Tự động hóa/ })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Cấp 1: Cơ bản' })).toBeVisible();
   await expect(page.getByRole('link', { name: /Học tiếp/ })).toHaveCount(0);
   // Khóa chưa có bài: hiện nhưng không bấm vào được (ở hàng khóa lẫn sơ đồ lộ trình).

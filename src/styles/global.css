@@ -2053,13 +2053,18 @@ h3,
   color: #2dd4bf;
 }
 
+/* Chữ Việt có dấu chồng: giãn dòng đủ rộng, nét 700, không co chữ. */
 .hero-band h1 {
   margin: 0 0 16px;
-  font-size: clamp(2.6rem, 5.2vw, 4.2rem);
-  font-weight: 800;
-  line-height: 1.02;
-  letter-spacing: -0.025em;
+  font-size: clamp(2.4rem, 4.6vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
   color: #ffffff;
+}
+
+.hero-accent {
+  color: #2dd4bf;
 }
 
 .hero-band .lead {
