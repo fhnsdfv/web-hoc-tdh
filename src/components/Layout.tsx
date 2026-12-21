@@ -1,7 +1,6 @@
 import { useState, type FormEvent, type ReactNode } from 'react';
 import { APP_NAME, routes, type Route } from '../lib/router';
 import { useSidebar } from '../lib/sidebar';
-import { Icon } from './Icon';
 
 /** Trang nào có thanh bên thì có nút ẩn/hiện trên thanh đầu trang. */
 const TOGGLES: Partial<Record<Route['page'], { label: string; controls: string }>> = {
@@ -41,9 +40,17 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
         )}
         <a className="brand" href={routes.roadmap()}>
           <span className="brand-mark">
-            <Icon name="plc" />
+            {/* Ký hiệu ladder: hai thanh nguồn, tiếp điểm thường mở và cuộn dây. */}
+            <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true">
+              <rect width="32" height="32" rx="8" fill="#2dd4bf" />
+              <path d="M6 7v18M26 7v18M6 16h5M11 11v10M15 11v10M15 16h3M24 16h2" stroke="#0b1e33" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+              <circle cx="21" cy="16" r="3" stroke="#0b1e33" strokeWidth="2.4" fill="none" />
+            </svg>
           </span>
-          <span className="brand-name">{APP_NAME}</span>
+          <span className="brand-text">
+            <span className="brand-name">{APP_NAME}</span>
+            <span className="brand-tag">PLC · Robot · Vision</span>
+          </span>
         </a>
         {route.page !== 'search' && <HeaderSearch />}
         <nav className="topnav" aria-label="Điều hướng chính">

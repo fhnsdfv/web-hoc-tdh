@@ -45,57 +45,60 @@ export function RoadmapPage() {
         <CourseTree catalog={catalog} progress={progress} done={done} />
       </SidePanel>
       <div className="home">
-        <section className="hero">
-          <div className="hero-text rv">
-            <h1>Lộ trình học</h1>
-            <p className="lead">
-              {catalog.courses.length} khóa chia 3 cấp: điện, cảm biến, PLC, chuyển động, truyền thông, robot, xử lý ảnh và an toàn máy. Thứ tự
-              chỉ là gợi ý, học khóa nào trước cũng được.
-            </p>
-            <ul className="stats" aria-label="Tổng quan">
-              <li>
-                <strong>{catalog.courses.length}</strong> khóa
-              </li>
-              <li>
-                <strong>{allLessons.length}</strong> bài học
-              </li>
-              <li>
-                <strong>{overall.percent}%</strong> đã học
-              </li>
-            </ul>
-            {pending > 0 && <p className="small muted">{pending} khóa đang chờ anh duyệt; bài chưa duyệt có nhãn "Chưa kiểm".</p>}
-            {resume.length > 0 ? (
-              <div className="hero-resume" aria-labelledby="dang-hoc">
-                <h2 id="dang-hoc" className="hero-label">
-                  Đang học
-                </h2>
-                <DragScroll className="row">
-                  {resume.map(({ course, lesson }) => (
-                    <a key={course.code} className={`resume lv-${course.level}`} href={routes.lesson(course.code, lesson.slug)}>
-                      <span className="resume-icon">
-                        <Icon name={courseIcon(course.code)} />
-                      </span>
-                      <span className="resume-text">
-                        <span className="eyebrow">
-                          {course.code.toUpperCase()} · {course.title}
+        <section className="hero-band" aria-labelledby="tieu-de">
+          <div className="hero">
+            <div className="hero-text rv">
+              <p className="hero-eyebrow">
+                Lộ trình học · {catalog.courses.length} khóa · {allLessons.length} bài
+                {overall.done > 0 && ` · đã học ${overall.percent}%`}
+              </p>
+              <h1 id="tieu-de">
+                Từ rơ-le <br />
+                đến robot
+              </h1>
+              <p className="lead">
+                Lộ trình tự động hóa cho kỹ sư: điện, cảm biến, PLC, chuyển động, truyền thông, robot, xử lý ảnh và an toàn máy. Thứ tự chỉ là
+                gợi ý, học khóa nào trước cũng được.
+              </p>
+              {pending > 0 && <p className="small hero-note">{pending} khóa đang chờ anh duyệt; bài chưa duyệt có nhãn "Chưa kiểm".</p>}
+              {resume.length > 0 ? (
+                <div className="hero-resume" aria-labelledby="dang-hoc">
+                  <h2 id="dang-hoc" className="hero-label">
+                    Đang học
+                  </h2>
+                  <DragScroll className="row">
+                    {resume.map(({ course, lesson }) => (
+                      <a key={course.code} className={`resume lv-${course.level}`} href={routes.lesson(course.code, lesson.slug)}>
+                        <span className="resume-icon">
+                          <Icon name={courseIcon(course.code)} />
                         </span>
-                        <span className="resume-title">Học tiếp: {lesson.title}</span>
-                        <ProgressBar stats={courseStats(course, done)} label={`Tiến độ ${course.code.toUpperCase()}`} />
-                      </span>
-                    </a>
-                  ))}
-                </DragScroll>
-              </div>
-            ) : (
-              firstCourse && (
-                <a className="button primary hero-cta" href={routes.course(firstCourse.code)}>
-                  Bắt đầu học: {firstCourse.code.toUpperCase()}. {firstCourse.title} →
-                </a>
-              )
-            )}
-          </div>
-          <div className="hero-art-box">
-            <HeroArt />
+                        <span className="resume-text">
+                          <span className="eyebrow">
+                            {course.code.toUpperCase()} · {course.title}
+                          </span>
+                          <span className="resume-title">Học tiếp: {lesson.title}</span>
+                          <ProgressBar stats={courseStats(course, done)} label={`Tiến độ ${course.code.toUpperCase()}`} />
+                        </span>
+                      </a>
+                    ))}
+                  </DragScroll>
+                </div>
+              ) : (
+                firstCourse && (
+                  <a className="hero-cta" href={routes.course(firstCourse.code)}>
+                    Bắt đầu học: {firstCourse.code.toUpperCase()}. {firstCourse.title} →
+                  </a>
+                )
+              )}
+              {catalog.courses.length > 0 && (
+                <button type="button" className="hero-link" onClick={() => document.getElementById('so-do')?.scrollIntoView({ behavior: 'smooth' })}>
+                  Xem sơ đồ lộ trình ↓
+                </button>
+              )}
+            </div>
+            <div className="hero-art-box">
+              <HeroArt />
+            </div>
           </div>
         </section>
 
