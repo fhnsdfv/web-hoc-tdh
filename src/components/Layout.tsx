@@ -47,8 +47,12 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
         </a>
         {route.page !== 'search' && <HeaderSearch />}
         <nav className="topnav" aria-label="Điều hướng chính">
-          <a href={routes.roadmap()}>Lộ trình</a>
-          <a href={routes.search()}>Tìm kiếm</a>
+          <a href={routes.roadmap()} aria-current={route.page === 'roadmap' ? 'page' : undefined}>
+            Lộ trình
+          </a>
+          <a href={routes.search()} aria-current={route.page === 'search' ? 'page' : undefined}>
+            Tìm kiếm
+          </a>
         </nav>
       </header>
       <main className={`container page-${route.page}`}>{children}</main>

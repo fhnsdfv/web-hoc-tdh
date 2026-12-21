@@ -49,7 +49,7 @@ export function PathCard({ path, courses, done }: { path: LearningPath; courses:
           <div className="progress-fill" style={{ width: `${stats.percent}%` }} />
         </div>
         <span className="progress-text">
-          {stats.done}/{stats.total} bài
+          {stats.done}/{stats.total} bài · {stats.percent}%
         </span>
       </div>
     </div>

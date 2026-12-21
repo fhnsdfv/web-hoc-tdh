@@ -1,11 +1,12 @@
 import { hasContent, type Course } from '../lib/content';
 import { buildCourseMap, MAP } from '../lib/course-map';
+import { courseStats } from '../lib/progress';
 import { routes } from '../lib/router';
 import { LEVELS } from '../lib/schema';
 import { DragScroll } from './DragScroll';
 
 /** Sơ đồ 16 khóa theo cấp, mũi tên từ khóa cần học trước. */
-export function CourseMap({ courses }: { courses: Course[] }) {
+export function CourseMap({ courses, done }: { courses: Course[]; done: ReadonlySet<string> }) {
   const map = buildCourseMap(courses);
   if (!map) return null;
   const label = (code: string) => code.toUpperCase();
@@ -31,17 +32,27 @@ export function CourseMap({ courses }: { courses: Course[] }) {
         </svg>
         {map.nodes.map(({ course, x, y }) => {
           const pre = course.prerequisites.map(label).join(', ');
+          const s = courseStats(course, done);
+          const state = s.total > 0 && s.done === s.total ? ' finished' : s.done > 0 ? ' started' : '';
           const inner = (
             <span>
               <b className={`map-code lv-${course.level}`}>{label(course.code)}</b>
               <span className="muted"> · {course.lessons.length ? `${course.lessons.length} bài` : 'chưa có bài'}</span>
               <br />
               {course.title}
+              {s.done > 0 && (
+                <>
+                  <span className="visually-hidden"> · đã học {s.done}/{s.total} bài</span>
+                  <span className="map-progress" aria-hidden="true">
+                    <span style={{ width: `${s.percent}%` }} />
+                  </span>
+                </>
+              )}
             </span>
           );
           const style = { left: x, top: y, width: MAP.w, height: MAP.h };
           return hasContent(course) ? (
-            <a key={course.code} className="map-node" style={style} href={routes.course(course.code)} title={pre ? `Học trước: ${pre}` : undefined}>
+            <a key={course.code} className={`map-node lv-${course.level}${state}`} style={style} href={routes.course(course.code)} title={pre ? `Học trước: ${pre}` : undefined}>
               {inner}
             </a>
           ) : (

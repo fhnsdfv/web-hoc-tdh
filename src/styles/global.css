@@ -18,6 +18,8 @@
   --lv-soft: #dbeafe;
   --lv-deep: #1e3a8a;
   --lv-chip: #1e40af;
+  --lv-plate: #dbeafe;
+  --lv-hero: #1e3a8a;
   color-scheme: light dark;
   font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
   line-height: 1.6;
@@ -434,8 +436,9 @@ h3 {
   color: var(--muted);
 }
 
+/* break-word chỉ ngắt khi một từ dài hơn cả dòng; không làm cột bảng co lại tới mức gãy chữ. */
 .prose {
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 .prose img {
@@ -549,6 +552,8 @@ td {
   --lv-soft: #ccfbf1;
   --lv-deep: #134e4a;
   --lv-chip: #115e59;
+  --lv-plate: #ccfbf1;
+  --lv-hero: #134e4a;
 }
 
 .lv-2 {
@@ -556,6 +561,8 @@ td {
   --lv-soft: #dbeafe;
   --lv-deep: #1e3a8a;
   --lv-chip: #1e40af;
+  --lv-plate: #dbeafe;
+  --lv-hero: #1e3a8a;
 }
 
 .lv-3 {
@@ -563,19 +570,34 @@ td {
   --lv-soft: #ede9fe;
   --lv-deep: #4c1d95;
   --lv-chip: #5b21b6;
+  --lv-plate: #ede9fe;
+  --lv-hero: #4c1d95;
 }
 
 @media (prefers-color-scheme: dark) {
+  /* Nền tối: nền nhạt thành nền đậm pha màu cấp, chữ đậm thành chữ sáng. */
   .lv-1 {
     --lv: #2dd4bf;
+    --lv-soft: #12352f;
+    --lv-deep: #99f6e4;
   }
 
   .lv-2 {
     --lv: #60a5fa;
+    --lv-soft: #172a4a;
+    --lv-deep: #bfdbfe;
   }
 
   .lv-3 {
     --lv: #a78bfa;
+    --lv-soft: #2a2148;
+    --lv-deep: #ddd6fe;
+  }
+
+  /* Tranh minh họa vẽ trên nền sáng: giữ nền sáng nhưng giảm độ chói. */
+  .card-banner,
+  .hero-art-box {
+    filter: brightness(0.78) saturate(0.9);
   }
 }
 
@@ -1131,7 +1153,7 @@ a.map-node:focus-visible {
   display: block;
   height: 128px;
   padding: 4px 8px;
-  background: var(--lv-soft);
+  background: var(--lv-plate);
   color: #0f766e;
 }
 
@@ -1197,17 +1219,9 @@ a.map-node:focus-visible {
   justify-content: center;
   border-radius: 14px;
   background: var(--lv-soft);
-  color: #0f766e;
+  color: var(--lv-deep);
 }
 
-.lv-2 .resume-icon,
-.resume.lv-2 .resume-icon {
-  color: #1d4ed8;
-}
-
-.resume.lv-3 .resume-icon {
-  color: #6d28d9;
-}
 
 .resume-icon svg {
   width: 30px;
@@ -1398,7 +1412,7 @@ a.map-node:focus-visible {
 
 /* ===== Trang khóa học ===== */
 .course-hero {
-  background: var(--lv-deep);
+  background: var(--lv-hero);
   color: #ffffff;
 }
 
@@ -1940,4 +1954,126 @@ a.map-node:focus-visible {
     flex: 1;
     justify-content: center;
   }
+}
+
+/* ===== Sửa giao diện sau khi xem bản chạy thật ===== */
+
+/* Đầu trang: "Đang học" hoặc nút bắt đầu nằm ngay dưới phần giới thiệu. */
+.hero-text {
+  flex: 999 1 460px;
+}
+
+.hero-art-box {
+  flex: 1 1 400px;
+}
+
+.hero-label {
+  margin: 8px 0 8px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.hero-resume .row {
+  padding-bottom: 4px;
+}
+
+.hero-cta {
+  margin-top: 8px;
+  min-height: 48px;
+  padding: 12px 20px;
+  border-radius: 12px;
+}
+
+/* Thanh đầu trang: đánh dấu trang đang xem. */
+.topnav a[aria-current='page'] {
+  color: var(--primary);
+}
+
+/* Máy tính: hiện đủ mọi thẻ dạng lưới; điện thoại, máy tính bảng: vẫn lướt ngang. */
+@media (min-width: 1024px) {
+  .home .row.row-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(196px, 1fr));
+    overflow: visible;
+    cursor: auto;
+  }
+
+  /* Mỗi cấp nằm gọn một hàng, số cột bằng số khóa (--n). */
+  .home .row.row-grid.one-line {
+    grid-template-columns: repeat(var(--n, 5), minmax(0, 1fr));
+  }
+
+  .home .row.row-grid.paths {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+
+  .home .row.row-grid > * {
+    animation: none;
+  }
+
+  .row-grid .card-banner {
+    height: 112px;
+  }
+}
+
+/* Chữ phụ to và rõ hơn. */
+.shelf-head p,
+.level-head p {
+  font-size: 0.95rem;
+}
+
+.progress-text,
+.card-body .meta,
+.path-head .meta {
+  font-size: 0.85rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --muted: #a9b5c2;
+  }
+}
+
+/* Sơ đồ: khóa đang học viền màu cấp, khóa học xong nền nhạt màu cấp; thanh tiến độ ở đáy ô. */
+.map-node {
+  font-size: 0.85rem;
+  overflow: hidden;
+}
+
+.map-node.started {
+  border-color: var(--lv);
+}
+
+.map-node.finished {
+  border-color: var(--lv);
+  background: var(--lv-soft);
+}
+
+.map-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: var(--border);
+}
+
+.map-progress > span {
+  display: block;
+  height: 100%;
+  background: var(--lv);
+}
+
+/* Trang khóa: link "Học trước" theo màu cấp. */
+.side-card p a {
+  color: var(--lv);
+}
+
+/* Trang bài: thanh tiến độ khóa dày hơn, mục lục bên phải rõ hơn. */
+.lesson-main .progress {
+  height: 10px;
+}
+
+.on-this-page a {
+  font-size: 0.9rem;
 }

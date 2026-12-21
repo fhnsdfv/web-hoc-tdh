@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { HeroArt } from '../components/Art';
 import { CourseCard } from '../components/CourseCard';
 import { CourseMap } from '../components/CourseMap';
@@ -6,7 +7,7 @@ import { PathCard } from '../components/PathCard';
 import { CourseTree } from '../components/CourseTree';
 import { Icon } from '../components/Icon';
 import { ProgressBar } from '../components/ProgressBar';
-import type { Catalog, Course, Lesson } from '../lib/content';
+import { hasContent, type Catalog, type Course, type Lesson } from '../lib/content';
 import { catalog } from '../lib/content-source';
 import { availablePaths } from '../lib/learning-paths';
 import { continueLesson, courseStats, lessonStats, type Progress } from '../lib/progress';
@@ -36,6 +37,7 @@ export function RoadmapPage() {
   const pending = catalog.courses.filter((c) => c.status === 'cho-duyet').length;
   const resume = inProgress(catalog, progress);
   const paths = availablePaths(catalog);
+  const firstCourse = catalog.courses.find(hasContent);
 
   return (
     <div className={open ? 'with-side open' : 'with-side'}>
@@ -62,33 +64,40 @@ export function RoadmapPage() {
               </li>
             </ul>
             {pending > 0 && <p className="small muted">{pending} khóa đang chờ anh duyệt; bài chưa duyệt có nhãn "Chưa kiểm".</p>}
+            {resume.length > 0 ? (
+              <div className="hero-resume" aria-labelledby="dang-hoc">
+                <h2 id="dang-hoc" className="hero-label">
+                  Đang học
+                </h2>
+                <DragScroll className="row">
+                  {resume.map(({ course, lesson }) => (
+                    <a key={course.code} className={`resume lv-${course.level}`} href={routes.lesson(course.code, lesson.slug)}>
+                      <span className="resume-icon">
+                        <Icon name={courseIcon(course.code)} />
+                      </span>
+                      <span className="resume-text">
+                        <span className="eyebrow">
+                          {course.code.toUpperCase()} · {course.title}
+                        </span>
+                        <span className="resume-title">Học tiếp: {lesson.title}</span>
+                        <ProgressBar stats={courseStats(course, done)} label={`Tiến độ ${course.code.toUpperCase()}`} />
+                      </span>
+                    </a>
+                  ))}
+                </DragScroll>
+              </div>
+            ) : (
+              firstCourse && (
+                <a className="button primary hero-cta" href={routes.course(firstCourse.code)}>
+                  Bắt đầu học: {firstCourse.code.toUpperCase()}. {firstCourse.title} →
+                </a>
+              )
+            )}
           </div>
           <div className="hero-art-box">
             <HeroArt />
           </div>
         </section>
-
-        {resume.length > 0 && (
-          <section className="shelf rv">
-            <h2>Đang học</h2>
-            <DragScroll className="row">
-              {resume.map(({ course, lesson }) => (
-                <a key={course.code} className={`resume lv-${course.level}`} href={routes.lesson(course.code, lesson.slug)}>
-                  <span className="resume-icon">
-                    <Icon name={courseIcon(course.code)} />
-                  </span>
-                  <span className="resume-text">
-                    <span className="eyebrow">
-                      {course.code.toUpperCase()} · {course.title}
-                    </span>
-                    <span className="resume-title">Học tiếp: {lesson.title}</span>
-                    <ProgressBar stats={courseStats(course, done)} label={`Tiến độ ${course.code.toUpperCase()}`} />
-                  </span>
-                </a>
-              ))}
-            </DragScroll>
-          </section>
-        )}
 
         {paths.length > 0 && (
           <section className="shelf rv" aria-labelledby="con-duong">
@@ -96,7 +105,7 @@ export function RoadmapPage() {
               <h2 id="con-duong">Con đường học gợi ý</h2>
               <p className="muted small">Chọn theo mục tiêu công việc; thứ tự khóa xếp theo khóa cần học trước.</p>
             </div>
-            <DragScroll className="row">
+            <DragScroll className="row row-grid paths">
               {paths.map(({ path, courses }) => (
                 <PathCard key={path.title} path={path} courses={courses} done={done} />
               ))}
@@ -110,7 +119,7 @@ export function RoadmapPage() {
               <h2 id="so-do">Sơ đồ lộ trình</h2>
               <p className="muted small">Mũi tên chỉ khóa cần học trước. Bấm vào khóa để mở.</p>
             </div>
-            <CourseMap courses={catalog.courses} />
+            <CourseMap courses={catalog.courses} done={done} />
           </section>
         )}
 
@@ -128,7 +137,7 @@ export function RoadmapPage() {
               </div>
             </div>
             {level.courses.length > 0 ? (
-              <DragScroll className="row">
+              <DragScroll className="row row-grid one-line" style={{ '--n': level.courses.length } as CSSProperties}>
                 {level.courses.map((course) => (
                   <CourseCard key={course.code} course={course} done={done} />
                 ))}
