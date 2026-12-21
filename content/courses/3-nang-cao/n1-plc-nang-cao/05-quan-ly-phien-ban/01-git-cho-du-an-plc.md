@@ -2,7 +2,7 @@
 title: "Git cho dự án PLC"
 sources: [pro-git, beckhoff-tc3-sourcecontrol, omron-w589-version-control]
 terms: [version-control, repository, commit, branch]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

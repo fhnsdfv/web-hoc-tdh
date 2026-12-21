@@ -2,7 +2,7 @@
 title: "Encoder tương đối"
 sources: [posital-incremental-interface, wiki-incremental-encoder, inovance-h5u-guide]
 terms: [incremental-encoder, encoder, pulses-per-revolution, sensor, home-position]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Modbus: mô hình và bảng địa chỉ"
 sources: [kuphaldt-lia-networks, wiki-modbus]
 terms: [modbus, modbus-master, modbus-slave, modbus-coil, holding-register, input-register, function-code]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

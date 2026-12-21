@@ -2,7 +2,7 @@
 title: "Giới hạn hành trình và sai lệch bám"
 sources: [ad-motion-handbook, omron-w507-nj-nx-motion, inovance-h5u-app-guidance]
 terms: [overtravel, software-limit, limit-switch, following-error, homing]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

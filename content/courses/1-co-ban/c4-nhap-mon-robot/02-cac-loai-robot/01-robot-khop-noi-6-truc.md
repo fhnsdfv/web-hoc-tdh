@@ -2,7 +2,7 @@
 title: "Robot khớp nối 6 trục"
 sources: [ifr-industrial-robots, wiki-industrial-robot, lynch-park-modern-robotics, abb-irb120-product-manual]
 terms: [articulated-robot, revolute-joint, degree-of-freedom, spherical-wrist, workspace, reach]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

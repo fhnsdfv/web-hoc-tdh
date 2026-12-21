@@ -2,7 +2,7 @@
 title: "Độ chính xác và độ lặp lại"
 sources: [iso-9283, bonev-repeatability, wiki-robot-calibration, abb-irb120-product-manual]
 terms: [repeatability, absolute-accuracy, tcp-calibration]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

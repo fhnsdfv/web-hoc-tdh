@@ -2,7 +2,7 @@
 title: "Điểm trung gian và vùng bo (blending)"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics, abb-rapid-reference, ur-script-manual]
 terms: [via-point, blending, stop-point, trajectory-planning]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

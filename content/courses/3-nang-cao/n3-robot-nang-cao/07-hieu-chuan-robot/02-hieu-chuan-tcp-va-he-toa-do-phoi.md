@@ -2,7 +2,7 @@
 title: "Toán học của hiệu chuẩn TCP và hệ tọa độ phôi"
 sources: [robodk-general, abb-rapid-reference, robodk-robot-calibration, controlcom-rev-counters, ur-script-manual]
 terms: [tool-center-point, tcp-calibration, flange, least-squares, three-point-method, work-object-frame]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

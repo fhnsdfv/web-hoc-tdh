@@ -2,7 +2,7 @@
 title: "Chia máy thành module"
 sources: [wiki-isa88, plcopen-oop-guidelines, plcopen-coding-guidelines, omron-w504-sysmac-studio]
 terms: [module, equipment-module, control-module, function-block, interface, global-variable, local-variable]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

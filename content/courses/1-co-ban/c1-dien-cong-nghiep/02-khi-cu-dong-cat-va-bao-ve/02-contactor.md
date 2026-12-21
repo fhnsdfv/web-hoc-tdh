@@ -2,7 +2,7 @@
 title: "Contactor"
 sources: [siemens-3rt2-manual, kuphaldt-liec, kuphaldt-lia, abb-starting-combinations]
 terms: [contactor, main-contact, auxiliary-contact, coil, utilization-category, normally-open-contact, normally-closed-contact, induction-motor]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

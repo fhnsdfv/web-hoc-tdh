@@ -2,7 +2,7 @@
 title: "PID trong PLC: dạng phương trình và tính năng thực tế"
 sources: [kuphaldt-lia-pid, omron-w483-cp1e-instructions, inovance-h5u-app-guidance]
 terms: [pid-control, autotuning, operating-mode, integral-windup, controller-output]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Tín hiệu 4–20 mA và 0–10 V"
 sources: [kuphaldt-lia, kuphaldt-liec]
 terms: [analog-signal, current-loop, transmitter, scaling, sensor, voltage, electric-current]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

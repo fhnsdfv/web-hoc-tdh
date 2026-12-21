@@ -2,7 +2,7 @@
 title: "Ma trận Jacobian: vận tốc và lực"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics]
 terms: [jacobian, joint-velocity, joint-torque, manipulability, singularity]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

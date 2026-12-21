@@ -2,7 +2,7 @@
 title: "Tích các hàm mũ (PoE): cách biểu diễn hiện đại"
 sources: [lynch-park-modern-robotics, ur-dh-parameters]
 terms: [product-of-exponentials, screw-axis, forward-kinematics, home-position]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

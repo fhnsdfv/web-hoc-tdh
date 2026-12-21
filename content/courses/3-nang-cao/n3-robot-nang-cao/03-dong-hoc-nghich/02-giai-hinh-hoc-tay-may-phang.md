@@ -2,7 +2,7 @@
 title: "Giải hình học cho tay máy phẳng 2 khâu"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics]
 terms: [inverse-kinematics, law-of-cosines, closed-form-solution, reach]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

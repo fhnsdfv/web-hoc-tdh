@@ -2,7 +2,7 @@
 title: "Các công cụ xử lý cơ bản"
 sources: [wiki-machine-vision, wiki-thresholding, wiki-blob-detection, wiki-edge-detection, wiki-template-matching, keyence-what-is-mv]
 terms: [thresholding, pixel-counting, image-segmentation, blob-analysis, edge-detection, pattern-matching, barcode, ocr, gauging]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

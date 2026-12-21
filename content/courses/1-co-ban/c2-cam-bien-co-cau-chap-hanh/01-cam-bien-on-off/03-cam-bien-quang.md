@@ -2,7 +2,7 @@
 title: "Cảm biến quang"
 sources: [wiki-photoelectric-sensor, keyence-sensor-basics, kuphaldt-lia]
 terms: [photoelectric-sensor, through-beam, retroreflective, diffuse-reflective, sensing-distance, sensor]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

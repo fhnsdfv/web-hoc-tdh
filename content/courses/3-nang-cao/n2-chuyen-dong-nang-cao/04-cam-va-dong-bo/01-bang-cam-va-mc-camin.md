@@ -2,7 +2,7 @@
 title: "Cam điện tử: bảng cam và lệnh MC_CamIn"
 sources: [omron-w507-nj-nx-motion, omron-w508-nj-nx-motion-instructions, codesys-sm3-camin, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [electronic-cam, cam-table, master-axis, slave-axis]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

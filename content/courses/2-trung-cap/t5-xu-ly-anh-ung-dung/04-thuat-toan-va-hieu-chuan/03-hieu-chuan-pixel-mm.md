@@ -2,7 +2,7 @@
 title: "Hiệu chuẩn pixel sang mm"
 sources: [wiki-camera-resectioning, wiki-distortion-optics, wiki-telecentric-lens]
 terms: [camera-calibration, calibration-target, lens-distortion, gauging]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

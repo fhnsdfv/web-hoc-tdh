@@ -2,7 +2,7 @@
 title: "Đo áp suất, mức và lưu lượng"
 sources: [kuphaldt-lia-measurement, kuphaldt-lia]
 terms: [strain-gauge, hydrostatic-level, differential-pressure-flow, analog-signal, current-loop]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

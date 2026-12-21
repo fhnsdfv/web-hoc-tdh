@@ -2,7 +2,7 @@
 title: "Đọc hiểu chương trình điều khiển trục"
 sources: [omron-w507-nj-nx-motion, ad-motion-handbook, plcopen-coding-guidelines, inovance-h5u-app-guidance]
 terms: [servo-on, homing, jog, absolute-positioning, alarm, function-block, instance, operating-mode]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

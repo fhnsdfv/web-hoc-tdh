@@ -2,7 +2,7 @@
 title: "Điều khiển servo qua EtherCAT"
 sources: [wiki-ethercat, ad-motion-handbook, omron-w507-nj-nx-motion, inovance-h5u-guide, inovance-h5u-app-guidance]
 terms: [ethercat, servo-drive, closed-loop, servo-on, command-unit]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

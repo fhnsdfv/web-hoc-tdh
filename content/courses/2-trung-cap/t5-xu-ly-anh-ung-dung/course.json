@@ -2,7 +2,7 @@
   "code": "t5",
   "title": "Xử lý ảnh ứng dụng",
   "level": 2,
-  "status": "cho-duyet",
+  "status": "da-duyet",
   "overview": "Thiết kế một hệ vision chạy ổn định trên dây chuyền.",
   "objectives": [
     "Chọn camera (độ phân giải, tốc độ, màn trập) và ống kính (tiêu cự, FOV, độ sâu trường)",

@@ -2,7 +2,7 @@
 title: "Đấu cảm biến NPN, PNP vào PLC"
 sources: [kuphaldt-lia, inovance-h5u-guide, keyence-sensor-basics]
 terms: [npn-output, pnp-output, sinking, sourcing, proximity-sensor, plc, sensor]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

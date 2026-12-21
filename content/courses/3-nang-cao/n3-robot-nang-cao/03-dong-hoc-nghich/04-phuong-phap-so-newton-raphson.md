@@ -2,7 +2,7 @@
 title: "Phương pháp số Newton–Raphson"
 sources: [lynch-park-modern-robotics, abb-rapid-reference, ur-script-manual]
 terms: [inverse-kinematics, numerical-solution, newton-raphson, jacobian, initial-guess, pseudo-inverse]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

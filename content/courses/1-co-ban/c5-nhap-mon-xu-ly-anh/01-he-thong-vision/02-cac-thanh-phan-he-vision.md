@@ -2,7 +2,7 @@
 title: "Các thành phần của hệ vision"
 sources: [keyence-what-is-mv, wiki-machine-vision, basler-triggered-acquisition, emva-1288]
 terms: [machine-vision, machine-vision-lighting, image-sensor, smart-camera, frame-grabber, camera-trigger, contrast]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

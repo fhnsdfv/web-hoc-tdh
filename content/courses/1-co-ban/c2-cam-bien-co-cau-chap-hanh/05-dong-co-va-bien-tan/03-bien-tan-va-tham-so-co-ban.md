@@ -2,7 +2,7 @@
 title: "Biến tần và các tham số cơ bản"
 sources: [kuphaldt-lia, inovance-md200-guide]
 terms: [frequency-inverter, vf-control, vector-control, acceleration-time, deceleration-time, command-source, frequency-source, induction-motor]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

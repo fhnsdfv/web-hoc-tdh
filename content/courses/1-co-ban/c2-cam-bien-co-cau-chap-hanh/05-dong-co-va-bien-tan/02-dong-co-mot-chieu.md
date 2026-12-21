@@ -2,7 +2,7 @@
 title: "Động cơ một chiều"
 sources: [kuphaldt-lia, kuphaldt-liec, wiki-incremental-encoder]
 terms: [dc-motor, direct-current, electromagnet, sensor]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

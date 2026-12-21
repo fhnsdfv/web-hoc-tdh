@@ -2,7 +2,7 @@
   "code": "t1",
   "title": "Lập trình PLC trung cấp",
   "level": 2,
-  "status": "cho-duyet",
+  "status": "da-duyet",
   "overview": "Chuyển từ viết ladder rời rạc sang lập trình máy có cấu trúc, dễ bảo trì.",
   "objectives": [
     "Các ngôn ngữ IEC 61131-3: LD, FBD, ST, SFC",

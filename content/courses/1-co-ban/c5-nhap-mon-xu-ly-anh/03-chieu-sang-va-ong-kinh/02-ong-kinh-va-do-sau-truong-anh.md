@@ -2,7 +2,7 @@
 title: "Ống kính và độ sâu trường ảnh"
 sources: [keyence-what-is-mv, wiki-field-of-view, wiki-angle-of-view, wiki-depth-of-field]
 terms: [focal-length, field-of-view, working-distance, aperture, f-number, depth-of-field]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

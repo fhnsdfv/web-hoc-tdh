@@ -2,7 +2,7 @@
 title: "ISO 10218 và an toàn cell robot"
 sources: [wiki-iso-10218, abb-s4cplus-spec, ur-collaborative-safety-functions, pilz-functional-safety-poster]
 terms: [safeguarded-space, enabling-device, manual-reduced-speed, safety-function, light-curtain]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

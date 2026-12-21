@@ -2,7 +2,7 @@
 title: "Method, property và phạm vi truy cập"
 sources: [codesys-oop-help, plcopen-oop-guidelines, plcopen-compliant-libraries, plcopen-coding-guidelines]
 terms: [method, property, access-specifier, encapsulation, instance, function-block]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

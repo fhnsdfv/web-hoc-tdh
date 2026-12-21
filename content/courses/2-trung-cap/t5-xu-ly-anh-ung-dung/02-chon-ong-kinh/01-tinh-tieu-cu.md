@@ -2,7 +2,7 @@
 title: "Tính tiêu cự ống kính"
 sources: [wiki-angle-of-view, wiki-depth-of-field, keyence-what-is-mv]
 terms: [focal-length, field-of-view, working-distance, depth-of-field, f-number]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

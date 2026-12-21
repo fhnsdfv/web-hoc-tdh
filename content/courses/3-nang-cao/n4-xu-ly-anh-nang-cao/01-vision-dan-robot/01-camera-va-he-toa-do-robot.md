@@ -2,7 +2,7 @@
 title: "Camera và hệ tọa độ robot"
 sources: [wiki-machine-vision, wiki-camera-resectioning, robodk-general]
 terms: [vision-guided-robot, eye-in-hand, eye-to-hand, camera-calibration, coordinate-frame]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

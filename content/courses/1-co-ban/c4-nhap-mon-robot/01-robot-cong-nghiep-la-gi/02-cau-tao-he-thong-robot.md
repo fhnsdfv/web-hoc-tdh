@@ -2,7 +2,7 @@
 title: "Cấu tạo một hệ thống robot"
 sources: [abb-s4cplus-spec, abb-irb120-product-manual, ifr-industrial-robots, lynch-park-modern-robotics]
 terms: [manipulator, robot-controller, teach-pendant, end-effector, joint, degree-of-freedom, enabling-device, emergency-stop]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Encoder và phản hồi vị trí"
 sources: [ad-motion-handbook, wiki-incremental-encoder, wiki-rotary-encoder, posital-incremental-interface, omron-w507-nj-nx-motion]
 terms: [encoder, incremental-encoder, absolute-encoder, z-phase, pulses-per-revolution, homing]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

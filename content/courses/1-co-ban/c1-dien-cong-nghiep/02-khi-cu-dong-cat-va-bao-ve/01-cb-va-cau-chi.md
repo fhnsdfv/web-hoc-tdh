@@ -2,7 +2,7 @@
 title: "CB và cầu chì"
 sources: [caothang-khi-cu-dien, abb-mcb-trip-curves, abb-mcb-catalogue, kuphaldt-liec, abb-starting-combinations]
 terms: [circuit-breaker, miniature-circuit-breaker, fuse, overload, short-circuit, trip-curve, starting-current]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

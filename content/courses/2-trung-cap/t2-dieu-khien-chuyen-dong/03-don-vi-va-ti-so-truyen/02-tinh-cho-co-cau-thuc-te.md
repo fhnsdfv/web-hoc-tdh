@@ -2,7 +2,7 @@
 title: "Tính cho cơ cấu thực tế"
 sources: [omron-w507-nj-nx-motion, ad-motion-handbook]
 terms: [electronic-gear-ratio, ball-screw, inertia-ratio, command-unit]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Timer"
 sources: [omron-w483-cp1e-instructions, kuphaldt-lia, omron-w480-cp1e-software]
 terms: [timer, on-delay, off-delay, set-value, present-value, completion-flag, retentive]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

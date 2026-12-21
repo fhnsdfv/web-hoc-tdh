@@ -2,7 +2,7 @@
 title: "Bốn ngôn ngữ lập trình"
 sources: [wiki-iec-61131-3, kuphaldt-lia, wiki-structured-text, wiki-function-block-diagram, omron-w501-nj-nx-software, inovance-h5u-guide, inovance-h5u-app-guidance]
 terms: [ladder-diagram, function-block-diagram, structured-text, sequential-function-chart, iec-61131-3]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

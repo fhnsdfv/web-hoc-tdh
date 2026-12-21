@@ -2,7 +2,7 @@
 title: "Robot SCARA và robot delta"
 sources: [ifr-industrial-robots, wiki-scara, wiki-delta-robot, wiki-industrial-robot]
 terms: [scara-robot, delta-robot, pick-and-place, workspace]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

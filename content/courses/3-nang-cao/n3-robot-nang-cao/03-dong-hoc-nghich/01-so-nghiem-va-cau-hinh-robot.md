@@ -2,7 +2,7 @@
 title: "Bài toán động học nghịch: số nghiệm và cấu hình robot"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics, abb-rapid-reference, ur-script-manual]
 terms: [inverse-kinematics, robot-configuration, workspace, singularity]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

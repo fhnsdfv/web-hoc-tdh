@@ -2,7 +2,7 @@
 title: "Tín hiệu analog và quy đổi thang đo"
 sources: [kuphaldt-lia, omron-w479-cp1e-hardware, omron-w483-cp1e-instructions]
 terms: [analog-signal, current-loop, scaling, open-circuit-detection, function-plc]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

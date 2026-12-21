@@ -2,7 +2,7 @@
 title: "Rơ-le nhiệt và bảo vệ động cơ"
 sources: [abb-thermal-overload, siemens-ic10-protection, abb-starting-combinations, kuphaldt-liec]
 terms: [thermal-overload-relay, trip-class, motor-protection-circuit-breaker, overload, short-circuit, contactor, induction-motor]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

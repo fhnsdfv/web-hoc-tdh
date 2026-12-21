@@ -2,7 +2,7 @@
 title: "Từ khối chức năng đến đối tượng: bản 3 của IEC 61131-3 bổ sung gì"
 sources: [plcopen-oop-guidelines, codesys-oop-help, beckhoff-tc3-plc-intro, omron-w504-sysmac-studio, inovance-codesys, plcopen-coding-guidelines, plcopen-compliant-libraries]
 terms: [object-oriented-programming, function-block, class, instance, method, interface, inheritance, namespace]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

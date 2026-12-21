@@ -2,7 +2,7 @@
 title: "Vùng nhớ và địa chỉ vào ra"
 sources: [omron-w480-cp1e-software, kuphaldt-lia, inovance-h5u-guide]
 terms: [memory-area, digital-input, digital-output, internal-relay, data-memory, retentive, timer, counter]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

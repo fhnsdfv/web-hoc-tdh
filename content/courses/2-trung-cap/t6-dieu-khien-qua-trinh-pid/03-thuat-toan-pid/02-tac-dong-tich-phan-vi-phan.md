@@ -2,7 +2,7 @@
 title: "Tác động tích phân (I) và vi phân (D)"
 sources: [kuphaldt-lia-pid, wiki-pid-controller]
 terms: [integral-action, derivative-action, integral-windup, offset-error, overshoot]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

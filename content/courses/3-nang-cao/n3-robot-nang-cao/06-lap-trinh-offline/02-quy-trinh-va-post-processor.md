@@ -2,7 +2,7 @@
 title: "Quy trình lập trình offline và post-processor"
 sources: [robodk-getting-started, robodk-robot-programs, robodk-post-processors, abb-rapid-reference, ur-script-manual]
 terms: [offline-programming, post-processor, simulation, robot-target, robot-driver, work-object-frame, tool-center-point]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

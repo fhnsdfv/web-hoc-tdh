@@ -2,7 +2,7 @@
 title: "Các hệ tọa độ: base, tool, user"
 sources: [abb-rapid-reference, robodk-general, craig-intro-robotics]
 terms: [coordinate-frame, base-frame, tool-frame, work-object-frame, tool-center-point]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

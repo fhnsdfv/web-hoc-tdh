@@ -2,7 +2,7 @@
 title: "Camera line-scan và đồng bộ với encoder"
 sources: [wiki-line-scan-camera, basler-acquisition-line-rate, basler-frequency-converter, basler-triggered-acquisition, emva-1288]
 terms: [line-scan-camera, line-rate, camera-trigger, incremental-encoder, image-resolution]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

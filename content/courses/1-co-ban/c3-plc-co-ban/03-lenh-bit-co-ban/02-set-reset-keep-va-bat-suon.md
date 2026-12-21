@@ -2,7 +2,7 @@
 title: "SET, RSET, KEEP và lệnh bắt sườn"
 sources: [omron-w483-cp1e-instructions, kuphaldt-lia]
 terms: [set-reset, latching-relay, differentiate-instruction, rising-edge, falling-edge, retentive, scan-cycle]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Chọn kỹ thuật chiếu sáng theo bề mặt vật"
 sources: [ni-mv-lighting, keyence-what-is-mv]
 terms: [machine-vision-lighting, backlight, diffuse-lighting, bright-field, dark-field, contrast]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

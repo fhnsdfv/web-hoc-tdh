@@ -2,7 +2,7 @@
 title: "Dữ liệu và triển khai deep learning trên dây chuyền"
 sources: [wiki-anomaly-detection, wiki-machine-vision, wiki-cnn]
 terms: [anomaly-detection, training-data, inference, deep-learning]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

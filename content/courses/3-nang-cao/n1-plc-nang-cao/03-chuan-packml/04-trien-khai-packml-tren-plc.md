@@ -2,7 +2,7 @@
 title: "Triển khai PackML trong chương trình PLC"
 sources: [siemens-lpml-v30, beckhoff-tc3-packml-v2, opc-30050-packml, inovance-codesys]
 terms: [packml, state-machine, machine-state, operating-mode, interface, function-block]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

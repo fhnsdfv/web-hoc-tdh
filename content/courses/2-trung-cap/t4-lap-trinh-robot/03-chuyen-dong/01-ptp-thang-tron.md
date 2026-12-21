@@ -2,7 +2,7 @@
 title: "Chuyển động khớp, thẳng và tròn"
 sources: [abb-rapid-reference, ur-script-manual]
 terms: [ptp-motion, linear-motion, circular-motion, tool-center-point, joint-space, cartesian-space]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

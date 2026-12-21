@@ -2,7 +2,7 @@
 title: "Công tắc hành trình và trạng thái \"thường\""
 sources: [kuphaldt-lia, kuphaldt-liec]
 terms: [limit-switch, normally-open-contact, normally-closed-contact, sensor, home-position]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

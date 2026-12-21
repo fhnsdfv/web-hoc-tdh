@@ -2,7 +2,7 @@
 title: "FB điều khiển theo mức (Enable), mã lỗi và giới hạn thời gian"
 sources: [plcopen-compliant-libraries, plcopen-coding-guidelines, codesys-libraries]
 terms: [error-code, timeout, namespace, handshake, function-block, falling-edge]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

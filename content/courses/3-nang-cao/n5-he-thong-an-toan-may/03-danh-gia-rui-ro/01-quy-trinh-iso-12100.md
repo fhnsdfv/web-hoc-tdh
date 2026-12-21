@@ -2,7 +2,7 @@
 title: "Quy trình đánh giá và giảm thiểu rủi ro (ISO 12100)"
 sources: [pilz-functional-safety-poster, wiki-iso-13849]
 terms: [risk-assessment, risk-reduction, safety-function, required-performance-level]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

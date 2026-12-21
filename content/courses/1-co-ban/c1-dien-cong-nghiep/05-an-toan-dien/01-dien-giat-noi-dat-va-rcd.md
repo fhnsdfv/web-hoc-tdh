@@ -2,7 +2,7 @@
 title: "Điện giật, nối đất và thiết bị chống dòng rò"
 sources: [kuphaldt-liec, abb-tap3-earthing]
 terms: [electric-shock, earthing, earthing-system, protective-conductor, residual-current-device, touch-voltage, electric-current, resistance]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

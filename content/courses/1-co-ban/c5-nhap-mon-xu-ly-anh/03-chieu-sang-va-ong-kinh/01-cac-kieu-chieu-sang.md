@@ -2,7 +2,7 @@
 title: "Các kiểu chiếu sáng"
 sources: [ni-mv-lighting, keyence-what-is-mv]
 terms: [machine-vision-lighting, contrast, backlight, diffuse-lighting, bright-field, dark-field, optical-filter, polarizer]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

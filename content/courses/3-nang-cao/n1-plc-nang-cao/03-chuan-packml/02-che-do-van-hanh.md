@@ -2,7 +2,7 @@
 title: "Chế độ vận hành và quản lý chế độ"
 sources: [opc-30050-packml, siemens-lpml-v30, beckhoff-tc3-packml-v2]
 terms: [operating-mode, machine-state, packml, production-line]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

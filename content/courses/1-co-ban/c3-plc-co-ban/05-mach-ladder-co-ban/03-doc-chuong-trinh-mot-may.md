@@ -2,7 +2,7 @@
 title: "Đọc chương trình ladder của một máy"
 sources: [kuphaldt-lia, omron-w480-cp1e-software, omron-w483-cp1e-instructions]
 terms: [ladder-diagram, rung, scan-cycle, timer, counter, seal-in, interlock]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

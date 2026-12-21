@@ -2,7 +2,7 @@
 title: "Trạng thái trục và cách dùng lệnh chuyển động"
 sources: [omron-w507-nj-nx-motion, omron-w501-nj-nx-software, inovance-h5u-app-guidance]
 terms: [servo-on, function-block, instance, rising-edge, in-position]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

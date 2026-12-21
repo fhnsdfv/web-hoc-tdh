@@ -2,7 +2,7 @@
 title: "SiL, HiL và mô hình thiết bị"
 sources: [johansson-vc-2017, raffaeli-vc-2022, omron-w618-3d-simulation, beckhoff-te1111]
 terms: [software-in-the-loop, hardware-in-the-loop, virtual-commissioning, simulation]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Nội suy đường thẳng và cung tròn"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics, abb-rapid-reference, ur-script-manual, ur-what-is-singularity]
 terms: [linear-interpolation, circular-interpolation, interpolation, singularity]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

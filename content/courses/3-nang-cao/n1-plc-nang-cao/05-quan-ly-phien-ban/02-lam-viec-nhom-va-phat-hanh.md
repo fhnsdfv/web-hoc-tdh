@@ -2,7 +2,7 @@
 title: "Làm việc nhóm, gộp thay đổi và phát hành"
 sources: [pro-git, omron-w589-version-control, beckhoff-tc3-sourcecontrol]
 terms: [branch, merge, merge-conflict, commit, version-control, library]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

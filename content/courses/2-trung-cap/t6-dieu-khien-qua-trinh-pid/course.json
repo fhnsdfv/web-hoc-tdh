@@ -2,7 +2,7 @@
   "code": "t6",
   "title": "Điều khiển quá trình và PID",
   "level": 2,
-  "status": "cho-duyet",
+  "status": "da-duyet",
   "overview": "Điều khiển các đại lượng liên tục như nhiệt độ, áp suất, lưu lượng.",
   "objectives": [
     "Điều khiển vòng hở và vòng kín",

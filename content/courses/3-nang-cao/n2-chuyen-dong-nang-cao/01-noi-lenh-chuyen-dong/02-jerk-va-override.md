@@ -2,7 +2,7 @@
 title: "Jerk, S-curve và hệ số override"
 sources: [omron-w507-nj-nx-motion, ad-motion-handbook, codesys-sm3-moveabsolute, inovance-h5u-app-guidance]
 terms: [jerk, s-curve, velocity-override, plcopen-motion]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

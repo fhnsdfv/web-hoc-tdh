@@ -28,8 +28,8 @@ export function CourseCard({ course, done }: { course: Course; done: ReadonlySet
   const eyebrow = (
     <span className="eyebrow">
       {course.code.toUpperCase()} · {levelTitle}
-      {/* "Chờ duyệt" là trạng thái chung của mọi khóa đã viết: không lặp lại trên từng thẻ. */}
-      {course.status !== 'cho-duyet' && <StatusBadge status={course.status} />}
+      {/* Chờ duyệt, Đã duyệt là trạng thái chung của mọi khóa đã viết: không lặp lại trên từng thẻ. */}
+      {course.status !== 'cho-duyet' && course.status !== 'da-duyet' && <StatusBadge status={course.status} />}
     </span>
   );
   // Khóa chưa có bài nào viết xong: hiện mờ, không bấm vào được.

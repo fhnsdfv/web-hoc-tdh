@@ -2,7 +2,7 @@
 title: "Thiết kế FB dùng lại: xi lanh và động cơ"
 sources: [plcopen-coding-guidelines, codesys-pou-help, omron-w501-nj-nx-software]
 terms: [function-block, instance, pneumatic-cylinder, step-timeout, alarm, interlock]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

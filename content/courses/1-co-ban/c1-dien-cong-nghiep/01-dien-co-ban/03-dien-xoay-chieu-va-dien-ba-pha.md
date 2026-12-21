@@ -2,7 +2,7 @@
 title: "Điện xoay chiều và điện ba pha"
 sources: [kuphaldt-lia, kuphaldt-liec, abb-tap3-earthing, abb-starting-combinations, tcvn-7995-2009]
 terms: [alternating-current, rms-value, frequency, three-phase, phase-voltage, line-voltage, power-factor, electric-power]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

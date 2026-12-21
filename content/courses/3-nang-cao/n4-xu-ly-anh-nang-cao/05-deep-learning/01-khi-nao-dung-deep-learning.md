@@ -2,7 +2,7 @@
 title: "Khi nào dùng deep learning thay thuật toán truyền thống"
 sources: [wiki-machine-vision, wiki-cnn, wiki-anomaly-detection]
 terms: [deep-learning, cnn, inference, training-data, visual-inspection]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

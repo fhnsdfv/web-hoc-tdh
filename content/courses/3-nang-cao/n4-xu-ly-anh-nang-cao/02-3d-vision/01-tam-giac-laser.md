@@ -2,7 +2,7 @@
 title: "Đo 3D bằng tam giác laser"
 sources: [wiki-3d-scanning, wiki-structured-light-scanner, basler-frequency-converter]
 terms: [laser-triangulation, point-cloud, line-scan-camera]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

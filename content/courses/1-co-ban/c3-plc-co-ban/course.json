@@ -2,7 +2,7 @@
   "code": "c3",
   "title": "PLC cơ bản",
   "level": 1,
-  "status": "cho-duyet",
+  "status": "da-duyet",
   "overview": "PLC là gì, hoạt động ra sao và cách viết chương trình ladder đầu tiên.",
   "objectives": [
     "Cấu trúc phần cứng PLC",

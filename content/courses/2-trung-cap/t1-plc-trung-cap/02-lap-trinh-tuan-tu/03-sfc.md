@@ -2,7 +2,7 @@
 title: "Lập trình bằng SFC"
 sources: [wiki-sfc, codesys-sfc-help, inovance-h5u-guide]
 terms: [sequential-function-chart, sfc-step, sfc-transition, sfc-action]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

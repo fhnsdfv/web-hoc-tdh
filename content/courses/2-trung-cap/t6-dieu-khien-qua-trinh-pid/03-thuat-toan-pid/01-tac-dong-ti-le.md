@@ -2,7 +2,7 @@
 title: "Tác động tỉ lệ (P) và sai lệch tĩnh"
 sources: [kuphaldt-lia-pid, wiki-pid-controller, inovance-h5u-app-guidance]
 terms: [pid-control, proportional-gain, proportional-band, offset-error, process-load, setpoint]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

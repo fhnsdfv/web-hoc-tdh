@@ -2,7 +2,7 @@
 title: "Mạch nối tiếp, song song và định luật Kirchhoff"
 sources: [kuphaldt-liec, kuphaldt-lia]
 terms: [series-circuit, parallel-circuit, kirchhoffs-laws, resistance, voltage, electric-current, short-circuit]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

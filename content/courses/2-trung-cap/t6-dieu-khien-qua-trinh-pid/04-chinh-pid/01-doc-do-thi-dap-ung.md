@@ -2,7 +2,7 @@
 title: "Đọc đồ thị đáp ứng"
 sources: [kuphaldt-lia-pid, wiki-pid-controller]
 terms: [overshoot, offset-error, setpoint, process-variable, process-load]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

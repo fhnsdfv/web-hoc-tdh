@@ -2,7 +2,7 @@
 title: "Thiết kế biên dạng cam"
 sources: [beckhoff-nc-camming, wiki-cam-mechanism, omron-w507-nj-nx-motion]
 terms: [electronic-cam, cam-table, motion-law, jerk]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

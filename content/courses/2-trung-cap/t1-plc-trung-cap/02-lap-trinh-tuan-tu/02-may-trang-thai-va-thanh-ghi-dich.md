@@ -2,7 +2,7 @@
 title: "Máy trạng thái bằng ST và thanh ghi dịch"
 sources: [wiki-finite-state-machine, wiki-structured-text, omron-w483-cp1e-instructions, plcopen-coding-guidelines]
 terms: [state-machine, structured-text, shift-register, rising-edge, step-timeout]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

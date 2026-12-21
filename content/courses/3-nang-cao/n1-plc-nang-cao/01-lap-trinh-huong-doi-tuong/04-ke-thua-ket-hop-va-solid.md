@@ -2,7 +2,7 @@
 title: "Kế thừa, kết hợp và các nguyên tắc SOLID"
 sources: [codesys-oop-help, beckhoff-tc3-super, beckhoff-tc3-method, beckhoff-tc3-abstract, plcopen-oop-guidelines, plcopen-compliant-libraries]
 terms: [inheritance, composition, method-override, polymorphism, interface, function-block]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

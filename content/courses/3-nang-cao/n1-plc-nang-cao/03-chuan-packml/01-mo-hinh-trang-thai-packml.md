@@ -2,7 +2,7 @@
 title: "PackML và mô hình 17 trạng thái"
 sources: [opc-30050-packml, siemens-lpml-v30, beckhoff-tc3-packml-v2, wiki-packml, isa-tr88-00-02]
 terms: [packml, machine-state, state-machine, production-line, alarm]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

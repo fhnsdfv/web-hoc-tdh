@@ -2,7 +2,7 @@
 title: "Điện áp, dòng điện, điện trở và định luật Ohm"
 sources: [kuphaldt-lia, kuphaldt-liec]
 terms: [voltage, electric-current, resistance, ohms-law, electric-power, direct-current, power-supply]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

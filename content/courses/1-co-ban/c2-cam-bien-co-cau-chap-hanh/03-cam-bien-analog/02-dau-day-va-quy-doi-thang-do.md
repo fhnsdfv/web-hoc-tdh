@@ -2,7 +2,7 @@
 title: "Đấu dây cảm biến analog và quy đổi thang đo"
 sources: [kuphaldt-lia, kuphaldt-liec]
 terms: [transmitter, current-loop, analog-signal, scaling, power-supply, resistance]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

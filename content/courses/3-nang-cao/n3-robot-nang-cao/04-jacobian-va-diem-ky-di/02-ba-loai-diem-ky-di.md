@@ -2,7 +2,7 @@
 title: "Điểm kỳ dị và 3 loại điểm kỳ dị của robot 6 trục"
 sources: [lynch-park-modern-robotics, beckhoff-tf5240-singularities, ur-what-is-singularity, abb-rapid-reference]
 terms: [singularity, wrist-singularity, elbow-singularity, shoulder-singularity, spherical-wrist, jacobian]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

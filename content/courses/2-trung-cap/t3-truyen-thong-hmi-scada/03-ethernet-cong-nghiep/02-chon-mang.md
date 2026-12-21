@@ -2,7 +2,7 @@
 title: "Chọn mạng cho máy"
 sources: [ad-motion-handbook, wiki-ethercat, wiki-profinet, wiki-modbus, kuphaldt-lia-networks]
 terms: [industrial-ethernet, modbus, rs-485, ethercat, profinet, ethernet-ip]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

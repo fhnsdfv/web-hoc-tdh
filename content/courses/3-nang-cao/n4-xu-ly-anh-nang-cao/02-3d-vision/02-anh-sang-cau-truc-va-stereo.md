@@ -2,7 +2,7 @@
 title: "Ánh sáng cấu trúc và stereo"
 sources: [wiki-structured-light-scanner, wiki-computer-stereo-vision, wiki-3d-scanning]
 terms: [structured-light, stereo-vision, disparity, point-cloud]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

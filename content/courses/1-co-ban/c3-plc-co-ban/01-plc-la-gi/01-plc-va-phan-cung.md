@@ -2,7 +2,7 @@
 title: "PLC và phần cứng"
 sources: [kuphaldt-lia, hnue-plc, omron-w479-cp1e-hardware, inovance-h5u-guide]
 terms: [plc, cpu-unit, digital-input, digital-output, relay-output, transistor-output, power-supply]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

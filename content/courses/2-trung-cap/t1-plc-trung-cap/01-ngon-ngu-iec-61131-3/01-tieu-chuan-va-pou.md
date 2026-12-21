@@ -2,7 +2,7 @@
 title: "Tiêu chuẩn IEC 61131-3 và POU"
 sources: [wiki-iec-61131-3, kuphaldt-lia, codesys-pou-help, omron-w501-nj-nx-software]
 terms: [iec-61131-3, pou, function-plc, function-block, plc-task, global-variable, local-variable]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Quy trình chỉnh gain và chống rung cộng hưởng"
 sources: [omron-i586-1s-servo, ad-sureservo2-tuning, ad-motion-handbook, inovance-sv660n-flyer]
 terms: [autotuning, inertia-ratio, resonance, notch-filter, stiffness]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

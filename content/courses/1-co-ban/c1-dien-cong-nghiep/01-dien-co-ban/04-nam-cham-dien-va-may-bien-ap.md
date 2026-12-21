@@ -2,7 +2,7 @@
 title: "Nam châm điện, máy biến áp và bộ nguồn"
 sources: [kuphaldt-liec, kuphaldt-lia, siemens-3rt2-manual]
 terms: [electromagnet, inductance, transformer, power-supply, coil, relay, alternating-current, direct-current]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

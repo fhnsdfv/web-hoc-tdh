@@ -2,7 +2,7 @@
 title: "Gain các vòng điều khiển servo và feed-forward"
 sources: [ad-sureservo2-tuning, omron-i586-1s-servo, wiki-feed-forward, ad-motion-handbook]
 terms: [position-loop, velocity-loop, proportional-gain, servo-bandwidth, feedforward, following-error]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

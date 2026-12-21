@@ -2,7 +2,7 @@
 title: "Khâu, khớp, bậc tự do và không gian làm việc"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics, ur-what-is-singularity]
 terms: [link, joint, revolute-joint, prismatic-joint, degree-of-freedom, redundancy, workspace, reach]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

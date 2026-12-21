@@ -2,7 +2,7 @@
 title: "Động cơ không đồng bộ ba pha"
 sources: [kuphaldt-lia, kuphaldt-liec, inovance-md200-guide]
 terms: [induction-motor, synchronous-speed, slip, nameplate, three-phase, starting-current]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

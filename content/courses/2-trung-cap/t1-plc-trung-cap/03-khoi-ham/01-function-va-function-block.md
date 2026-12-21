@@ -2,7 +2,7 @@
 title: "Function và function block"
 sources: [codesys-pou-help, omron-w501-nj-nx-software, wiki-iec-61131-3]
 terms: [function-plc, function-block, instance, local-variable, global-variable]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

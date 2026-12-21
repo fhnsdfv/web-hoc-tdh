@@ -2,7 +2,7 @@
 title: "Cấu trúc chương trình chuẩn cho một máy"
 sources: [plcopen-coding-guidelines, omron-w501-nj-nx-software, isa-tr88-00-02, wiki-packml]
 terms: [io-mapping, machine-state, operating-mode, initialization, shift-register, alarm, tower-light, emergency-stop]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

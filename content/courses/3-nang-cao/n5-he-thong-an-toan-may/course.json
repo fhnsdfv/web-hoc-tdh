@@ -2,7 +2,7 @@
   "code": "n5",
   "title": "Hệ thống và an toàn máy",
   "level": 3,
-  "status": "cho-duyet",
+  "status": "da-duyet",
   "overview": "Kết nối máy với hệ thống của nhà máy và bảo đảm an toàn theo tiêu chuẩn.",
   "objectives": [
     "OPC UA",

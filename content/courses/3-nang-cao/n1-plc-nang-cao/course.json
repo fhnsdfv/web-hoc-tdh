@@ -2,7 +2,7 @@
   "code": "n1",
   "title": "PLC nâng cao",
   "level": 3,
-  "status": "cho-duyet",
+  "status": "da-duyet",
   "overview": "Kỹ thuật lập trình PLC cho dự án lớn, nhiều máy, nhiều người cùng làm.",
   "objectives": [
     "Lập trình hướng đối tượng (IEC 61131-3 bản 3)",

@@ -2,7 +2,7 @@
 title: "Camera ToF và chọn công nghệ 3D"
 sources: [wiki-tof-camera, basler-blaze-101, wiki-3d-scanning]
 terms: [time-of-flight, point-cloud, laser-triangulation, structured-light, stereo-vision]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

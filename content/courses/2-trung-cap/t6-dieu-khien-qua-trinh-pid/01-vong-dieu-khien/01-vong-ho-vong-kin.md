@@ -2,7 +2,7 @@
 title: "Vòng hở, vòng kín và điều khiển đóng/ngắt"
 sources: [kuphaldt-lia-pid, wiki-pid-controller]
 terms: [open-loop, closed-loop, process-variable, setpoint, controller-output, final-control-element, process-load, on-off-control]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

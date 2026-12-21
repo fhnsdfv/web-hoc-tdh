@@ -2,7 +2,7 @@
 title: "Điều khiển bằng chuỗi xung"
 sources: [ad-motion-handbook, abb-e530-pti-guide, inovance-h5u-guide, inovance-h5u-app-guidance]
 terms: [pulse-train, pulse-direction, servo-drive, stepper-motor, servo-on]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "IIoT và thiết kế luồng dữ liệu từ máy lên MES"
 sources: [wiki-iiot, wiki-mes, wiki-opc-ua]
 terms: [iiot, edge-computing, mes, opc-ua, oee]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

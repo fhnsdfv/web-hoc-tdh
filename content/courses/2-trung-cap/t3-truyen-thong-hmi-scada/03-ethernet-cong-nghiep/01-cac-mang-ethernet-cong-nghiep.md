@@ -2,7 +2,7 @@
 title: "Các mạng Ethernet công nghiệp"
 sources: [wiki-ethernet-ip, wiki-profinet, wiki-cc-link, wiki-ethercat, ad-motion-handbook]
 terms: [industrial-ethernet, ethernet-ip, profinet, cc-link-ie, ethercat]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

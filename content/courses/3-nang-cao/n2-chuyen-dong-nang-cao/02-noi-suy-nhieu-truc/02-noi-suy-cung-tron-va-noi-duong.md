@@ -2,7 +2,7 @@
 title: "Nội suy cung tròn và nối nhiều đoạn đường"
 sources: [omron-w507-nj-nx-motion, ad-motion-handbook, omron-w508-nj-nx-motion-instructions, inovance-h5u-app-guidance]
 terms: [circular-interpolation, axes-group, buffer-mode, blending]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Giác hút và chân không"
 sources: [schmalz-vacuum-knowledge, schmalz-suction-cup-design, schmalz-holding-force, nwtc-pneumatics]
 terms: [suction-cup, vacuum-ejector, compressed-air, solenoid-valve]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

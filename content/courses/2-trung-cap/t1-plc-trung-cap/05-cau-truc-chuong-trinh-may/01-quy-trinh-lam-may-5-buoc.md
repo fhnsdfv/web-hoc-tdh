@@ -2,7 +2,7 @@
 title: "Quy trình làm máy 5 bước"
 sources: [omron-w501-nj-nx-software, plcopen-coding-guidelines, wiki-iec-81346]
 terms: [commissioning, reference-designation, step-timeout, cycle-time, io-mapping]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

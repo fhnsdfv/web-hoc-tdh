@@ -2,7 +2,7 @@
 title: "Độ phân giải và trường nhìn"
 sources: [wiki-image-resolution, wiki-field-of-view, keyence-what-is-mv]
 terms: [image-resolution, field-of-view, working-distance, focal-length, pixel]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

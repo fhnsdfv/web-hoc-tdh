@@ -56,9 +56,11 @@ export function CoursePage({ code }: { code: string }) {
               {course.chapters.length > 0 && <li>{course.chapters.length} chương</li>}
               {course.hours ? <li>{course.hours} giờ</li> : null}
               {course.prerequisites.length > 0 && <li>Học trước: {formatCodes(course.prerequisites)}</li>}
-              <li className="chip-status">
-                <StatusBadge status={course.status} />
-              </li>
+              {course.status !== "da-duyet" && (
+                <li className="chip-status">
+                  <StatusBadge status={course.status} />
+                </li>
+              )}
             </ul>
           </div>
         </div>

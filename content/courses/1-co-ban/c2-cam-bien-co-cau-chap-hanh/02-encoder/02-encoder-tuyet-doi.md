@@ -2,7 +2,7 @@
 title: "Encoder tuyệt đối"
 sources: [wiki-rotary-encoder, posital-incremental-interface, wiki-incremental-encoder]
 terms: [absolute-encoder, incremental-encoder, gray-code, encoder, home-position]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

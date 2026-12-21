@@ -2,7 +2,7 @@
 title: "Nhóm trục và nội suy đường thẳng"
 sources: [omron-w507-nj-nx-motion, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [axes-group, interpolation, linear-interpolation, jerk]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

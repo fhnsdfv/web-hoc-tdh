@@ -2,7 +2,7 @@
 title: "Tay dạy và chế độ vận hành"
 sources: [wiki-teach-pendant, abb-s4cplus-spec, robodk-general]
 terms: [teach-pendant, enabling-device, manual-reduced-speed, emergency-stop, robot-target]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

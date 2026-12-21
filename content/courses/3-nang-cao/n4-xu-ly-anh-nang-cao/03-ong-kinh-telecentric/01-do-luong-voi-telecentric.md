@@ -2,7 +2,7 @@
 title: "Đo lường chính xác với ống kính telecentric"
 sources: [wiki-telecentric-lens, ni-mv-lighting, wiki-camera-resectioning]
 terms: [telecentric-lens, backlight, subpixel, camera-calibration, field-of-view]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

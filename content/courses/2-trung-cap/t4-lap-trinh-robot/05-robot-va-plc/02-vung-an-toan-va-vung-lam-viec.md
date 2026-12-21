@@ -2,7 +2,7 @@
 title: "Vùng an toàn và vùng làm việc trong cell"
 sources: [abb-s4cplus-spec, robodk-collision-avoidance, controlcom-robot-plc-handshake, wiki-cobot]
 terms: [safeguarded-space, manual-reduced-speed, enabling-device, interlock]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

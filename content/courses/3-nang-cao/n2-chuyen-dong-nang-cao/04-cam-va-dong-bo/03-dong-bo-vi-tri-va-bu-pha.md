@@ -2,7 +2,7 @@
 title: "Định vị đồng bộ, ghép trục và bù pha"
 sources: [omron-w507-nj-nx-motion, codesys-sm3-phasing, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [master-axis, slave-axis, phase-shift, electronic-cam]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

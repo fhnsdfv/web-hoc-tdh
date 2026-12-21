@@ -2,7 +2,7 @@
 title: "Nguồn sai số, độ chính xác tuyệt đối và độ lặp lại"
 sources: [iso-9283, wiki-robot-calibration, kuric-pose-repeatability, kim-armada-2025, bonev-repeatability, robodk-robot-calibration]
 terms: [repeatability, absolute-accuracy, barycenter, backlash, stiffness, robot-calibration]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

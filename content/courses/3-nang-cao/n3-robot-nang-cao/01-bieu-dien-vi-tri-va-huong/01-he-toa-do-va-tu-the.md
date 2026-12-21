@@ -2,7 +2,7 @@
 title: "Hệ tọa độ và tư thế (vị trí và hướng)"
 sources: [lynch-park-modern-robotics, robodk-general, abb-rapid-reference, ur-script-manual]
 terms: [coordinate-frame, pose, base-frame, flange, tool-frame, tool-center-point, work-object-frame]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

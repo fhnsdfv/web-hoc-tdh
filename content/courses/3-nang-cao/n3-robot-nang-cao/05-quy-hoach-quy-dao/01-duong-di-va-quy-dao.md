@@ -2,7 +2,7 @@
 title: "Đường đi và quỹ đạo; không gian khớp và không gian Đề-các"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics, ur-script-manual]
 terms: [path, trajectory-planning, joint-space, cartesian-space, singularity]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

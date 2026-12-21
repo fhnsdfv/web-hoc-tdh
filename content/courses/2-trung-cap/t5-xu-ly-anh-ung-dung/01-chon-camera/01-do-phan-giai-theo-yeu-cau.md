@@ -2,7 +2,7 @@
 title: "Tính độ phân giải theo yêu cầu bài toán"
 sources: [wiki-machine-vision, keyence-what-is-mv, ni-mv-lighting, emva-1288]
 terms: [image-resolution, field-of-view, pixel, subpixel, region-of-interest]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Định nghĩa và lịch sử"
 sources: [ifr-industrial-robots, wiki-industrial-robot, wiki-scara, wiki-delta-robot]
 terms: [industrial-robot, manipulator, degree-of-freedom]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

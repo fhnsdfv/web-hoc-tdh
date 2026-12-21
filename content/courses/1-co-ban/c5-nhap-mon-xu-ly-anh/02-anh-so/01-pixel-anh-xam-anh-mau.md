@@ -2,7 +2,7 @@
 title: "Pixel, ảnh xám và ảnh màu"
 sources: [wiki-pixel, wiki-grayscale, wiki-image-sensor, keyence-what-is-mv]
 terms: [pixel, grayscale, image-sensor, contrast]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

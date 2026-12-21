@@ -2,7 +2,7 @@
 title: "Hiệu chuẩn điểm không (mastering) sau va chạm, thay motor"
 sources: [abb-irb120-product-manual, abb-rapid-reference, controlcom-rev-counters, wiki-robot-calibration, robodk-robot-calibration]
 terms: [mastering, encoder, revolution-counter, home-position, backlash, tool-center-point]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

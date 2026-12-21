@@ -2,7 +2,7 @@
 title: "Quy trình và kịch bản chạy thử ảo"
 sources: [johansson-vc-2017, raffaeli-vc-2022, omron-w618-3d-simulation]
 terms: [virtual-commissioning, simulation, cycle-time, alarm, commissioning]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

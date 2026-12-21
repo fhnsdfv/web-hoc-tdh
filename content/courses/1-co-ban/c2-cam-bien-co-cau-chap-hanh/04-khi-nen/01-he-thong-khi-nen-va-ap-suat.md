@@ -2,7 +2,7 @@
 title: "Hệ thống khí nén và áp suất"
 sources: [nwtc-pneumatics, kuphaldt-lia]
 terms: [compressed-air, air-service-unit, pneumatic-cylinder, solenoid-valve, lockout-tagout]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Mạch trễ thời gian và đếm sản phẩm"
 sources: [omron-w483-cp1e-instructions, kuphaldt-lia]
 terms: [timer, counter, on-delay, off-delay, completion-flag, rising-edge]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

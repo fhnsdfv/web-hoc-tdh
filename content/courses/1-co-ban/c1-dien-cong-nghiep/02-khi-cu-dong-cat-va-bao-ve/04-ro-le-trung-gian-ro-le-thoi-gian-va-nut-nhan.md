@@ -2,7 +2,7 @@
 title: "Rơ-le trung gian, rơ-le thời gian, nút nhấn và đèn báo"
 sources: [kuphaldt-liec, kuphaldt-lia, siemens-3rt2-manual, abb-pilot-devices]
 terms: [relay, timer, on-delay, off-delay, push-button, pilot-light, selector-switch, normally-open-contact, normally-closed-contact, emergency-stop]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

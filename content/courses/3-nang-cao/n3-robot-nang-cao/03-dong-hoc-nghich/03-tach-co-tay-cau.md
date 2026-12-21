@@ -2,7 +2,7 @@
 title: "Robot 6 trục có cổ tay cầu: tách bài toán vị trí và hướng"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics, abb-rapid-reference]
 terms: [spherical-wrist, wrist-center, inverse-kinematics, closed-form-solution, euler-angles]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Kiểm tra trong mô phỏng: tầm với, va chạm, thời gian chu kỳ"
 sources: [robodk-robot-programs, robodk-collision-avoidance, robodk-tips, robodk-general, wiki-offline-programming, ur-offline-simulator]
 terms: [simulation, reachability, robot-configuration, joint-limit, singularity, collision-detection, cycle-time]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Khóa chéo và mạch đảo chiều động cơ"
 sources: [kuphaldt-lia, siemens-3rt2-manual]
 terms: [reversing, interlock, seal-in, contactor, short-circuit, utilization-category, three-phase]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

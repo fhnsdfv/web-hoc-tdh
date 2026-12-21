@@ -2,7 +2,7 @@
 title: "OPC UA"
 sources: [wiki-opc-ua, opc-30050-packml]
 terms: [opc-ua, information-model, companion-specification, publish-subscribe, packml]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

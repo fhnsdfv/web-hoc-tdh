@@ -2,7 +2,7 @@
 title: "Màn trập, thời gian phơi sáng và vật chuyển động"
 sources: [basler-shutter-types, basler-exposure-time, basler-triggered-acquisition, ni-mv-lighting]
 terms: [global-shutter, rolling-shutter, exposure-time, motion-blur, strobe-lighting, camera-trigger]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

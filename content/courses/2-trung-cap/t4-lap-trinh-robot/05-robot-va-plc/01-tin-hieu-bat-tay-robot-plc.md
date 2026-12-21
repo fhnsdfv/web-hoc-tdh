@@ -2,7 +2,7 @@
 title: "Tín hiệu bắt tay robot – PLC"
 sources: [controlcom-robot-plc-handshake, abb-rapid-reference, wiki-industrial-robot]
 terms: [handshake, motors-on, program-number, emergency-stop, ethernet-ip, profinet]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

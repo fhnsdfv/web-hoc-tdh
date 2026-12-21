@@ -2,7 +2,7 @@
 title: "Méo ảnh và ống kính telecentric"
 sources: [wiki-distortion-optics, wiki-telecentric-lens, wiki-camera-resectioning]
 terms: [lens-distortion, telecentric-lens, camera-calibration]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Mô hình ISA-95 và MES"
 sources: [wiki-isa-95, wiki-mes, wiki-scada, isa-tr88-00-02]
 terms: [isa-95, mes, erp, oee, scada]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

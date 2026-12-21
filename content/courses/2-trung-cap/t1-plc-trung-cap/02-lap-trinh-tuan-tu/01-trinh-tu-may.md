@@ -2,7 +2,7 @@
 title: "Trình tự máy: bước và điều kiện chuyển"
 sources: [wiki-sfc, wiki-finite-state-machine, codesys-sfc-help]
 terms: [sfc-step, sfc-transition, sfc-action, state-machine, step-timeout]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

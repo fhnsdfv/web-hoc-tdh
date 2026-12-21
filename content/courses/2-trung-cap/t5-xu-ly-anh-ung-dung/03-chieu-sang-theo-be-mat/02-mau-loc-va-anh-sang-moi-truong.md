@@ -2,7 +2,7 @@
 title: "Màu ánh sáng, kính lọc và ánh sáng môi trường"
 sources: [ni-mv-lighting, basler-shutter-types]
 terms: [optical-filter, polarizer, strobe-lighting, contrast]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Van đảo chiều và van điện từ"
 sources: [kuphaldt-lia, nwtc-pneumatics, tameson-52-valve, controlcom-dcv]
 terms: [directional-control-valve, solenoid-valve, single-acting-cylinder, double-acting-cylinder, normally-closed-contact]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

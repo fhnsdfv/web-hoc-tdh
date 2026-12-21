@@ -2,7 +2,7 @@
 title: "Hiệu chuẩn tay – mắt"
 sources: [wiki-hand-eye-calibration, wiki-camera-resectioning, robodk-general]
 terms: [hand-eye-calibration, eye-in-hand, eye-to-hand, calibration-target, tool-center-point]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

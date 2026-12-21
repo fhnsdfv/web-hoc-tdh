@@ -2,7 +2,7 @@
 title: "Quy luật thời gian: đa thức bậc 3, bậc 5, hình thang, chữ S"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics, ur-script-manual, abb-rapid-reference]
 terms: [trajectory-planning, trapezoidal-profile, s-curve, jerk]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

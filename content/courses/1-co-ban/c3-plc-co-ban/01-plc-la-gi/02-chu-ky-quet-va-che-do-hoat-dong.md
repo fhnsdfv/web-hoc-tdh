@@ -2,7 +2,7 @@
 title: "Chu kỳ quét và chế độ hoạt động"
 sources: [omron-w480-cp1e-software, kuphaldt-lia, hnue-plc]
 terms: [scan-cycle, io-refresh, cycle-time, cpu-unit, force-set, online-editing]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

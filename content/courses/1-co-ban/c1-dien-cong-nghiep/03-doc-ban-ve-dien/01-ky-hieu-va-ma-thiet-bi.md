@@ -2,7 +2,7 @@
 title: "Ký hiệu, mã thiết bị và ký hiệu đầu nối"
 sources: [myelectrical-refdes, wiki-iec-81346, siemens-3rt2-manual, abb-thermal-overload, kuphaldt-lia]
 terms: [graphical-symbol, reference-designation, terminal-marking, circuit-diagram, contactor, relay, normally-open-contact, normally-closed-contact]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

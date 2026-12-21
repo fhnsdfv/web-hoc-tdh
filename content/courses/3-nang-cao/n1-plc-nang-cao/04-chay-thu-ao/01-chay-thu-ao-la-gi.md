@@ -2,7 +2,7 @@
 title: "Chạy thử ảo là gì"
 sources: [raffaeli-vc-2022, johansson-vc-2017, omron-w618-3d-simulation]
 terms: [virtual-commissioning, commissioning, simulation, digital-twin]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

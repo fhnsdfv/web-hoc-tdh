@@ -2,7 +2,7 @@
 title: "JOG và về gốc (homing)"
 sources: [ad-motion-handbook, omron-w507-nj-nx-motion, inovance-h5u-app-guidance]
 terms: [jog, homing, home-proximity-sensor, z-phase, limit-switch, incremental-encoder, absolute-encoder, home-position]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

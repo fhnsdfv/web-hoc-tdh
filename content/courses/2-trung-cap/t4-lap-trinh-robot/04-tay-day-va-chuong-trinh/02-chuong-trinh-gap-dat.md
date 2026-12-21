@@ -2,7 +2,7 @@
 title: "Đọc hiểu chương trình gắp – đặt"
 sources: [abb-rapid-reference, ur-script-manual, controlcom-robot-plc-handshake]
 terms: [linear-motion, ptp-motion, stop-point, handshake, robot-target]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

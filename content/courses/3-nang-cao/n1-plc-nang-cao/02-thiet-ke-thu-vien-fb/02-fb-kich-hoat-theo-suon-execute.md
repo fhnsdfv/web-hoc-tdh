@@ -2,7 +2,7 @@
 title: "Mô hình hành vi PLCopen: FB kích hoạt theo sườn (Execute)"
 sources: [plcopen-compliant-libraries, plcopen-coding-guidelines, plcopen-oop-guidelines, omron-w504-sysmac-studio]
 terms: [rising-edge, falling-edge, handshake, state-machine, function-block, error-code, method]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Khung Modbus RTU và Modbus TCP"
 sources: [kuphaldt-lia-networks, wiki-modbus]
 terms: [modbus, crc, function-code, modbus-slave, industrial-ethernet]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

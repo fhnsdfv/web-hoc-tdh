@@ -2,7 +2,7 @@
 title: "Robot cộng tác"
 sources: [wiki-cobot, ifr-industrial-robots]
 terms: [collaborative-robot, industrial-robot, safeguarded-space]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

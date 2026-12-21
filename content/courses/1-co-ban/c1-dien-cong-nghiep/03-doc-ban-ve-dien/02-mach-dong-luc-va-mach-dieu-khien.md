@@ -2,7 +2,7 @@
 title: "Đọc mạch động lực và mạch điều khiển"
 sources: [kuphaldt-lia, myelectrical-refdes, abb-starting-combinations, siemens-3rt2-manual]
 terms: [power-circuit, control-circuit, circuit-diagram, wire-number, reference-designation, ladder-diagram, coil]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Cảm biến tiệm cận"
 sources: [keyence-sensor-basics, kuphaldt-lia]
 terms: [proximity-sensor, inductive-sensor, capacitive-sensor, sensing-distance, sensor, npn-output, pnp-output]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

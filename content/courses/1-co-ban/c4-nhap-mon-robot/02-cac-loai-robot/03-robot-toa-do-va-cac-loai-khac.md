@@ -2,7 +2,7 @@
 title: "Robot tọa độ Descartes và các loại khác"
 sources: [ifr-industrial-robots, wiki-industrial-robot, wiki-scara]
 terms: [cartesian-robot, prismatic-joint, revolute-joint, industrial-robot]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

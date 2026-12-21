@@ -2,7 +2,7 @@
 title: "Tránh và xử lý điểm kỳ dị khi lập trình"
 sources: [ur-what-is-singularity, abb-rapid-reference, lynch-park-modern-robotics, uhh-intro-robotics]
 terms: [singularity, wrist-singularity, interpolation, manipulability, redundancy]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

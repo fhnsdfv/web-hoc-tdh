@@ -2,7 +2,7 @@
 title: "Quy tắc viết code và phát hành thư viện"
 sources: [plcopen-coding-guidelines, plcopen-compliant-libraries, codesys-libraries, omron-w504-sysmac-studio]
 terms: [naming-convention, library, namespace, function-block, global-variable, error-code]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Xi lanh và lực đẩy"
 sources: [nwtc-pneumatics, kuphaldt-lia]
 terms: [single-acting-cylinder, double-acting-cylinder, pneumatic-cylinder, flow-control-valve, compressed-air]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

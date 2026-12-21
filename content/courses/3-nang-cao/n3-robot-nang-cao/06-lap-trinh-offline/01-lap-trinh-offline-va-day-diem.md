@@ -2,7 +2,7 @@
 title: "Lập trình offline so với dạy điểm trực tiếp"
 sources: [wiki-offline-programming, robodk-robot-programs, robodk-getting-started, robodk-collision-avoidance, robodk-tips, ur-offline-simulator]
 terms: [online-programming, offline-programming, teach-pendant, simulation, robot-target, work-object-frame]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

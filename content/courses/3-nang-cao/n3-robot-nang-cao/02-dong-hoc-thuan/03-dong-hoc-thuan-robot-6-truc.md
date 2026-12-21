@@ -2,7 +2,7 @@
 title: "Động học thuận robot 6 trục bằng bảng DH"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics, ur-dh-parameters, wiki-dh-parameters]
 terms: [forward-kinematics, dh-parameters, homogeneous-transformation, home-position]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

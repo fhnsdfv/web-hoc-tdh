@@ -2,7 +2,7 @@
 title: "Ứng dụng và cách chọn robot"
 sources: [wiki-industrial-robot, ifr-industrial-robots, iso-9283, wiki-delta-robot, wiki-scara, abb-irb120-product-manual]
 terms: [payload, reach, repeatability, absolute-accuracy, arc-welding, palletizing, pick-and-place, cycle-time]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

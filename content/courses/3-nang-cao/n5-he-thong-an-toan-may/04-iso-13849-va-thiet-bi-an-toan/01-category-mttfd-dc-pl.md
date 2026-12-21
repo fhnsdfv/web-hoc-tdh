@@ -2,7 +2,7 @@
 title: "Category, MTTFd, DC và PL đạt được"
 sources: [wiki-iso-13849, pilz-functional-safety-poster]
 terms: [performance-level, safety-category, mttfd, diagnostic-coverage, common-cause-failure, pfhd]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

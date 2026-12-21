@@ -2,7 +2,7 @@
 title: "Alarm và recipe trên HMI"
 sources: [isa-high-performance-hmi, siemens-recipe-sync, maple-ebpro-recipe]
 terms: [alarm, alarm-acknowledge, recipe, data-record, hmi-tag]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

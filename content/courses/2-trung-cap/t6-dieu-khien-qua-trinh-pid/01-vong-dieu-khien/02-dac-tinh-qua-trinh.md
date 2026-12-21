@@ -2,7 +2,7 @@
 title: "Đặc tính quá trình"
 sources: [kuphaldt-lia-pid, wiki-pid-controller]
 terms: [self-regulating-process, integrating-process, dead-time, process-variable, controller-output]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

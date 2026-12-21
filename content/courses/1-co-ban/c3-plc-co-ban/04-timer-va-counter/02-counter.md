@@ -2,7 +2,7 @@
 title: "Counter"
 sources: [omron-w483-cp1e-instructions, omron-w480-cp1e-software]
 terms: [counter, set-value, present-value, completion-flag, first-cycle-flag, retentive, rising-edge]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

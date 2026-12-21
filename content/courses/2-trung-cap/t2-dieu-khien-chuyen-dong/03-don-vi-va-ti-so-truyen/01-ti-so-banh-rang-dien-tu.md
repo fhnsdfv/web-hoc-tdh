@@ -2,7 +2,7 @@
 title: "Tỉ số bánh răng điện tử và đơn vị lệnh"
 sources: [omron-w507-nj-nx-motion, abb-e530-pti-guide, inovance-h5u-app-guidance]
 terms: [electronic-gear-ratio, command-unit, pulses-per-revolution, ball-screw, absolute-encoder]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

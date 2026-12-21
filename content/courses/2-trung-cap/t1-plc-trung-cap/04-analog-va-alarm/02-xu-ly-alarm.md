@@ -2,7 +2,7 @@
 title: "Xử lý alarm"
 sources: [vlabs-alarm-annunciator, wiki-alarm-management, omron-w501-nj-nx-software]
 terms: [alarm, warning, alarm-acknowledge, alarm-reset, tower-light, step-timeout]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Quy ước Denavit–Hartenberg (DH chuẩn và DH cải tiến)"
 sources: [lynch-park-modern-robotics, wiki-dh-parameters, uhh-intro-robotics, ur-dh-parameters, csdn-dh-zh]
 terms: [dh-parameters, standard-dh, modified-dh, common-normal, link-length, link-twist, link-offset, joint-angle]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

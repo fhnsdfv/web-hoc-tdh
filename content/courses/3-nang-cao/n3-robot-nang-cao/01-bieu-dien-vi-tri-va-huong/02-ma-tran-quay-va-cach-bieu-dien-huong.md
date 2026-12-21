@@ -2,7 +2,7 @@
 title: "Ma trận quay và các cách biểu diễn hướng"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics, abb-rapid-reference, ur-script-manual, robodk-robomath]
 terms: [rotation-matrix, euler-angles, roll-pitch-yaw, axis-angle, quaternion, gimbal-lock]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

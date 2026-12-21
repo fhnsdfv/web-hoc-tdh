@@ -2,7 +2,7 @@
 title: "Kiến trúc hệ SCADA"
 sources: [wiki-scada, kuphaldt-lia-hmi, isa-high-performance-hmi]
 terms: [scada, rtu-device, hmi-tag, historian, hmi]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

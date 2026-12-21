@@ -26,22 +26,22 @@ Khóa hoặc bài chưa có nội dung hiện mờ, không bấm vào được. 
 ## Tiến độ khóa học
 | Mã | Khóa học | Cấp | Trạng thái |
 |---|---|---|---|
-| C1 | Điện công nghiệp cơ bản | Cơ bản | Chờ duyệt |
-| C2 | Cảm biến và cơ cấu chấp hành | Cơ bản | Chờ duyệt |
-| C3 | PLC cơ bản | Cơ bản | Chờ duyệt |
-| C4 | Nhập môn robot công nghiệp | Cơ bản | Chờ duyệt |
-| C5 | Nhập môn xử lý ảnh | Cơ bản | Chờ duyệt |
-| T1 | Lập trình PLC trung cấp | Trung cấp | Chờ duyệt |
-| T2 | Điều khiển chuyển động | Trung cấp | Chờ duyệt |
-| T3 | Truyền thông công nghiệp và HMI/SCADA | Trung cấp | Chờ duyệt |
-| T4 | Lập trình robot công nghiệp | Trung cấp | Chờ duyệt |
-| T5 | Xử lý ảnh ứng dụng | Trung cấp | Chờ duyệt |
-| T6 | Điều khiển quá trình và PID | Trung cấp | Chờ duyệt |
-| N1 | PLC nâng cao | Nâng cao | Chờ duyệt |
-| N2 | Chuyển động nâng cao | Nâng cao | Chờ duyệt |
-| N3 | Robot nâng cao | Nâng cao | Chờ duyệt |
-| N4 | Xử lý ảnh nâng cao | Nâng cao | Chờ duyệt |
-| N5 | Hệ thống và an toàn máy | Nâng cao | Chờ duyệt |
+| C1 | Điện công nghiệp cơ bản | Cơ bản | Đã duyệt |
+| C2 | Cảm biến và cơ cấu chấp hành | Cơ bản | Đã duyệt |
+| C3 | PLC cơ bản | Cơ bản | Đã duyệt |
+| C4 | Nhập môn robot công nghiệp | Cơ bản | Đã duyệt |
+| C5 | Nhập môn xử lý ảnh | Cơ bản | Đã duyệt |
+| T1 | Lập trình PLC trung cấp | Trung cấp | Đã duyệt |
+| T2 | Điều khiển chuyển động | Trung cấp | Đã duyệt |
+| T3 | Truyền thông công nghiệp và HMI/SCADA | Trung cấp | Đã duyệt |
+| T4 | Lập trình robot công nghiệp | Trung cấp | Đã duyệt |
+| T5 | Xử lý ảnh ứng dụng | Trung cấp | Đã duyệt |
+| T6 | Điều khiển quá trình và PID | Trung cấp | Đã duyệt |
+| N1 | PLC nâng cao | Nâng cao | Đã duyệt |
+| N2 | Chuyển động nâng cao | Nâng cao | Đã duyệt |
+| N3 | Robot nâng cao | Nâng cao | Đã duyệt |
+| N4 | Xử lý ảnh nâng cao | Nâng cao | Đã duyệt |
+| N5 | Hệ thống và an toàn máy | Nâng cao | Đã duyệt |
 
 Trạng thái đi theo thứ tự: Chưa làm → Đề cương → Đang viết → Chờ duyệt → Đã duyệt. Tiến độ các phần xem ở [docs/lo-trinh.md](docs/lo-trinh.md).
 

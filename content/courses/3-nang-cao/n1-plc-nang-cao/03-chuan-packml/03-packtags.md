@@ -2,7 +2,7 @@
 title: "PackTags: lệnh, trạng thái và quản trị"
 sources: [opc-30050-packml, beckhoff-tc3-packml-v2, siemens-lpml-v30, isa-tr88-00-02]
 terms: [packml, alarm, oee, recipe, production-line, machine-state]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

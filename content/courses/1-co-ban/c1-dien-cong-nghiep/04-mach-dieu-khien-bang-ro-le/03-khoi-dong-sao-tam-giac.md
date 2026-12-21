@@ -2,7 +2,7 @@
 title: "Khởi động sao – tam giác"
 sources: [abb-starting-combinations, siemens-3rt2-manual, kuphaldt-lia]
 terms: [star-delta-starting, starting-current, contactor, thermal-overload-relay, timer, interlock, three-phase, induction-motor]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

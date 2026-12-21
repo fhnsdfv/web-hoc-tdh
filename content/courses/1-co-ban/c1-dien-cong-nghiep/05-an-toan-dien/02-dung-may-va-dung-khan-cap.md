@@ -2,7 +2,7 @@
 title: "Dừng máy, dừng khẩn cấp và làm việc an toàn"
 sources: [lenze-stop-categories, wenglor-stop-category, abb-pilot-devices, kuphaldt-liec]
 terms: [stop-category, emergency-stop, lockout-tagout, push-button, normally-closed-contact, electrical-safety]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

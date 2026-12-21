@@ -2,7 +2,7 @@
 title: "Mạch khởi động – dừng có tự giữ"
 sources: [kuphaldt-lia, abb-starting-combinations, abb-thermal-overload]
 terms: [seal-in, direct-on-line-starting, starting-current, contactor, thermal-overload-relay, push-button, control-circuit, power-circuit]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Điểm dừng, điểm bay và tốc độ"
 sources: [abb-rapid-reference, ur-script-manual, robodk-general]
 terms: [stop-point, fly-by-point, blending, cycle-time]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

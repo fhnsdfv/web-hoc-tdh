@@ -9,7 +9,7 @@ Web được làm **từng phần một**. Mỗi phần có một nhánh và m�
 | 0 | Khởi tạo repo: README, `docs/`, `templates/`, `CLAUDE.md`, CI, script kiểm tra nội dung | Repo đúng bố cục, CI chạy được | Chờ merge |
 | 1 | Khung toàn bộ web: trang Lộ trình, Khóa học, Bài học, Tìm kiếm, lưu tiến độ; khung 16 khóa (giới thiệu, mục tiêu, kết quả; chưa có chương và bài) | Web chạy được với đủ 16 khóa, có test | Chờ merge |
 | 2 trở đi | Nội dung theo thứ tự anh chỉ định. Mỗi khóa đi qua: đề cương (chương, tên bài, `coverage.md`) → viết từng bài | Mỗi phần một PR | Đang làm (Phần 2: N3, Phần 3: N1, Phần 5: C1, Phần 6: C2, Phần 7: C3, Phần 8: C4, Phần 9: C5, Phần 10: T1, Phần 11: T2, Phần 12: T3, Phần 13: T4, Phần 14: T5, Phần 15: T6, Phần 16: N5, Phần 17: N4, Phần 18: N2, Phần 19: bổ sung Inovance, Phần 20: rà soát) |
-| 4 | Web một file `web-hoc-tdh.html`: tải repo về, nhấp đúp là mở; khóa, bài chưa có nội dung không bấm vào được | Mở được bằng `file://`, có test | Chờ anh duyệt |
+| 4 | Web một file `web-hoc-tdh.html`: tải repo về, nhấp đúp là mở; khóa, bài chưa có nội dung không bấm vào được | Mở được bằng `file://`, có test | Đã duyệt |
 | Cuối | Bật PWA và deploy | Web app cài được lên điện thoại | Chưa làm |
 
 ## Nhật ký các phần nội dung
@@ -17,26 +17,27 @@ Ghi lại theo thứ tự anh chỉ định, ví dụ: `Phần 2 – Đề cươ
 
 | Phần | Khóa / bài | Trạng thái |
 |---|---|---|
-| 2 | N3 Robot nâng cao: đề cương (7 chương, 25 bài, `coverage.md`), viết đủ 25 bài, tóm tắt 7 chương, tổng kết khóa | Chờ anh duyệt |
-| 3 | N1 PLC nâng cao: đề cương (5 chương, 17 bài, `coverage.md`), viết đủ 17 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 5 | C1 Điện công nghiệp cơ bản: đề cương (5 chương, 15 bài, `coverage.md`), viết đủ 15 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 6 | C2 Cảm biến và cơ cấu chấp hành: đề cương (5 chương, 15 bài, `coverage.md`), viết đủ 15 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 7 | C3 PLC cơ bản: đề cương (5 chương, 10 bài, `coverage.md`), viết đủ 10 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 8 | C4 Nhập môn robot công nghiệp: đề cương (4 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 4 chương, tổng kết khóa | Chờ anh duyệt |
-| 9 | C5 Nhập môn xử lý ảnh: đề cương (4 chương, 8 bài, `coverage.md`), viết đủ 8 bài, tóm tắt 4 chương, tổng kết khóa | Chờ anh duyệt |
-| 10 | T1 Lập trình PLC trung cấp: đề cương (5 chương, 11 bài, `coverage.md`), viết đủ 11 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 11 | T2 Điều khiển chuyển động: đề cương (5 chương, 11 bài, `coverage.md`), viết đủ 11 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 12 | T3 Truyền thông công nghiệp và HMI/SCADA: đề cương (5 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 13 | T4 Lập trình robot công nghiệp: đề cương (5 chương, 10 bài, `coverage.md`), viết đủ 10 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 14 | T5 Xử lý ảnh ứng dụng: đề cương (4 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 4 chương, tổng kết khóa | Chờ anh duyệt |
-| 15 | T6 Điều khiển quá trình và PID: đề cương (4 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 4 chương, tổng kết khóa | Chờ anh duyệt |
-| 16 | N5 Hệ thống và an toàn máy: đề cương (5 chương, 10 bài, `coverage.md`), viết đủ 10 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 17 | N4 Xử lý ảnh nâng cao: đề cương (5 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 18 | N2 Chuyển động nâng cao: đề cương (5 chương, 10 bài, `coverage.md`), viết đủ 10 bài, tóm tắt 5 chương, tổng kết khóa | Chờ anh duyệt |
-| 19 | Bổ sung lưu ý Inovance H5U cho T2, T6, N2 (trục, nội suy, gear, cam, PID), code ST mẫu gear và cam ở N2 | Chờ anh duyệt |
-| 20 | Rà soát toàn bộ nội dung: kiểm tự động cấu trúc, markdown, phép tính, tên lệnh hãng; bổ sung mục "Lưu ý theo hãng" cho 11 bài, chú thích cuối cho N3, khai báo nguồn còn thiếu | Chờ anh duyệt |
-| 21 | Giao diện mới theo demo đã duyệt: thanh bên ẩn/hiện bằng nút (cây khóa học ở trang chủ, danh sách bài ở trang bài), trang chủ có hình động và hàng khóa lướt ngang, trang khóa có banner theo cấp, trang bài có khung mục tiêu/lưu ý hãng, mục lục "Trong bài này", thanh chuyển bài dính đáy trên điện thoại | Chờ anh duyệt |
-| 23 | Sửa lỗi khung code ở bài C1 "Điện áp, dòng điện, điện trở và định luật Ohm" làm mất mục "Ví dụ trên máy thực tế" và "Lưu ý theo hãng" | Chờ anh duyệt |
+| 2 | N3 Robot nâng cao: đề cương (7 chương, 25 bài, `coverage.md`), viết đủ 25 bài, tóm tắt 7 chương, tổng kết khóa | Đã duyệt |
+| 3 | N1 PLC nâng cao: đề cương (5 chương, 17 bài, `coverage.md`), viết đủ 17 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 5 | C1 Điện công nghiệp cơ bản: đề cương (5 chương, 15 bài, `coverage.md`), viết đủ 15 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 6 | C2 Cảm biến và cơ cấu chấp hành: đề cương (5 chương, 15 bài, `coverage.md`), viết đủ 15 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 7 | C3 PLC cơ bản: đề cương (5 chương, 10 bài, `coverage.md`), viết đủ 10 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 8 | C4 Nhập môn robot công nghiệp: đề cương (4 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 4 chương, tổng kết khóa | Đã duyệt |
+| 9 | C5 Nhập môn xử lý ảnh: đề cương (4 chương, 8 bài, `coverage.md`), viết đủ 8 bài, tóm tắt 4 chương, tổng kết khóa | Đã duyệt |
+| 10 | T1 Lập trình PLC trung cấp: đề cương (5 chương, 11 bài, `coverage.md`), viết đủ 11 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 11 | T2 Điều khiển chuyển động: đề cương (5 chương, 11 bài, `coverage.md`), viết đủ 11 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 12 | T3 Truyền thông công nghiệp và HMI/SCADA: đề cương (5 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 13 | T4 Lập trình robot công nghiệp: đề cương (5 chương, 10 bài, `coverage.md`), viết đủ 10 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 14 | T5 Xử lý ảnh ứng dụng: đề cương (4 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 4 chương, tổng kết khóa | Đã duyệt |
+| 15 | T6 Điều khiển quá trình và PID: đề cương (4 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 4 chương, tổng kết khóa | Đã duyệt |
+| 16 | N5 Hệ thống và an toàn máy: đề cương (5 chương, 10 bài, `coverage.md`), viết đủ 10 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 17 | N4 Xử lý ảnh nâng cao: đề cương (5 chương, 9 bài, `coverage.md`), viết đủ 9 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 18 | N2 Chuyển động nâng cao: đề cương (5 chương, 10 bài, `coverage.md`), viết đủ 10 bài, tóm tắt 5 chương, tổng kết khóa | Đã duyệt |
+| 19 | Bổ sung lưu ý Inovance H5U cho T2, T6, N2 (trục, nội suy, gear, cam, PID), code ST mẫu gear và cam ở N2 | Đã duyệt |
+| 20 | Rà soát toàn bộ nội dung: kiểm tự động cấu trúc, markdown, phép tính, tên lệnh hãng; bổ sung mục "Lưu ý theo hãng" cho 11 bài, chú thích cuối cho N3, khai báo nguồn còn thiếu | Đã duyệt |
+| 21 | Giao diện mới theo demo đã duyệt: thanh bên ẩn/hiện bằng nút (cây khóa học ở trang chủ, danh sách bài ở trang bài), trang chủ có hình động và hàng khóa lướt ngang, trang khóa có banner theo cấp, trang bài có khung mục tiêu/lưu ý hãng, mục lục "Trong bài này", thanh chuyển bài dính đáy trên điện thoại | Đã duyệt |
+| 23 | Sửa lỗi khung code ở bài C1 "Điện áp, dòng điện, điện trở và định luật Ohm" làm mất mục "Ví dụ trên máy thực tế" và "Lưu ý theo hãng" | Đã duyệt |
+| 24 | Anh duyệt toàn bộ: 187 bài `verified: true`, 16 khóa `da-duyet`; bỏ nhãn "Chưa kiểm" và "Chờ duyệt" trên web | Đã duyệt |
 
 ## Quy trình mỗi phần
 1. Tạo nhánh `phan-<số>/<mô-tả>` từ `main` mới nhất.

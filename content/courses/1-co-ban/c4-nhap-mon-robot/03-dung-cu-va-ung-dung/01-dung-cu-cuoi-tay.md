@@ -2,7 +2,7 @@
 title: "Dụng cụ cuối tay"
 sources: [wiki-end-effector, schmalz-vacuum-knowledge, wiki-industrial-robot]
 terms: [end-effector, gripper, suction-cup, payload, tool-center-point]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

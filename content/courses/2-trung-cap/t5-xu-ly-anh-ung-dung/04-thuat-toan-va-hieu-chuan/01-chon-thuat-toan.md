@@ -2,7 +2,7 @@
 title: "Chọn thuật toán cho kiểm tra, đo và định vị"
 sources: [wiki-machine-vision, wiki-thresholding, wiki-blob-detection, wiki-edge-detection, wiki-template-matching]
 terms: [thresholding, blob-analysis, edge-detection, pattern-matching, gauging, region-of-interest, subpixel]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

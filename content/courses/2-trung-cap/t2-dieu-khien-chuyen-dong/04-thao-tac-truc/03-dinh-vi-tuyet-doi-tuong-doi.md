@@ -2,7 +2,7 @@
 title: "Định vị tuyệt đối và tương đối"
 sources: [omron-w507-nj-nx-motion, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [absolute-positioning, relative-positioning, trapezoidal-profile, in-position, command-unit]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

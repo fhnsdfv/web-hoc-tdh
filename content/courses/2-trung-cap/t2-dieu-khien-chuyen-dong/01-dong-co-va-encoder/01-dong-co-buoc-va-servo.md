@@ -2,7 +2,7 @@
 title: "Động cơ bước và servo"
 sources: [ad-motion-handbook, wiki-stepper-motor, wiki-servomotor, wiki-servo-drive]
 terms: [stepper-motor, servo-motor, servo-drive, open-loop, closed-loop, microstepping, missed-step, inertia-ratio, position-loop, velocity-loop, torque-loop]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

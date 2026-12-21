@@ -2,7 +2,7 @@
 title: "Đọc mã và OCR"
 sources: [wiki-data-matrix, wiki-barcode-reader, wiki-ocr, wiki-machine-vision, ni-mv-lighting]
 terms: [barcode, data-matrix, ocr, thresholding]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

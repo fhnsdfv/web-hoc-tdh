@@ -2,7 +2,7 @@
 title: "Xác định PL yêu cầu bằng đồ thị rủi ro"
 sources: [pilz-functional-safety-poster, wiki-iso-13849]
 terms: [required-performance-level, performance-level, safety-function, risk-assessment]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

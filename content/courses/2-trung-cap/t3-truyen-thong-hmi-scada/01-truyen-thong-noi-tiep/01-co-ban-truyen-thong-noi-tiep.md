@@ -2,7 +2,7 @@
 title: "Cơ bản về truyền thông nối tiếp"
 sources: [kuphaldt-lia-networks, wiki-rs-485]
 terms: [serial-communication, bit-rate, parity]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

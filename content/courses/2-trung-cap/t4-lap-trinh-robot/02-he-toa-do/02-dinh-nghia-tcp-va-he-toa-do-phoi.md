@@ -2,7 +2,7 @@
 title: "Định nghĩa TCP và hệ tọa độ phôi"
 sources: [robodk-general, abb-rapid-reference, abb-irb120-product-manual]
 terms: [tool-center-point, tcp-calibration, work-object-frame, payload]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Vision là gì và dùng để làm gì"
 sources: [wiki-machine-vision, keyence-what-is-mv]
 terms: [machine-vision, visual-inspection, gauging, robot-guidance, barcode, ocr]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

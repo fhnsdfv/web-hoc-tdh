@@ -2,7 +2,7 @@
 title: "Luồng xử lý của hệ vision"
 sources: [wiki-machine-vision, keyence-what-is-mv, basler-triggered-acquisition]
 terms: [camera-trigger, image-segmentation, visual-inspection, gauging, robot-guidance]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

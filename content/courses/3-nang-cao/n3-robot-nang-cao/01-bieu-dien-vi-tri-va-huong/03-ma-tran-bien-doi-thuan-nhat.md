@@ -2,7 +2,7 @@
 title: "Ma trận biến đổi thuần nhất"
 sources: [lynch-park-modern-robotics, uhh-intro-robotics, ur-script-manual, abb-rapid-reference]
 terms: [homogeneous-transformation, rotation-matrix, tool-frame, work-object-frame]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

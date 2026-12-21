@@ -2,7 +2,7 @@
   "code": "n2",
   "title": "Chuyển động nâng cao",
   "level": 3,
-  "status": "cho-duyet",
+  "status": "da-duyet",
   "overview": "Phối hợp nhiều trục cho máy tốc độ cao và chính xác cao.",
   "objectives": [
     "Khối hàm PLCopen Motion",

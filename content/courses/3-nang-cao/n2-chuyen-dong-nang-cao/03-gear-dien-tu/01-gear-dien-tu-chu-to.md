@@ -2,7 +2,7 @@
 title: "Gear điện tử: trục chủ, trục tớ và tỉ số"
 sources: [omron-w507-nj-nx-motion, omron-w508-nj-nx-motion-instructions, codesys-sm3-gearin, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [master-axis, slave-axis, electronic-gearing, virtual-axis]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

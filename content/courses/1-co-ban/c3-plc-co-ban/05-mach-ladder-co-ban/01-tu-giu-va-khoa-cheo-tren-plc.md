@@ -2,7 +2,7 @@
 title: "Tự giữ và khóa chéo trên PLC"
 sources: [kuphaldt-lia, omron-w483-cp1e-instructions]
 terms: [seal-in, interlock, ladder-diagram, normally-closed-contact, reversing, rung]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

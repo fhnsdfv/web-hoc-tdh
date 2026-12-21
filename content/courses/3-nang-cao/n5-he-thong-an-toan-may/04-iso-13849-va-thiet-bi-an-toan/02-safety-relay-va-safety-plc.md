@@ -2,7 +2,7 @@
 title: "Rơ-le an toàn và PLC an toàn"
 sources: [wiki-safety-relay, digikey-safety-relay-vs-plc, lenze-stop-categories, pilz-functional-safety-poster]
 terms: [safety-relay, safety-plc, force-guided-contacts, emergency-stop, stop-category, light-curtain]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

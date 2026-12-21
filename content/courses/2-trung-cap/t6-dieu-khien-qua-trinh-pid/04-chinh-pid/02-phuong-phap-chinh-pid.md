@@ -2,7 +2,7 @@
 title: "Các phương pháp chỉnh PID"
 sources: [kuphaldt-lia-pid, wiki-pid-controller, omron-w483-cp1e-instructions, inovance-h5u-app-guidance]
 terms: [pid-tuning, ultimate-gain, autotuning, self-regulating-process, integrating-process, dead-time]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

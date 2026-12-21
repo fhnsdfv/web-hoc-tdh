@@ -2,7 +2,7 @@
 title: "An toàn khi làm việc với robot"
 sources: [abb-s4cplus-spec, abb-irb120-product-manual, wiki-cobot]
 terms: [safeguarded-space, automatic-mode, manual-reduced-speed, enabling-device, emergency-stop, teach-pendant, industrial-robot]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

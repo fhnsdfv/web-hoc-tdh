@@ -2,7 +2,7 @@
 title: "Hiệu chuẩn mô hình động học (laser tracker, CMM)"
 sources: [robodk-robot-calibration, wiki-robot-calibration, ur-dh-parameters, abb-rapid-reference]
 terms: [kinematic-calibration, robot-calibration, laser-tracker, least-squares, dh-parameters, jacobian]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

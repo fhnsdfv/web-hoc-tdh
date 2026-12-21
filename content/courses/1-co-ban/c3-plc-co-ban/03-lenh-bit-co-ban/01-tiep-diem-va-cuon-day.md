@@ -2,7 +2,7 @@
 title: "Tiếp điểm và cuộn dây"
 sources: [omron-w483-cp1e-instructions, kuphaldt-lia]
 terms: [ladder-diagram, normally-open-contact, normally-closed-contact, coil, rung, mnemonic]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

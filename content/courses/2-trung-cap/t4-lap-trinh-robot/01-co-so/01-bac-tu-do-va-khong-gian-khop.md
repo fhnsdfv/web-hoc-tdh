@@ -2,7 +2,7 @@
 title: "Bậc tự do, không gian khớp và không gian Descartes"
 sources: [lynch-park-modern-robotics, craig-intro-robotics, ur-script-manual, ur-what-is-singularity, robodk-robomath]
 terms: [degree-of-freedom, joint, joint-space, cartesian-space, robot-configuration, singularity]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

@@ -2,7 +2,7 @@
 title: "Đo nhiệt độ: RTD và cặp nhiệt điện"
 sources: [kuphaldt-lia-measurement, omron-w479-cp1e-hardware]
 terms: [rtd, thermocouple, cold-junction-compensation, analog-signal]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

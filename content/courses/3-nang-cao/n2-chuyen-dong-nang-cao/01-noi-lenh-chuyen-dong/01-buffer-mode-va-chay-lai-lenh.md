@@ -2,7 +2,7 @@
 title: "Buffer Mode và chạy lại lệnh chuyển động"
 sources: [omron-w507-nj-nx-motion, omron-w508-nj-nx-motion-instructions, codesys-sm3-moveabsolute, ad-motion-handbook, inovance-h5u-app-guidance]
 terms: [buffer-mode, blending, function-block, plcopen-motion]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

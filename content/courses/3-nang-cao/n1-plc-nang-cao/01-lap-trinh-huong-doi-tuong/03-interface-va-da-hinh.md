@@ -2,7 +2,7 @@
 title: "Interface và đa hình"
 sources: [codesys-oop-help, plcopen-oop-guidelines, plcopen-coding-guidelines]
 terms: [interface, polymorphism, dynamic-binding, method, instance, function-block]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

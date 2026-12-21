@@ -2,7 +2,7 @@
 title: "Nguyên tắc thiết kế màn hình HMI"
 sources: [kuphaldt-lia-hmi, isa-high-performance-hmi, controlcom-going-gray]
 terms: [hmi, hmi-tag, screen-hierarchy, faceplate]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học

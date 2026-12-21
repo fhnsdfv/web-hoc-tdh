@@ -2,7 +2,7 @@
 title: "Cobot và ISO/TS 15066: bốn kiểu vận hành cộng tác"
 sources: [ur-collaborative-safety-functions, wiki-iso-10218, wiki-cobot]
 terms: [collaborative-robot, safety-rated-monitored-stop, hand-guiding, speed-separation-monitoring, power-force-limiting]
-verified: false
+verified: true
 ---
 
 ## Mục tiêu bài học
